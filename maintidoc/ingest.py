@@ -29,6 +29,8 @@ def ingest(root=ROOT, manifest=None, ocr=False):
         if not path.is_relative_to((root / "data/raw").resolve()) or path.suffix.lower() != ".pdf":
             raise ValueError("Les documents doivent être des PDF placés dans data/raw.")
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        if entry.get("sha256") and entry["sha256"] != digest:
+            raise ValueError(f"PDF différent de la version du manifeste : {identifier}")
         pages = []
         with pymupdf.open(path) as pdf:
             if pdf.needs_pass:

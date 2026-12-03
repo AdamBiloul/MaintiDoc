@@ -1,5 +1,8 @@
 # MaintiDoc — apprentissage progressif
 
+**Première partie demandée par le professeur** · [Lancer le RAG multimodal agentique avec PGVector](docs/ACTIVITE_RAG.md).
+
+
 **Nouveau clone GitHub :** suivre le [guide d'installation](docs/INSTALLATION_DEPUIS_GITHUB.md).
 Les PDF, modèles, index, rapports et jetons locaux sont exclus du dépôt.
 

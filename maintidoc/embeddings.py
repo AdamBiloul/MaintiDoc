@@ -52,7 +52,11 @@ class BGE:
                 with np.load(old_cache, allow_pickle=False) as saved:
                     vectors = saved["vectors"]
         if vectors is None:
-            vectors = self.encode(texts)
+            # Borner chaque appel du travailleur au lieu de partager son délai
+            # de 180 secondes entre tous les passages de plusieurs manuels.
+            batches = [self.encode(texts[start:start + 64])
+                       for start in range(0, len(texts), 64)]
+            vectors = np.concatenate(batches)
         destination.parent.mkdir(parents=True, exist_ok=True)
         np.savez_compressed(destination, vectors=vectors)
         return vectors

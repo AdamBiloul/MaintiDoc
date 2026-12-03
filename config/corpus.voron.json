@@ -1,0 +1,52 @@
+{
+  "documents": [
+    {
+      "id": "voron-0",
+      "path": "data/raw/Voron-0.pdf",
+      "title": "Voron-0 — Assembly Manual",
+      "version": "0.2r1",
+      "family": "Imprimantes 3D FDM",
+      "equipment_ids": [
+        "Voron-0"
+      ],
+      "allowed_roles": [
+        "technician"
+      ],
+      "authorized": true,
+      "source_url": "https://raw.githubusercontent.com/VoronDesign/Voron-0/a0d5d1bc91d1b3bc0af6109384d8704f2bf97d10/Manuals/VORON_V0.2r1_Assembly_Manual.pdf",
+      "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f"
+    },
+    {
+      "id": "voron-2",
+      "path": "data/raw/Voron-2.pdf",
+      "title": "Voron-2 — Assembly Manual",
+      "version": "2.4r2",
+      "family": "Imprimantes 3D FDM",
+      "equipment_ids": [
+        "Voron-2"
+      ],
+      "allowed_roles": [
+        "technician"
+      ],
+      "authorized": true,
+      "source_url": "https://raw.githubusercontent.com/VoronDesign/Voron-2/7b32e405f0719881cca782500c822e01e3b16bf2/Manual/Assembly_Manual_2.4r2.pdf",
+      "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888"
+    },
+    {
+      "id": "voron-trident",
+      "path": "data/raw/Voron-Trident.pdf",
+      "title": "Voron-Trident — Assembly Manual",
+      "version": "Trident",
+      "family": "Imprimantes 3D FDM",
+      "equipment_ids": [
+        "Voron-Trident"
+      ],
+      "allowed_roles": [
+        "technician"
+      ],
+      "authorized": true,
+      "source_url": "https://raw.githubusercontent.com/VoronDesign/Voron-Trident/7fcb3257a3063225934d9608f82037aa6587d844/Manual/Assembly_Manual_Trident.pdf",
+      "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c"
+    }
+  ]
+}

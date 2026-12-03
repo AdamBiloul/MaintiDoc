@@ -6,6 +6,8 @@ de maintenance. Les 800 à 1 500 paires vérifiées demandées ne sont pas dispo
 Une démonstration synthétique ne remplit pas cette exigence et ne prouve pas une
 amélioration sur la maintenance réelle.
 
+Le [lot de relecture Voron](RELECTURE_VORON.md) prolonge ce bilan historique avec trois manuels techniques et une interface d’annotation.
+
 ## Livrables et preuves
 
 | Livrable | Réalisation | Limite de validation |

@@ -1,0 +1,3 @@
+-r requirements-app.txt
+llama-index-core>=0.12,<0.15
+psycopg[binary]>=3.2,<4
