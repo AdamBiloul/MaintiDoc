@@ -1,5 +1,16 @@
 # MaintiDoc — apprentissage progressif
 
+**Démonstration MCP.** Ouvrir la page **Maintenance** dans Streamlit ou la lancer seule depuis la racine du projet :
+
+```sh
+.venv/bin/python -m pip install -r requirements-app.txt
+.venv/bin/python scripts/setup_demo.py
+.venv/bin/python -m streamlit run ui/pages/Maintenance.py --server.address 127.0.0.1 --server.port 8513
+```
+
+Le client démarre le serveur MCP local par stdio. Sur le banc fictif MD-100, consulter les interventions et les tickets ouverts, saisir une observation et préparer le brouillon. Le bouton **Approuver ce contenu et créer le ticket** autorise la création pour le technicien connecté, l’équipement, le titre et la description affichés. L’approbation expire après dix minutes. Une nouvelle tentative avec la même approbation renvoie le ticket déjà créé. Les tickets de démonstration sont conservés dans SQLite, sous `data/runtime/`.
+
+
 **Première partie demandée par le professeur** · [Lancer le RAG multimodal agentique avec PGVector](docs/ACTIVITE_RAG.md).
 
 

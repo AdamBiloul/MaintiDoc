@@ -15,7 +15,7 @@ with st.sidebar:
     st.header("Session locale")
     token = st.text_input("Jeton d'accès", type="password", value=demo_token.read_text(encoding="utf-8").strip() if demo_token.exists() else "")
     st.caption("La session préremplie est réservée à cette démonstration sur votre machine.")
-    st.caption("Aucun équipement n'est piloté. La création de tickets sera ajoutée à l'étape 3.")
+    st.caption("Aucun équipement n'est piloté. Les tickets se préparent dans la page Maintenance.")
 headers = {"Authorization": f"Bearer {token}"}
 try:
     response = httpx.get(f"{base}/documents", headers=headers, timeout=10)
