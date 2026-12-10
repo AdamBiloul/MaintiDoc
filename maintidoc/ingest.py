@@ -59,7 +59,14 @@ def ingest(root=ROOT, manifest=None, ocr=False):
     key = hashlib.sha256(json.dumps(chunks, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     collection = f"v1_{key}"
     embedder = BGE(root)
-    vectors = embedder.corpus_vectors(chunks)
+    destination = root / "data/index_v1.json"
+    previous_count = 0
+    if destination.exists():
+        try:
+            previous_count = int(json.loads(destination.read_text(encoding="utf-8"))["points"])
+        except (ValueError, KeyError, TypeError):
+            pass
+    vectors = embedder.corpus_vectors(chunks, previous_count=previous_count)
     # Les identifiants de points intègrent l'identité documentaire et la version.
     indexed = [{**c, "id": hashlib.sha256(f"{c['document_id']}:{c['version']}:{c['id']}".encode()).hexdigest()} for c in chunks]
     client = QdrantClient(path=str(root / "data/qdrant_v1"))
@@ -70,7 +77,6 @@ def ingest(root=ROOT, manifest=None, ocr=False):
     state = {"collection": collection, "model": BGE.name, "dimensions": int(vectors.shape[1]),
              "documents": documents, "points": count, "empty_pages": empty_pages}
     # La nouvelle collection n'est activée qu'une fois l'indexation terminée.
-    destination = root / "data/index_v1.json"
     temporary = destination.with_suffix(".tmp")
     temporary.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
     temporary.replace(destination)

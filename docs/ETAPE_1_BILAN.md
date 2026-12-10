@@ -87,3 +87,29 @@ Le code est organisé pour ajouter l'analyse de photographies, l'indexation des 
 et le reranking sans contourner les contrôles d'accès et de citations. La sélection
 du VLM et du reranker devra tenir compte de la mémoire disponible ; aucun modèle
 multimodal ni fine-tuning n'est présenté comme déjà réalisé.
+
+## Corpus étendu
+
+Le corpus comprend **30 documents techniques distincts**. Il réunit 15 références sur les imprimantes 3D FDM (trois manuels Voron et douze guides) et 15 guides sur les fraiseuses CNC de V1 Engineering. Le PDF du banc fictif MD-100 reste disponible pour la démonstration et s’ajoute à ce total.
+
+Les guides viennent de deux archives documentaires publiques à révision fixe. Le script produit des PDF textuels paginés à partir des guides web. Les liens vers les originaux permettent de consulter les illustrations. Le manifeste généré enregistre l’éditeur, la version Git, le lien, la licence, l’empreinte des sources et celle du PDF local. Le rôle technicien donne accès aux documents sélectionnés dans la démonstration.
+
+- [Documentation Voron Design à la révision utilisée](https://github.com/VoronDesign/Voron-Documentation/tree/065f360e667d981c509c36776678d82a9524d1a5)
+- [Documentation V1 Engineering à la révision utilisée](https://github.com/V1EngineeringInc/V1EngineeringInc-Docs/tree/01134b20a7d2dcae4490a38fa1526360d52e845c)
+
+Pour reproduire l’index, disposer des trois manuels Voron décrits dans le [guide de relecture](RELECTURE_VORON.md), puis lancer depuis la racine du projet :
+
+```sh
+.venv/bin/python -m pip install -r requirements-corpus.txt
+.venv/bin/python scripts/prepare_stage1_corpus.py
+.venv/bin/python -m maintidoc.ingest --manifest data/runtime/corpus.stage1.json
+.venv/bin/python scripts/check_stage1_corpus.py
+```
+
+Sur un Mac compatible, définir `MAINTIDOC_EMBED_DEVICE=mps` pour accélérer l’indexation. Le CPU est utilisé par défaut.
+
+L’index étendu sert à la chaîne documentaire FastAPI/Qdrant. L’activité Streamlit avec PGVector conserve son fonctionnement par chargement de PDF. La recette sur équipement réel et la revue par un technicien se font sur les équipements et procédures de l’établissement.
+
+La recette locale a indexé **1 239 passages** dans Qdrant. Elle a retrouvé le guide de maintenance Voron et le guide d’équerrage du portique MPCNC, puis vérifié les extraits sur la page 1 de chacun. Les mêmes recherches avec le rôle visiteur ont retourné zéro résultat. La seule page sans texte est la dernière page du manuel Trident, qui présente une image de la machine.
+
+Avec Qwen via Ollama, les deux questions documentaires ont cité les guides attendus, page 1. La question hors corpus sur la capitale de l’Australie a donné lieu à une abstention. Les résultats de cette recette sont stockés localement dans `data/evaluation/stage1_extended.json`.

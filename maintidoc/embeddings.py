@@ -33,10 +33,13 @@ class BGE:
             vectors = np.asarray(json.loads(process.stdout), dtype=np.float32)
             return vectors / np.linalg.norm(vectors, axis=1, keepdims=True)
 
-    def corpus_vectors(self, chunks):
-        texts = [c["text"] for c in chunks]
+    def _cache_path(self, texts):
         key = hashlib.sha256(json.dumps([str(self.path), texts], ensure_ascii=False).encode()).hexdigest()
-        destination = self.root / "data/embeddings" / f"v1_{key}.npz"
+        return self.root / "data/embeddings" / f"v1_{key}.npz"
+
+    def corpus_vectors(self, chunks, previous_count=0):
+        texts = [c["text"] for c in chunks]
+        destination = self._cache_path(texts)
         if destination.exists():
             with np.load(destination, allow_pickle=False) as saved:
                 return saved["vectors"]
@@ -54,8 +57,16 @@ class BGE:
         if vectors is None:
             # Borner chaque appel du travailleur au lieu de partager son délai
             # de 180 secondes entre tous les passages de plusieurs manuels.
-            batches = [self.encode(texts[start:start + 64])
-                       for start in range(0, len(texts), 64)]
+            batches = []
+            offset = 0
+            if 0 < previous_count < len(texts):
+                prefix = self._cache_path(texts[:previous_count])
+                if prefix.exists():
+                    with np.load(prefix, allow_pickle=False) as saved:
+                        batches.append(saved["vectors"])
+                    offset = previous_count
+            batches.extend(self.encode(texts[start:start + 64])
+                           for start in range(offset, len(texts), 64))
             vectors = np.concatenate(batches)
         destination.parent.mkdir(parents=True, exist_ok=True)
         np.savez_compressed(destination, vectors=vectors)
