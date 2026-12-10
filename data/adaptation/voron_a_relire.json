@@ -12001,6 +12001,2426 @@
         "reviewer": "",
         "reviewed_at": ""
       }
+    },
+    {
+      "id": "4fe4de591563125a00c46ad401a2443919b5a6692bf06cf0695ea86454b05c1f",
+      "group": "voron-0",
+      "split": "train",
+      "query": "Quelle est la spécification exacte du boulon utilisé pour fixer les aimants dans le verrou ?",
+      "origin_page": 231,
+      "candidates": [
+        {
+          "id": "e63dc92712b50b5dc44c87be41745495e81ea9a2ace341dce3902d91d3db61bd",
+          "text": "WWW.VORONDESIGN.COM HARDWARE - REFERENCES 9 F623 BEARING A ball bearing with a ﬂange used in various gantry locations. MAKERBEAM T-NUT This is a special, longer, T-nut that is only used in the toolhead for securing the belts. M3 SHIMS Not to be confused with stamped washers. These are used in all M3 call-out locations in this manual. 3x6x0.5 DIN 988 ATTENTION BUBBLE This logo denotes steps that are common areas that mistakes can occur. SELF TAPPING SCREW Fastener with a pronounced thread proﬁle that is screwed directly into plastic. VORON HEART Look for Voron heart next to the part. It indicates that this is a part that is usually printed in the accent color. KIT CARD Kit providers often include",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 9
+          },
+          "retrieval_score": 0.5304895428976495
+        },
+        {
+          "id": "22c0ce6491736229e14cc2f1b72f5f7f799046dd680275e4f9592a3a035dd4fb",
+          "text": "WWW.VORONDESIGN.COM HARDWARE - REFERENCES 8 BUTTON HEAD CAP SCREW (BHCS) Metric fastener with a domed shaped head and hex drive. Most commonly found in locations where M3 fasteners are used. ISO 7380-1 FLAT HEAD CAP SCREW (FHCS) Metric fastener with a cone shaped head and a ﬂat top. ISO 10642 SOCKET HEAD CAP SCREW (SHCS) Metric fastener with a cylindrical head and hex drive. The most common fastener used on the Voron. ISO 4762 / DIN 912 PULLEY GT2 pulley used on the motion system of the Voron. HEX NUT Hex nuts couple with bolts to create a tight, secure joint. You’ll see these used in both M2 and M3 variants throughout this guide. ISO 4032 / DIN 934 HEAT",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 8
+          },
+          "retrieval_score": 0.5130887494340216
+        },
+        {
+          "id": "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z AXIS 46 USE A BALL-END DRIVER Use a 2mm ball-end driver to fasten the left screw. M3x8 BHCS PRELOADED NUTS Make sure that 2 of the preloaded nuts are located in the center. M3x12 BHCS Top Back 2 M3 Nuts 46",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 46
+          },
+          "retrieval_score": 0.5060059281674717
+        },
+        {
+          "id": "2440e96eb72003e3582b4600c5c9eae3ad10fed2be153219098e594ab2b9d0a3",
+          "text": "WWW.VORONDESIGN.COM A/B BELTS - X CARRIAGE 140 THREAD LOCKER Use a small amount of thread locker on the threaded holes that these screws go into. If they come loose the toolhead can wobble. M2x6 SHCS LESS IS MORE Certain types of thread lockers can embrittle ABS plastic. Keep thread locking compound in contact with metal components only. A very little amount goes a long way. Clean any excess with a damp paper towel. 140",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 140
+          },
+          "retrieval_score": 0.4842968868134584
+        },
+        {
+          "id": "eec7841a3aafb87a15ab11ac7e9996344890442549395d058399927a0f3b60eb",
+          "text": "WWW.VORONDESIGN.COM A DRIVE 72 NEMA14 Stepper M3x30 BHCS IRISH JIG No, its plastic, but you can use it to help set the pulley height. GT2 20T Pulley 8.5mm GRUB SCREWS AKA THE ROOT OF ALL ISSUES Use thread locker on all grub screws. Loose grub screws account for a large percentage of issues that our users report. Save yourself hours of troubleshooting and apply threadlocker to all grub screws during the build. See the instructions on your threadlocker product. 72",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 72
+          },
+          "retrieval_score": 0.483973636841292
+        },
+        {
+          "id": "ce56c93716924be5cf42c79c7938d80c70c19c896bc03da33b261e9cc13fd8f5",
+          "text": "WWW.VORONDESIGN.COM FRAME - Y RAILS 23 WHERE’S THE NUT!? The instructions won’t call out nuts that were inserted in a previous step, nor nuts that can be easily inserted in the current step. if a screw does NOT thread into a nut we will explicitly state this. You can assume that all screws that enter extrusion slots thread into a nut. NO DROP NUTS (OPTIONAL) 1515 extrusions require nuts to be preloaded during frame assembly. To ease both installation and alignment of these nuts, a number of usermods have been created, often called “No Drop Nuts” They can be found in the usermods github repo. They can be used almost anywhere preloaded nuts are needed. Their compatibility with voron design",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 23
+          },
+          "retrieval_score": 0.4748275952563657
+        },
+        {
+          "id": "7d1e881b2d1bfd58d797fc007412a950de836eb11cccceded11501f8b44ae715",
+          "text": "WWW.VORONDESIGN.COM B DRIVE 78 GRUB SCREWS AKA THE ROOT OF ALL ISSUES Use thread locker on all grub screws. Loose grub screws account for a large percentage of issues that our users report. Save yourself hours of troubleshooting and apply threadlocker to all grub screws during the build. See the instructions on your threadlocker product. NEMA14 Stepper M3x30 BHCS GT2 20T Pulley 17.5mm 78",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 78
+          },
+          "retrieval_score": 0.47160374931037513
+        },
+        {
+          "id": "02f74aaa0aad8c802b303b98c919668e29fd0b5f44acd3afac88c322cf7e8a2f",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z AXIS 30 Preload 3 M3 Nuts* PRELOADING M3 NUTS This call-out means you need to add the speciﬁed number of nuts into the indicated slot/position at this step. You can use an M3 fastener to temporarily ﬁx them in place and prevent the from sliding out of the slot. Preload 3 M3 Nuts *DIRECT DRIVE VS. BOWDEN If you are planning on running a bowden setup, preload an additional 2 for a total of 5 M3 nuts into the marked position. These can be used to mount the bowden extruder. Top Back Top Top Front Back 30",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 30
+          },
+          "retrieval_score": 0.47074869732935326
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "e63dc92712b50b5dc44c87be41745495e81ea9a2ace341dce3902d91d3db61bd": null,
+        "22c0ce6491736229e14cc2f1b72f5f7f799046dd680275e4f9592a3a035dd4fb": null,
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": null,
+        "2440e96eb72003e3582b4600c5c9eae3ad10fed2be153219098e594ab2b9d0a3": null,
+        "eec7841a3aafb87a15ab11ac7e9996344890442549395d058399927a0f3b60eb": null,
+        "ce56c93716924be5cf42c79c7938d80c70c19c896bc03da33b261e9cc13fd8f5": null,
+        "7d1e881b2d1bfd58d797fc007412a950de836eb11cccceded11501f8b44ae715": null,
+        "02f74aaa0aad8c802b303b98c919668e29fd0b5f44acd3afac88c322cf7e8a2f": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "6245ba9cc15bca9863e8e32b976b63ae4eeefa9c0f41abaacc37abe7b03ad567",
+      "group": "voron-0",
+      "split": "train",
+      "query": "Quel est le nom du composant mécanique référencé par le repère 251 dans le document ?",
+      "origin_page": 251,
+      "candidates": [
+        {
+          "id": "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09",
+          "text": "WWW.VORONDESIGN.COM X AXIS 121 CHECK YOUR WORK Compare your assembled parts to the graphic shown here. Pay attention to the pulley orientation and alignment with the bearing stack ups. SIDE VIEW This image shows the rear idler on the left side. SIDE VIEW This image shows the rear idler on the right side. ENDSTOPS?...WHERE WE’RE GOING WE DON’T NEED ENDSTOPS The v0.2 uses sensorless homing on the X and Y axis in place of mechanical endstops. For a guide on setting up sensorless homing, visit https://voron.link/2ictw9i. 121",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 121
+          },
+          "retrieval_score": 0.518672735963984
+        },
+        {
+          "id": "bff94945d0f92c6e1a6df8ad7acec25c10150f5e77563b1a916252b0956e7c28",
+          "text": "WWW.VORONDESIGN.COM TABLE OF CONTENTS 3 Introduction 04 X Axis 114 Hardware 08 A/B Belts 131 Extrusion Prep 12 Print Bed 144 Frame 17 Print Head 156 A/B Drives 68 Electronics & Wiring 190 A/B Idlers 83 Skirts & Panels 213 Z Axis 91 Tophat 235 3",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 3
+          },
+          "retrieval_score": 0.510488813795857
+        },
+        {
+          "id": "b201ef1faed818af9ed0650cc4b53034255b77f9fa316216dbc0e81d59f32e96",
+          "text": "is considered the “Spec” option, the rest of the manual will show this conﬁguration. + + + HE Fan USB to Rpi Part Fans Controller Fan + + + - - - - - + + - USB to Display 209 Filament Sensor",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 209
+          },
+          "retrieval_score": 0.5083792559912523
+        },
+        {
+          "id": "052c27216f9011b588f07b125fc559dbe874839a9ea533ea7a5176fe6b0168df",
+          "text": "WWW.VORONDESIGN.COM PANELS - FRONT 231 MIND THE MAGNET POLARITY To properly function, the magnets in the latch must attract the magnets in the handle. Install all magnets in the latch with the same polarity and test the handle before glueing the magnets. USE SUPERGLUE You can use a drop of superglue to ﬁx the magnets in place if needed. M3x8 BHCS 3x6 Magnet 231",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 231
+          },
+          "retrieval_score": 0.5034595510537091
+        },
+        {
+          "id": "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c",
+          "text": "WWW.VORONDESIGN.COM EXTRUSION TOPHAT 237 B Extrusion M3x10 BHCS Preload 2 M3 Nuts M3x10 BHCS Preload 2 M3 Nuts CTRL+C, CTRL+V Assemble FOUR total of this component. The preloaded nuts will be on the top side and the sides facing out when they get assembled. 4x 237",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 237
+          },
+          "retrieval_score": 0.49700586336801045
+        },
+        {
+          "id": "27e51c674262e6a74e051244af63337028e43f33ce60b1de3cd2b6d4905a520e",
+          "text": "WWW.VORONDESIGN.COM PRINT HEAD 163 M3x25 BHCS HINGE PIN The lower M3x25 screw acts as a hinge pin for the guidler arm, be sure not to over tighten it, check that the guidler can still move smoothly. M3x10 BHCS Mid Body 163",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 163
+          },
+          "retrieval_score": 0.49683179624395307
+        },
+        {
+          "id": "a4639832e46113c1ab1b23c6687677915afdd0382439862c2c0f05f111808bd6",
+          "text": "WWW.VORONDESIGN.COM PANELS 225 M3x6 BHCS Motor Panel 225 UMBILICAL PCB If you are using an aftermarket toolhead board it may have a part which replaces this panel with a power distribution board.",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 225
+          },
+          "retrieval_score": 0.49660201263822623
+        },
+        {
+          "id": "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443",
+          "text": "WWW.VORONDESIGN.COM LEADSCREW 111 ALIGNMENT OF THE LEADSCREW Make sure you motor is positioned approximately in the center of the Z rails then you can tighten the 4 M3x8 BHCS that secure the motor mount to the frame. 111 M3x12 BHCS LOCK IT DOWN Re-tighten or Re-insert the M3x12 screws that we loosened on the previous page.",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 111
+          },
+          "retrieval_score": 0.48901297138809646
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09": null,
+        "bff94945d0f92c6e1a6df8ad7acec25c10150f5e77563b1a916252b0956e7c28": null,
+        "b201ef1faed818af9ed0650cc4b53034255b77f9fa316216dbc0e81d59f32e96": null,
+        "052c27216f9011b588f07b125fc559dbe874839a9ea533ea7a5176fe6b0168df": null,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": null,
+        "27e51c674262e6a74e051244af63337028e43f33ce60b1de3cd2b6d4905a520e": null,
+        "a4639832e46113c1ab1b23c6687677915afdd0382439862c2c0f05f111808bd6": null,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "b8c78dd8376fe4890438ff0581137b4447d6ba841b3d7e0ed20a8aefd825120d",
+      "group": "voron-0",
+      "split": "train",
+      "query": "Quel est le composant nommé 'Z Endstop' et où est-il positionné dans le schéma ?",
+      "origin_page": 209,
+      "candidates": [
+        {
+          "id": "106f09df5ec7db46c3694126fde046e8f2f24d66504cbff438bf1e503878e11c",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z ENDSTOP 49 MIND THE SWITCH ORIENTATION Pay attention to the position of the switch button. REMOVE THE LEVER Remove the metal lever from the endstop switch. Double-check that the orientation of the switch matches the image above. Z Endstop Microswitch M2x10 Self Tapping 49 PREPARE ONE ENDSTOP SWITCH Prepare the switch for Z by soldering wire to the two outer terminal. This will setup the switch in a Normally Closed state which is preferred for endstops.",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 49
+          },
+          "retrieval_score": 0.6023082765088762
+        },
+        {
+          "id": "714437420eb98c9f69591587e3cc77b2b27f4b7cbed2476f7047e2f696faceb7",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z ENDSTOP 50 END-STOP MOUNTING Position the end-stop mount ﬂush with the bottom of the rail. M3x8 BHCS 50",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 50
+          },
+          "retrieval_score": 0.5897504884304542
+        },
+        {
+          "id": "4a88640f55ca220e150ecf1e1ee6ae215648e9b7d7fb5509077331dfe3680040",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z ENDSTOP 51 TEST FUNCTION Carefully slide the bed assembly down and ensure that the carriage triggers the endstop switch. You should hear an audible click. *click* *click* 51",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 51
+          },
+          "retrieval_score": 0.5651994425498325
+        },
+        {
+          "id": "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09",
+          "text": "WWW.VORONDESIGN.COM X AXIS 121 CHECK YOUR WORK Compare your assembled parts to the graphic shown here. Pay attention to the pulley orientation and alignment with the bearing stack ups. SIDE VIEW This image shows the rear idler on the left side. SIDE VIEW This image shows the rear idler on the right side. ENDSTOPS?...WHERE WE’RE GOING WE DON’T NEED ENDSTOPS The v0.2 uses sensorless homing on the X and Y axis in place of mechanical endstops. For a guide on setting up sensorless homing, visit https://voron.link/2ictw9i. 121",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 121
+          },
+          "retrieval_score": 0.5399077610291675
+        },
+        {
+          "id": "9f1d5c0292efc379922b5c32061527b5aabb3bd3cb7040457a66b9c412f6433a",
+          "text": "WWW.VORONDESIGN.COM LEADSCREW 110 ALIGNMENT OF THE BACKLASH NUT Move your bed assembly all the way to the lowest position. We want to make sure that our motor and leadscrew assembly is in line with our T8-nut block and the backlash nut assembly. There is excess room available around the screw holes of the backlash nut to ensure that you can attach the nut and not cause binding in the z axis at its lowest position even if it is slightly off center. 110 TAKE YOUR TIME HERE Loosen these two screws, we are going to ensure that our bed movement is smooth, if you get a grinding noise or skipping of the Z motor when cycling the bed later, this",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 110
+          },
+          "retrieval_score": 0.5084060233052553
+        },
+        {
+          "id": "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z RAILS 26 NO STOPPERS AT THIS END…(YET) Mind the carriage. You may want to use some sticky tape to prevent mishaps. M3x8 BHCS Top Front Back Top Z RAIL POSITIONING Position the end of the rail about 33mm from the extrusion edge. This dimension may have to be adjusted later. Everyone's bed assembly will be slightly different heights. Top 26",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 26
+          },
+          "retrieval_score": 0.5040637629712346
+        },
+        {
+          "id": "61b768920b131a2e08a7153b2df5cd8ec5a04601fbf7e1d867366782cd5ab406",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z AXIS 53 Preload 2 M3 Nuts* 53 *5v POWER If your MCU does not supply 5v power to your Raspberry Pi you are going to need to mount a 5v power source. Adding additional nuts into this slot, beyond the 2 called out here that are for the Z motor mount, can provide a secure mounting point if your 5v psu has screw mounting holes.",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 53
+          },
+          "retrieval_score": 0.4990958948729479
+        },
+        {
+          "id": "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443",
+          "text": "WWW.VORONDESIGN.COM LEADSCREW 111 ALIGNMENT OF THE LEADSCREW Make sure you motor is positioned approximately in the center of the Z rails then you can tighten the 4 M3x8 BHCS that secure the motor mount to the frame. 111 M3x12 BHCS LOCK IT DOWN Re-tighten or Re-insert the M3x12 screws that we loosened on the previous page.",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 111
+          },
+          "retrieval_score": 0.49596791974184873
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "106f09df5ec7db46c3694126fde046e8f2f24d66504cbff438bf1e503878e11c": null,
+        "714437420eb98c9f69591587e3cc77b2b27f4b7cbed2476f7047e2f696faceb7": null,
+        "4a88640f55ca220e150ecf1e1ee6ae215648e9b7d7fb5509077331dfe3680040": null,
+        "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09": null,
+        "9f1d5c0292efc379922b5c32061527b5aabb3bd3cb7040457a66b9c412f6433a": null,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": null,
+        "61b768920b131a2e08a7153b2df5cd8ec5a04601fbf7e1d867366782cd5ab406": null,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "f80abe4afa434a8511a49107da6e88571772ce6fe309c9cc83c7ba1ea36823bf",
+      "group": "voron-0",
+      "split": "train",
+      "query": "Quel est le nom du composant de fixation utilisé pour temporairement attacher le cadre du lit aux montages du lit, en conservant les repères M3x8 BHCS et M3x12 BHCS ?",
+      "origin_page": 41,
+      "candidates": [
+        {
+          "id": "ea8d874e5ee39f0853c9d210ea8863ae601e561cc6355ffa86766af5b9e69249",
+          "text": "WWW.VORONDESIGN.COM FRAME - BED CARRIER 41 TWO STEPS FORWARD, ONE STEP BACK We need to temporarily attach the bed frame to the bed mounts. This is to ensure a proper ﬁt and alignment of your bed assembly. We will be removing these mounts in a few steps to attach them to the rail carriages. M3x8 BHCS M3x8 BHCS M3x12 BHCS M3x12 BHCS 41",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 41
+          },
+          "retrieval_score": 0.6624458944577483
+        },
+        {
+          "id": "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z RAILS 26 NO STOPPERS AT THIS END…(YET) Mind the carriage. You may want to use some sticky tape to prevent mishaps. M3x8 BHCS Top Front Back Top Z RAIL POSITIONING Position the end of the rail about 33mm from the extrusion edge. This dimension may have to be adjusted later. Everyone's bed assembly will be slightly different heights. Top 26",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 26
+          },
+          "retrieval_score": 0.5705302971741711
+        },
+        {
+          "id": "25416a1a1156fd35b3ba23520b43a1cf6d40cd852704dbdd36e37d36d00941d6",
+          "text": "WWW.VORONDESIGN.COM PANELS - REAR 228 M3x12 BHCS M3x8 BHCS Rear Panels SPLIT REAR PANELS Place the 3mm panels in place and secure with panel clips. VHB tape is not needed on panel clips. If you want to use VHB on panel clips you will need thicker clips with room for the 1mm thickness that the tape adds. M3x10 BHCS 228",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 228
+          },
+          "retrieval_score": 0.5548380212428368
+        },
+        {
+          "id": "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443",
+          "text": "WWW.VORONDESIGN.COM LEADSCREW 111 ALIGNMENT OF THE LEADSCREW Make sure you motor is positioned approximately in the center of the Z rails then you can tighten the 4 M3x8 BHCS that secure the motor mount to the frame. 111 M3x12 BHCS LOCK IT DOWN Re-tighten or Re-insert the M3x12 screws that we loosened on the previous page.",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 111
+          },
+          "retrieval_score": 0.5535804064794173
+        },
+        {
+          "id": "d8eb24dc1da883083564ab9cbd070904aea35fafcab4ffa96a9237bfdf27916e",
+          "text": "WWW.VORONDESIGN.COM PRINT BED 150 FULLY TIGHTEN Tighten the nuts to prevent the screws from rotating, you can add thread locker or a small amount of super glue to these nuts. The goal is for the screws to not be able to rotate at all after the nut is tightened. Bottom Front Front Bottom CLEARANCE CLARENCE If you have a kit that includes a different bed frame assembly in place of the stock one, you may need to alter the screw lengths here to maintain adequate Z clearance. M3 Washer M3 Hex Nut M3x40 BHCS 150",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 150
+          },
+          "retrieval_score": 0.5398140631982805
+        },
+        {
+          "id": "22c0ce6491736229e14cc2f1b72f5f7f799046dd680275e4f9592a3a035dd4fb",
+          "text": "WWW.VORONDESIGN.COM HARDWARE - REFERENCES 8 BUTTON HEAD CAP SCREW (BHCS) Metric fastener with a domed shaped head and hex drive. Most commonly found in locations where M3 fasteners are used. ISO 7380-1 FLAT HEAD CAP SCREW (FHCS) Metric fastener with a cone shaped head and a ﬂat top. ISO 10642 SOCKET HEAD CAP SCREW (SHCS) Metric fastener with a cylindrical head and hex drive. The most common fastener used on the Voron. ISO 4762 / DIN 912 PULLEY GT2 pulley used on the motion system of the Voron. HEX NUT Hex nuts couple with bolts to create a tight, secure joint. You’ll see these used in both M2 and M3 variants throughout this guide. ISO 4032 / DIN 934 HEAT",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 8
+          },
+          "retrieval_score": 0.5325491966477329
+        },
+        {
+          "id": "ce309a4c3a45dcaf9eeca27d9720b229b2eae51faf17c4ccb592831ad4abd202",
+          "text": "WWW.VORONDESIGN.COM FRAME - BED CARRIER 38 F Extrusions WHAT DO THE SCREWS GO INTO!? A hex nut can easily be inserted into the extrusion slot at this step to accompany these two screws. Therefore, it is not called out explicitly. You can assume that all screws that enter extrusion slots must have a nut. If a screw does NOT thread into a nut or a tapped extrusion end, we will explicitly state this. You can also reference the CAD assembly as all nuts are present there. M3x12 BHCS M3x8 BHCS M3x8 BHCS 38",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 38
+          },
+          "retrieval_score": 0.5124295820919009
+        },
+        {
+          "id": "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c",
+          "text": "WWW.VORONDESIGN.COM EXTRUSION TOPHAT 238 WRENCH ACCESS Use a 2mm hex driver to tighten the four M3x10 BHCSs behind the access holes. Assembling these parts on a ﬂat surface is recommended to help ensure the connections are orthogonal. J Extrusions 238",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 238
+          },
+          "retrieval_score": 0.5114320662351515
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "ea8d874e5ee39f0853c9d210ea8863ae601e561cc6355ffa86766af5b9e69249": null,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": null,
+        "25416a1a1156fd35b3ba23520b43a1cf6d40cd852704dbdd36e37d36d00941d6": null,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": null,
+        "d8eb24dc1da883083564ab9cbd070904aea35fafcab4ffa96a9237bfdf27916e": null,
+        "22c0ce6491736229e14cc2f1b72f5f7f799046dd680275e4f9592a3a035dd4fb": null,
+        "ce309a4c3a45dcaf9eeca27d9720b229b2eae51faf17c4ccb592831ad4abd202": null,
+        "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "28846e09b6b7c4070d4835d61044b15105f87946bac6104336d02a5d8fccda9b",
+      "group": "voron-0",
+      "split": "train",
+      "query": "Quel est le nom du composant dont la taille est indiquée comme M3x10 BHCS et qui est associé à la tête d'impression ?",
+      "origin_page": 178,
+      "candidates": [
+        {
+          "id": "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc",
+          "text": "WWW.VORONDESIGN.COM PRINT HEAD 175 DESIGN WITH INTENT The screw hole on the right of the motor plate is slotted to allow proper gear mesh adjustment. This is also called “backlash.” The M3x10 BHCS we are inserting here will need to be loose until proper backlash is found. M3x10 BHCS (LOOSE) M3x10mm…ARE YOU SURE? Yes. these screws need to have extra thread on the back side to attach spacers for the strain relief. If you are using a toolhead PCB you still need the extra thread and spacers. 175",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 175
+          },
+          "retrieval_score": 0.6299772082040289
+        },
+        {
+          "id": "2f6ab66bc98dcf00ef1be62ea93ecfdc216c415cd5dbf1af9a6dff2517d370a6",
+          "text": "WWW.VORONDESIGN.COM PRINT HEAD 174 GETTING GEARED UP We are only slightly tightening this M3x10 for now. We will be setting the proper gear mesh before fully tightening the motor to the rear of the print head. Pancake Stepper Motor M3x10 BHCS 174",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 174
+          },
+          "retrieval_score": 0.6189705713652841
+        },
+        {
+          "id": "95d9102b43b2e53fdf9f70c31515a7da6a241616bd1a0802463658b0bf0828e5",
+          "text": "WWW.VORONDESIGN.COM PRINT HEAD 165 M3x6 BHCS M3x10 BHCS M3x6 BHCS 165",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 165
+          },
+          "retrieval_score": 0.6152986697972074
+        },
+        {
+          "id": "ebf5c0ee0a527a2fb95735c69b45518517976be5d264d84d04110007122947f5",
+          "text": "WWW.VORONDESIGN.COM PRINT HEAD 185 M3x16 BHCS 185",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 185
+          },
+          "retrieval_score": 0.6102013643181254
+        },
+        {
+          "id": "be0f3d7434789c8e2fbf3dd632d899f16115e1d9925d61cefa5d221a02f15713",
+          "text": "WWW.VORONDESIGN.COM PRINT HEAD - HOTEND 183 M3x35 BHCS 183",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 183
+          },
+          "retrieval_score": 0.5971537313329267
+        },
+        {
+          "id": "8ca65824ade028cc1390ffe0f98aab74c5a73f533b08650e48273ad1a75a50f7",
+          "text": "WWW.VORONDESIGN.COM PRINT HEAD 178 BETTER SAFE THAN SORRY After tightening down these 2 screws, be sure to re-check that you still have proper gear meshing and that you still get light teeth marks on the ﬁlament when it is fed through the extruder so there are no surprises when the time comes to push plastic. M3x10 BHCS 178",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 178
+          },
+          "retrieval_score": 0.5891409373820136
+        },
+        {
+          "id": "a2c2f867b288b931b2679b6caae32b21669a2d42cb5d83a9d32b551ea80dd688",
+          "text": "WWW.VORONDESIGN.COM PRINT HEAD - STRAIN RELIEF 186 SPACERS The strain relief spacers thread onto the exposed portion of these two M3x10 BHCS that were installed earlier. If you are having trouble with breaking the spacers, metal version are commonly sold online “20mm m3 standoffs” Strain Relief Spacer M3x6 BHCS M3x8 BHCS 186",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 186
+          },
+          "retrieval_score": 0.5884599796714343
+        },
+        {
+          "id": "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c",
+          "text": "WWW.VORONDESIGN.COM EXTRUSION TOPHAT 237 B Extrusion M3x10 BHCS Preload 2 M3 Nuts M3x10 BHCS Preload 2 M3 Nuts CTRL+C, CTRL+V Assemble FOUR total of this component. The preloaded nuts will be on the top side and the sides facing out when they get assembled. 4x 237",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 237
+          },
+          "retrieval_score": 0.585483930270551
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": null,
+        "2f6ab66bc98dcf00ef1be62ea93ecfdc216c415cd5dbf1af9a6dff2517d370a6": null,
+        "95d9102b43b2e53fdf9f70c31515a7da6a241616bd1a0802463658b0bf0828e5": null,
+        "ebf5c0ee0a527a2fb95735c69b45518517976be5d264d84d04110007122947f5": null,
+        "be0f3d7434789c8e2fbf3dd632d899f16115e1d9925d61cefa5d221a02f15713": null,
+        "8ca65824ade028cc1390ffe0f98aab74c5a73f533b08650e48273ad1a75a50f7": null,
+        "a2c2f867b288b931b2679b6caae32b21669a2d42cb5d83a9d32b551ea80dd688": null,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "61b80799e53cd83bdf7b7b4c92e2e40cd92675370912abe3922db45beaf7c3f3",
+      "group": "voron-0",
+      "split": "train",
+      "query": "Quel est le composant à vérifier pour s'assurer qu'il est plat et coplanaire avec la surface adjacente, afin d'éviter le blocage des rails Z ?",
+      "origin_page": 42,
+      "candidates": [
+        {
+          "id": "00737c688cd1e0159aca8ea14f9d3d927b7d410d85deba6a45c3ba3779f042af",
+          "text": "WWW.VORONDESIGN.COM FRAME - BED CARRIER 42 CHECK BED MOUNT FLATNESS These two surfaces MUST be coplanar to prevent binding of the Z rails. Lightly ﬂat sanding both surfaces while they are mounted to the bed frame can ensure a quality ﬁt down the line. 42",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 42
+          },
+          "retrieval_score": 0.6680370339979915
+        },
+        {
+          "id": "f1f11bf40ecdeb1ccb468d7a24f18ce75c32d3cfb8525357ee0efd6b2d264099",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z AXIS 48 MORE TRAMMING Check for any binding or snags while moving the bed carrier up and down the rails. The bed carrier must be able to move freely along the entire length of the rail. If it does not, loosen the blind joints of the Z extrusions and repeat the steps from the previous page. EVEN MORE TRAMMING Move the bed carrier back to the top and then tighten screw number 3. Do one last check to ensure that your bed carrier has smooth motion up and down and there is no binding. Double check that the two distance measurements are as equal to one another as you can get, this will ensure that your",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 48
+          },
+          "retrieval_score": 0.5770342496179254
+        },
+        {
+          "id": "ad775f04bc6bea496388846c93a08556ef563770d1272c1ca3eee50411a21c26",
+          "text": "WWW.VORONDESIGN.COM X AXIS 126 FULL RANGE OF MOTION Check for smooth motion front to back. You should be able to push ﬁrmly and the X axis will move the full travel on it’s own, and not get stuck in the middle of the rails. If it does not, you need to continue deracking. We need the Y rails to be perfectly parallel to each other and not angled inward or outward at the front of the machine 126",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 126
+          },
+          "retrieval_score": 0.5672419574566243
+        },
+        {
+          "id": "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z RAILS 26 NO STOPPERS AT THIS END…(YET) Mind the carriage. You may want to use some sticky tape to prevent mishaps. M3x8 BHCS Top Front Back Top Z RAIL POSITIONING Position the end of the rail about 33mm from the extrusion edge. This dimension may have to be adjusted later. Everyone's bed assembly will be slightly different heights. Top 26",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 26
+          },
+          "retrieval_score": 0.5639857993282948
+        },
+        {
+          "id": "475fd395e879da13c79125834765850dd1b7b501ab6fa17f8611b0f65a8a71ee",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z AXIS 47 TRAMMING Loosen these three screws and bring your bed assembly all the way to the bottom. Now that the Z rails are properly spaced and the bed assembly is in position, you can tighten screw number 1. 1 3 SQUARING Move the bed assembly to the top and ensure that your Z extrusions are perpendicular to the frame, then tighten screw number 2. This should set the extrusion spacing at the top of the Z rails. 90 Top 2 3 2 47",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 47
+          },
+          "retrieval_score": 0.5521513627864548
+        },
+        {
+          "id": "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443",
+          "text": "WWW.VORONDESIGN.COM LEADSCREW 111 ALIGNMENT OF THE LEADSCREW Make sure you motor is positioned approximately in the center of the Z rails then you can tighten the 4 M3x8 BHCS that secure the motor mount to the frame. 111 M3x12 BHCS LOCK IT DOWN Re-tighten or Re-insert the M3x12 screws that we loosened on the previous page.",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 111
+          },
+          "retrieval_score": 0.551333432193636
+        },
+        {
+          "id": "38d89ea95aca7d31657b06d1481e1723d46d8a7306b27ffb31f69fd029f6a3ee",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z AXIS 34 ADJUST POSITIONING Adjust the position of the Z rails to roughly match the dimensions shown on the right. We will ﬁnalize this spacing in the next few steps; it is not a critical dimension at this point. Ensure that the extrusions are parallel to each other as this will help when tramming the Z axis. ~58mm ~58mm 90° 90° Top 34",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 34
+          },
+          "retrieval_score": 0.5505861113938362
+        },
+        {
+          "id": "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z RAILS 25 RAIL INSTALLATION GUIDES Use the guides to position the rail in the center of the extrusion prior to fastening the screws. Top Front Back Top MGN7 Rails M2x6 SHCS Bottom 25",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 25
+          },
+          "retrieval_score": 0.5443760286261254
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "00737c688cd1e0159aca8ea14f9d3d927b7d410d85deba6a45c3ba3779f042af": null,
+        "f1f11bf40ecdeb1ccb468d7a24f18ce75c32d3cfb8525357ee0efd6b2d264099": null,
+        "ad775f04bc6bea496388846c93a08556ef563770d1272c1ca3eee50411a21c26": null,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": null,
+        "475fd395e879da13c79125834765850dd1b7b501ab6fa17f8611b0f65a8a71ee": null,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": null,
+        "38d89ea95aca7d31657b06d1481e1723d46d8a7306b27ffb31f69fd029f6a3ee": null,
+        "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "e9e2d95a02cc38cec5016f9bfaa387d9b76308fb8ea5dd285da859817a44d013",
+      "group": "voron-0",
+      "split": "train",
+      "query": "Quel est le composant à fixer avec les clips de panneau arrière, et où doit-il être positionné par rapport aux vis qui dépassent de 5 mm des extrusions ?",
+      "origin_page": 244,
+      "candidates": [
+        {
+          "id": "6529d44405f982338f62b982640c7aa47b81742bc11c24019e4d7f0188f38be9",
+          "text": "WWW.VORONDESIGN.COM EXTRUSION TOPHAT 244 REAR PANEL Place the rear acrylic panel in place and secure with panel clips. VHB tape is not needed on panel clips. The rear panels needs to be opposite the side that has the screws protruding 5mm from the extrusions. TOPHAT HINGES The hinges can be loosely attached at this step. We will ﬁnalize their vertical position on the next page so that they align perfectly with the lower hinge pieces. M3x8 BHCS 244",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 244
+          },
+          "retrieval_score": 0.6509840999817469
+        },
+        {
+          "id": "d9bfb3b41abd916cf43f20be99f5dfdef832da40e0d50f9d558c633fc002333e",
+          "text": "WWW.VORONDESIGN.COM EXTRUSION TOPHAT 243 M3x8 BHCS FRONT & SIDE PANELS Place the side acrylic panel in place and secure with panel clips. VHB tape is not needed on panel clips. 243",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 243
+          },
+          "retrieval_score": 0.6135903145580313
+        },
+        {
+          "id": "e5fa2aecb5cb33d64f3f3d9d169dca64b5b1aa8c1da7ea5320741b796e6ed0b8",
+          "text": "WWW.VORONDESIGN.COM MID PANEL 192 Bottom Top M3x6 BHCS 192 SECURE THE REAR PANEL Secure the rear panel to preloaded nuts. The two empty holes are for the bowden extruder which uses an alternate, older, toolhead. Attach the DIN cleats in your desired location. Alternatively you can skip the DIN cleats and attach the board mounts directly to the mid-panel.",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 192
+          },
+          "retrieval_score": 0.609819416872196
+        },
+        {
+          "id": "4a127687741a8e394a730d5d58f06dd7cd49de1fbc2e26aaec932ce77e24a942",
+          "text": "WWW.VORONDESIGN.COM EXTRUSION TOPHAT 242 M3x8 BHCS TOP PANEL Place the 3mm acrylic top panel in place and secure with panel clips. VHB tape is not needed on panel clips. 242",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 242
+          },
+          "retrieval_score": 0.5981860735027241
+        },
+        {
+          "id": "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z RAILS 25 RAIL INSTALLATION GUIDES Use the guides to position the rail in the center of the extrusion prior to fastening the screws. Top Front Back Top MGN7 Rails M2x6 SHCS Bottom 25",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 25
+          },
+          "retrieval_score": 0.5962366520080878
+        },
+        {
+          "id": "ea287679b3cf849e3c28947562483fba6e7e6c00b7c74059af96b0cb561d6027",
+          "text": "WWW.VORONDESIGN.COM X AXIS 119 M2x6 SHCS MGN7 Rail A Extrusion RAIL INSTALLATION GUIDE Use the guides to position the rail in the center of the extrusion prior to fastening the screws. Preload 2 M3 Nuts Preload 2 M3 Nuts 119",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 119
+          },
+          "retrieval_score": 0.5957444877355114
+        },
+        {
+          "id": "94d68b0298e509ea6b2e968f51f5ade294e841a87b0cfc007f5bfb3f92be2c15",
+          "text": "WWW.VORONDESIGN.COM EXTRUSION TOPHAT 239 CAM LOCK FUNCTION In order for the hinged tophat to lock correctly, these two screws need to be ﬁxed at 5mm. Use thread locker to keep them in place. 5mm FRONT/REAR FRAME The front of the tophat will have the two M3x10mm BHCS in the bottom of the “J Extrusions” for locking to the printer frame. M3x10 BHCS Front Back 239",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 239
+          },
+          "retrieval_score": 0.5941543024405572
+        },
+        {
+          "id": "2e51a8bca926afdbebcdba262fd9511e33534829c3c92c9a4fa6673128a55bd9",
+          "text": "WWW.VORONDESIGN.COM FRAME 54 E Extrusions WRENCH ACCESS Use a 2mm hex drive to tighten the screws behind the access holes. 54",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 54
+          },
+          "retrieval_score": 0.5939605758048657
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "6529d44405f982338f62b982640c7aa47b81742bc11c24019e4d7f0188f38be9": null,
+        "d9bfb3b41abd916cf43f20be99f5dfdef832da40e0d50f9d558c633fc002333e": null,
+        "e5fa2aecb5cb33d64f3f3d9d169dca64b5b1aa8c1da7ea5320741b796e6ed0b8": null,
+        "4a127687741a8e394a730d5d58f06dd7cd49de1fbc2e26aaec932ce77e24a942": null,
+        "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967": null,
+        "ea287679b3cf849e3c28947562483fba6e7e6c00b7c74059af96b0cb561d6027": null,
+        "94d68b0298e509ea6b2e968f51f5ade294e841a87b0cfc007f5bfb3f92be2c15": null,
+        "2e51a8bca926afdbebcdba262fd9511e33534829c3c92c9a4fa6673128a55bd9": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "3662f06fb97314e3b39795943f3b84219048c7609eaf82236d134ec6352f196a",
+      "group": "voron-0",
+      "split": "train",
+      "query": "Quel est le composant à fixer avec des vis M3x10 BHCS dans le cadre de l'assemblage du panneau moteur ?",
+      "origin_page": 224,
+      "candidates": [
+        {
+          "id": "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc",
+          "text": "WWW.VORONDESIGN.COM PRINT HEAD 175 DESIGN WITH INTENT The screw hole on the right of the motor plate is slotted to allow proper gear mesh adjustment. This is also called “backlash.” The M3x10 BHCS we are inserting here will need to be loose until proper backlash is found. M3x10 BHCS (LOOSE) M3x10mm…ARE YOU SURE? Yes. these screws need to have extra thread on the back side to attach spacers for the strain relief. If you are using a toolhead PCB you still need the extra thread and spacers. 175",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 175
+          },
+          "retrieval_score": 0.6449577574369032
+        },
+        {
+          "id": "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443",
+          "text": "WWW.VORONDESIGN.COM LEADSCREW 111 ALIGNMENT OF THE LEADSCREW Make sure you motor is positioned approximately in the center of the Z rails then you can tighten the 4 M3x8 BHCS that secure the motor mount to the frame. 111 M3x12 BHCS LOCK IT DOWN Re-tighten or Re-insert the M3x12 screws that we loosened on the previous page.",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 111
+          },
+          "retrieval_score": 0.6404411964996555
+        },
+        {
+          "id": "2f6ab66bc98dcf00ef1be62ea93ecfdc216c415cd5dbf1af9a6dff2517d370a6",
+          "text": "WWW.VORONDESIGN.COM PRINT HEAD 174 GETTING GEARED UP We are only slightly tightening this M3x10 for now. We will be setting the proper gear mesh before fully tightening the motor to the rear of the print head. Pancake Stepper Motor M3x10 BHCS 174",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 174
+          },
+          "retrieval_score": 0.6044399579881763
+        },
+        {
+          "id": "f1bfdaa1bdea1da01a97607eecd50e71dc08557e5cb25751dc9067a82c6163bf",
+          "text": "WWW.VORONDESIGN.COM EXTRUSION TOPHAT 245 ATTACH TOPHAT Attach Top Hinge to Bottom Hinge with M3x12 BHCS. Carefully screw these bolts into the plastic part. Be careful threading screws directly into plastic! If you over-tighten the screws, then you may strip out the plastic. M3x12 BHCS 245",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 245
+          },
+          "retrieval_score": 0.5942686769557199
+        },
+        {
+          "id": "fc4300aaf5497771c3a9eefe190317a09b37eafe6736a7ef460163a8761c9c86",
+          "text": "WWW.VORONDESIGN.COM Z AXIS - LEADSCREW 107 M3x8 BHCS M3x8 BHCS M3x6 BHCS APPLY LUBRICATION Apply a thin layer of grease to the leadscrew to prevent rust and ensure a smooth operation. If you are using a POM nut with a teﬂon coated leadscrew, additional lubrication is not needed. NEMA17 Pancake Motor WIRING The direction of the motor wires does not matter, use whatever makes the most sense for your electronics layout. 107",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 107
+          },
+          "retrieval_score": 0.590489686018169
+        },
+        {
+          "id": "27e51c674262e6a74e051244af63337028e43f33ce60b1de3cd2b6d4905a520e",
+          "text": "WWW.VORONDESIGN.COM PRINT HEAD 163 M3x25 BHCS HINGE PIN The lower M3x25 screw acts as a hinge pin for the guidler arm, be sure not to over tighten it, check that the guidler can still move smoothly. M3x10 BHCS Mid Body 163",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 163
+          },
+          "retrieval_score": 0.5888075027454643
+        },
+        {
+          "id": "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z AXIS 46 USE A BALL-END DRIVER Use a 2mm ball-end driver to fasten the left screw. M3x8 BHCS PRELOADED NUTS Make sure that 2 of the preloaded nuts are located in the center. M3x12 BHCS Top Back 2 M3 Nuts 46",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 46
+          },
+          "retrieval_score": 0.5828150505629078
+        },
+        {
+          "id": "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c",
+          "text": "WWW.VORONDESIGN.COM EXTRUSION TOPHAT 238 WRENCH ACCESS Use a 2mm hex driver to tighten the four M3x10 BHCSs behind the access holes. Assembling these parts on a ﬂat surface is recommended to help ensure the connections are orthogonal. J Extrusions 238",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 238
+          },
+          "retrieval_score": 0.5796288259355178
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": null,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": null,
+        "2f6ab66bc98dcf00ef1be62ea93ecfdc216c415cd5dbf1af9a6dff2517d370a6": null,
+        "f1bfdaa1bdea1da01a97607eecd50e71dc08557e5cb25751dc9067a82c6163bf": null,
+        "fc4300aaf5497771c3a9eefe190317a09b37eafe6736a7ef460163a8761c9c86": null,
+        "27e51c674262e6a74e051244af63337028e43f33ce60b1de3cd2b6d4905a520e": null,
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": null,
+        "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "79609adc158278dd984a972c7b30324d991ef5765004ea04825f4679d55db1e2",
+      "group": "voron-0",
+      "split": "train",
+      "query": "Quel est le composant mécanique à travers lequel les courroies doivent être passées dans le X-carriage, selon les instructions de montage ?",
+      "origin_page": 136,
+      "candidates": [
+        {
+          "id": "ad775f04bc6bea496388846c93a08556ef563770d1272c1ca3eee50411a21c26",
+          "text": "WWW.VORONDESIGN.COM X AXIS 126 FULL RANGE OF MOTION Check for smooth motion front to back. You should be able to push ﬁrmly and the X axis will move the full travel on it’s own, and not get stuck in the middle of the rails. If it does not, you need to continue deracking. We need the Y rails to be perfectly parallel to each other and not angled inward or outward at the front of the machine 126",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 126
+          },
+          "retrieval_score": 0.5717679296590751
+        },
+        {
+          "id": "cd95516837bf1de6056af5cd09270e142ee87b3f5c19ff9d72edf11b2523a7eb",
+          "text": "WWW.VORONDESIGN.COM A/B BELTS - X CARRIAGE 136 RUNNING THE BELTS Thread the ends of the belts through the X carriage like so, a pick tool can be helpful here, begin tightening the screw on one of the Makerbeam nuts. It is easiest to attach one end of each belt ﬁrst, run them through the printer, and then thread the other end through the X-carriage part and then beginning the tensioning process. Before we run the belts, make sure your tensioner knobs are as loose as possible and your motors are as far to the outside of the printer as they can be. A B 136",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 136
+          },
+          "retrieval_score": 0.5658046719351686
+        },
+        {
+          "id": "dc1374f00db75e1030e080c26a3cfc2950dc2f703cfc3d8d02cd1197e83cb0ba",
+          "text": "WWW.VORONDESIGN.COM X AXIS 120 M3x6 BHCS M3x12 BHCS Preload 2 M3 Nuts DON’T TIGHTEN Leave all 6 of these screws slightly loose. We need to attach the XY joints to the Y carriages before locking them down to the gantry. 120",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 120
+          },
+          "retrieval_score": 0.5648682868614847
+        },
+        {
+          "id": "99fd579688d255ecdb601d184be23011330be0dd6879522d628eaf4ecaf55407",
+          "text": "WWW.VORONDESIGN.COM X AXIS 123 SPREAD THEM OUTWARDS With the gantry at the rearmost position, spread the X/Y joints outward so that they contact the carriage faces. 123",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 123
+          },
+          "retrieval_score": 0.5541681514538286
+        },
+        {
+          "id": "b79e2d2ff6f1386a98c6814e69bd4cad504e927b9a5e42253afbd090fc02e261",
+          "text": "WWW.VORONDESIGN.COM A/B BELTS - X CARRIAGE 139 SECURING THE BELTS Once you have run each belt, you can thread the loose ends through the x carriage and begin to pull them tight. We started with equal length belts so you can ensure equal tightness by counting the number of belt teeth showing on each free end. SECURING THE BELTS CONT. Snug up the second makerbeam nut enough that you can pull the belt end through the channel and feel each tooth click past the opening. Once you have the belts sufﬁciently tight by hand you can proceed to mounting the X-carriage to the gantry. Do not trim the belts to ﬁnal length yet. We will continue the belt tightening with",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 139
+          },
+          "retrieval_score": 0.5514767139365243
+        },
+        {
+          "id": "ea287679b3cf849e3c28947562483fba6e7e6c00b7c74059af96b0cb561d6027",
+          "text": "WWW.VORONDESIGN.COM X AXIS 119 M2x6 SHCS MGN7 Rail A Extrusion RAIL INSTALLATION GUIDE Use the guides to position the rail in the center of the extrusion prior to fastening the screws. Preload 2 M3 Nuts Preload 2 M3 Nuts 119",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 119
+          },
+          "retrieval_score": 0.5481016266391667
+        },
+        {
+          "id": "80bf55d56f920d4c97e40602a34e7b4038b3e93f86d3d0fd9b55f41e6e662aca",
+          "text": "can proceed to mounting the X-carriage to the gantry. Do not trim the belts to ﬁnal length yet. We will continue the belt tightening with the tension knobs after the part is mounted. B A 139",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 139
+          },
+          "retrieval_score": 0.5452199594579723
+        },
+        {
+          "id": "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09",
+          "text": "WWW.VORONDESIGN.COM X AXIS 121 CHECK YOUR WORK Compare your assembled parts to the graphic shown here. Pay attention to the pulley orientation and alignment with the bearing stack ups. SIDE VIEW This image shows the rear idler on the left side. SIDE VIEW This image shows the rear idler on the right side. ENDSTOPS?...WHERE WE’RE GOING WE DON’T NEED ENDSTOPS The v0.2 uses sensorless homing on the X and Y axis in place of mechanical endstops. For a guide on setting up sensorless homing, visit https://voron.link/2ictw9i. 121",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 121
+          },
+          "retrieval_score": 0.5419878701321498
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "ad775f04bc6bea496388846c93a08556ef563770d1272c1ca3eee50411a21c26": null,
+        "cd95516837bf1de6056af5cd09270e142ee87b3f5c19ff9d72edf11b2523a7eb": null,
+        "dc1374f00db75e1030e080c26a3cfc2950dc2f703cfc3d8d02cd1197e83cb0ba": null,
+        "99fd579688d255ecdb601d184be23011330be0dd6879522d628eaf4ecaf55407": null,
+        "b79e2d2ff6f1386a98c6814e69bd4cad504e927b9a5e42253afbd090fc02e261": null,
+        "ea287679b3cf849e3c28947562483fba6e7e6c00b7c74059af96b0cb561d6027": null,
+        "80bf55d56f920d4c97e40602a34e7b4038b3e93f86d3d0fd9b55f41e6e662aca": null,
+        "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "fb25c80480917ade6219c60ed27e30fad2f354b80cc7ad45d918d652134d3e78",
+      "group": "voron-0",
+      "split": "train",
+      "query": "Quel est le composant nommé 'B Extrusion' et quel est son type de fixation avec les vis M3x10 BHCS et les rondelles de précharge ?",
+      "origin_page": 237,
+      "candidates": [
+        {
+          "id": "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c",
+          "text": "WWW.VORONDESIGN.COM EXTRUSION TOPHAT 237 B Extrusion M3x10 BHCS Preload 2 M3 Nuts M3x10 BHCS Preload 2 M3 Nuts CTRL+C, CTRL+V Assemble FOUR total of this component. The preloaded nuts will be on the top side and the sides facing out when they get assembled. 4x 237",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 237
+          },
+          "retrieval_score": 0.6811464780356312
+        },
+        {
+          "id": "6a55299e50337a5846d8c7dc855e915c2b6a4d5f8671b4bd1db256ec39624651",
+          "text": "WWW.VORONDESIGN.COM FRAME - Z AXIS 27 B Extrusion PRELOADING M3 NUTS Insert 2 additional M3 nuts into the highlighted slot between the ones added to afﬁx the M3x6. They will be used to attach the Z stepper mount in a later step. Preloading will be a common theme going forward as you continue the build, PAY ATTENTION to the preload callouts. These preload callouts refer to EXTRA nuts in addition to the ones needed for the screws in each step. M3x6 BHCS M3x10 BHCS M3x10 BHCS Preload 2 M3 Nuts Top Top Front Back Bottom Extrusion Top Extrusion 27",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 27
+          },
+          "retrieval_score": 0.6486143988491134
+        },
+        {
+          "id": "ae8851d942909efd5906fad639ba11f0fb556790cd6e0cca6eb04814d1069bc2",
+          "text": "WWW.VORONDESIGN.COM FRAME 61 Preload 4 M3 Nuts PRELOADED NUTS Preload the nuts into the bottom facing channel. The skirts will mount to them. B Extrusion M3x10 BHCS LOOSEY GOOSEY The front lower extrusion is just sitting on the deck panel at this time. It will get secured in the next few steps. 61",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 61
+          },
+          "retrieval_score": 0.631664422750952
+        },
+        {
+          "id": "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c",
+          "text": "WWW.VORONDESIGN.COM EXTRUSION TOPHAT 238 WRENCH ACCESS Use a 2mm hex driver to tighten the four M3x10 BHCSs behind the access holes. Assembling these parts on a ﬂat surface is recommended to help ensure the connections are orthogonal. J Extrusions 238",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 238
+          },
+          "retrieval_score": 0.6156943075415306
+        },
+        {
+          "id": "0fbe381c6cb9041cdbaa3082a2df2a4de3b7e70995ee6dc04dcc90f893b72a1b",
+          "text": "WWW.VORONDESIGN.COM A/B DRIVES 81 PRELOADED NUTS The screws are fastened into the preloaded nuts. Slide the nuts into position prior to placing the part. THE PRINTER GOES BA!...LIKE A SHEEP The B drive goes on the left and the A drive goes on the right. M3x35 BHCS SECURE THE DRIVE UNITS The two rear screws attach to the threaded frame ends, the two forward screws attach to preloaded nuts. Don't forget to remove the temporary m3 nuts if you installed them earlier. B A 81",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 81
+          },
+          "retrieval_score": 0.6047191286993229
+        },
+        {
+          "id": "140a857229b8a6b92ad46bdd544ec30bcedfbc3f117df6b6ca96844d7f375a7d",
+          "text": "WWW.VORONDESIGN.COM X AXIS 128 M3x10 BHCS IDLER CAM LOCK Remove both cam locks to allow for extrusion installation fasteners. Then slide ‘em right back in. 128",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 128
+          },
+          "retrieval_score": 0.5939746653811714
+        },
+        {
+          "id": "5301775f1d7dd1415c9ba9d8a3bd8232b61203818fea0eb789d7123b3742dc29",
+          "text": "WWW.VORONDESIGN.COM HARDWARE - BLIND JOINTS 10 BLIND JOINT BASICS Blind Joints provide a cost-effective and rigid assembly method. The head of the BHCS is slid into the channel of another extrusion and securely fastened through a small access hole in the extrusion. If you’ve never assembled one before we recommend you watch the linked guide. https://voron.link/onjwmcd 10",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 10
+          },
+          "retrieval_score": 0.5908714176613493
+        },
+        {
+          "id": "ce309a4c3a45dcaf9eeca27d9720b229b2eae51faf17c4ccb592831ad4abd202",
+          "text": "WWW.VORONDESIGN.COM FRAME - BED CARRIER 38 F Extrusions WHAT DO THE SCREWS GO INTO!? A hex nut can easily be inserted into the extrusion slot at this step to accompany these two screws. Therefore, it is not called out explicitly. You can assume that all screws that enter extrusion slots must have a nut. If a screw does NOT thread into a nut or a tapped extrusion end, we will explicitly state this. You can also reference the CAD assembly as all nuts are present there. M3x12 BHCS M3x8 BHCS M3x8 BHCS 38",
+          "source": {
+            "version": "0.2r1",
+            "sha256": "5d9af5a34304c751799c4ab71d9d42ed0c3ebc20b14df4b612d332ce1cb44b6f",
+            "path": "data/raw/Voron-0.pdf",
+            "document_id": "voron-0",
+            "page": 38
+          },
+          "retrieval_score": 0.5852904990169698
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": null,
+        "6a55299e50337a5846d8c7dc855e915c2b6a4d5f8671b4bd1db256ec39624651": null,
+        "ae8851d942909efd5906fad639ba11f0fb556790cd6e0cca6eb04814d1069bc2": null,
+        "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c": null,
+        "0fbe381c6cb9041cdbaa3082a2df2a4de3b7e70995ee6dc04dcc90f893b72a1b": null,
+        "140a857229b8a6b92ad46bdd544ec30bcedfbc3f117df6b6ca96844d7f375a7d": null,
+        "5301775f1d7dd1415c9ba9d8a3bd8232b61203818fea0eb789d7123b3742dc29": null,
+        "ce309a4c3a45dcaf9eeca27d9720b229b2eae51faf17c4ccb592831ad4abd202": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "9a26847013d951a25cf50bd23486d4b1f966ac5858d061bf381153db8c3550e8",
+      "group": "voron-2",
+      "split": "dev",
+      "query": "Quel est le composant mécanique nommé \"HOTEND\" et quel est son rôle dans le système ?",
+      "origin_page": 196,
+      "candidates": [
+        {
+          "id": "ab947af9ddd00b566dcbd9b0fc3f717451770e1a9d40a75fdfde085a1d46ce79",
+          "text": "196 WWW.VORONDESIGN.COM HOTEND HEATER 2x 0.5mm²(AWG20) or larger PART COOLING FAN 2x 0.25mm²(AWG24) or larger HOTEND COOLING FAN 2x 0.25mm²(AWG24) or larger EXTRUDER MOTOR 4x 0.25mm²(AWG24) or larger HOTEND THERMISTOR 2x 0.25mm²(AWG24) or larger INDUCTIVE PROBE 3x 0.25mm²(AWG24) or larger WIRES, DRAG CHAINS AND CRIMPS The wires attached to the probe, fans, heater, etc. are usually not rated for use in drag chains. Add crimp connectors at the toolhead and run suitable wire down the drag chains. Refer to the sourcing guide for options. HOTEND To Controller Board OPTION: TOOLHEAD PCB If you are planing to use a toolhead PCB consult the Board manufacturer for wiring instructions.",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 196
+          },
+          "retrieval_score": 0.5180080240159851
+        },
+        {
+          "id": "22bc46c8cc8e656635a068dd57603e64886ab33a252d8e2a9e36331de0602e22",
+          "text": "206 WWW.VORONDESIGN.COM Z+ Y+ X+ PWR IN BED OUT E0 OUT E1 OUT E2 OUT FAN0 FAN1 FAN2 TE0 TB X- Y- Z- M0 M1 M2 M3 M4 M5 M6 EXP1 EXP2 FAN6 BED IN MOT PWR IN E3 OUT FAN3 FAN4 FAN5 FAN7 RGB EXTRUDER MOTOR 4x 0.25mm²(AWG24) or larger HOTEND HEATER 2x 0.5mm²(AWG20) or larger HOTEND THERMISTOR 2x 0.25mm²(AWG24) or larger To Hotend + - CONTROLLER WIRING",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 206
+          },
+          "retrieval_score": 0.5067027654329171
+        },
+        {
+          "id": "657086cd7d266913a3102b1dc8d88bf6992bac22e47fee3353320c7fa1b19f78",
+          "text": "31 WWW.VORONDESIGN.COM https://voron.link/m5ybt4d HEAT SET INSERTS This design relies heavily on heat set inserts. Make sure you have the proper inserts (check the hardware reference for a close up picture and the BOM for dimensions). If you’ve never worked with heat set inserts before we recommend you watch the linked guide. Heat Set Insert PREPARATION",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 31
+          },
+          "retrieval_score": 0.49810779607447736
+        },
+        {
+          "id": "c64bf094ad495a14035904e2bf5ac37f8c8577f38e30cda67453f20ff1921583",
+          "text": "7 WWW.VORONDESIGN.COM BUTTON HEAD CAP SCREW (BHCS) Metric fastener with a domed shape head and hex drive. Most commonly found in locations where M5 fasteners are used. ISO 7380-1 SOCKET HEAD CAP SCREW (SHCS) Metric fastener with a cylindrical head and hex drive. The most common fastener used on the Voron. ISO 4762 HEX NUT Hex nuts couple with bolts to create a tight, secure joint. You’ll see these used in both M3 and M5 variants throughout this guide. ISO 4032 HARDWARE REFERENCE POST INSTALL T-SLOT NUT (T-NUT) Nut that can be inserted into the slot of an aluminium profile. Used in both M3 and M5 variants throughout this guide. Often also called “roll-in t-nut”. HAMMERHEAD NUT Nut that can",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 7
+          },
+          "retrieval_score": 0.4965671879671531
+        },
+        {
+          "id": "ac497907d07952ef18c3d03a1a696ce7bef9719d68d99b1320748f42ee1f35d6",
+          "text": "10 WWW.VORONDESIGN.COM INTRODUCTION BLIND JOINT BASICS Blind Joints provide a cost effective and rigid assembly method. The head of the BHCS is slid into the channel of another extrusion and securely fastened through a small access hole in the extrusion. If you’ve never assembled one before we recommend you watch the linked guide. https://voron.link/onjwmcd",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 10
+          },
+          "retrieval_score": 0.4914400930069369
+        },
+        {
+          "id": "1fb9a45557bf7ba8f6fb6518c9601a13fc50221a891d675fe970bff2c175a432",
+          "text": "209 WWW.VORONDESIGN.COM Z+ Y+ X+ PWR IN BED OUT E0 OUT E1 OUT E2 OUT FAN0 FAN1 FAN2 TE0 TB X- Y- Z- M0 M1 M2 M3 M4 M5 M6 EXP1 EXP2 FAN6 BED IN MOT PWR IN E3 OUT FAN3 FAN4 FAN5 FAN7 RGB PART COOLING FAN 2x 0.25mm²(AWG24) or larger HOTEND COOLING FAN 2x 0.25mm²(AWG24) or larger + - To Hotend + - WHAT ABOUT THE OTHER FANS? We’ll add them once we get them installed. Enclosure and skirts are “optional” parts. CONTROLLER WIRING",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 209
+          },
+          "retrieval_score": 0.4839067593616051
+        },
+        {
+          "id": "4f1f74cb74c23413540da21bb9f55ba64bc44fc7b6577929c82fea8fcde2178c",
+          "text": "175 WWW.VORONDESIGN.COM CONTROLLER BOARD The assembly manual will outline the wiring for a Bigtreetech Octopus V1.1 board. You can find additional documentation and alternative configurations on docs.vorondesign.com. JUMPERS Several jumpers need to be configured on the controller board. We will begin by removing all the JUMPERS from the controller board (MCU). 1) Remove the jumpers in the “driver sockets”. 2) Remove all the jumpers in the “DIAG” header when using microswitch or Hall Effect endstops. 3) Remove the “USB 5V power supply” jumper to avoid the interaction between the USB 5V of Raspberry Pi and the 5V of the MCU. 4) Remove all the jumpers on the “Fan Voltage Selection” headers so that you can set the correct supply voltage.",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 175
+          },
+          "retrieval_score": 0.4759144907445021
+        },
+        {
+          "id": "e7cfbdad7b82321fb65a27f3def43c51563b482b96ba6926bc085a88ff3166a4",
+          "text": "slot of an aluminium profile. Used in both M3 and M5 variants throughout this guide. Often also called “roll-in t-nut”. HAMMERHEAD NUT Nut that can be inserted into the slot of an aluminium profile. Used exclusively for panel mounting, all other components use T-Slot nuts. SELF TAPPING SCREW Fastener with a pronounced thread profile that is screwed directly into plastic. FLAT HEAD COUNTERSUNK SCREW (FHCS) Metric fastener with a cone shaped head and a flat top. ISO 10642 HEAT SET INSERT Heat inserts with a soldering tip so that they melt the plastic when installed. As the plastic cools, it solidifies around the knurls and ridges on the insert for excellent resistance to both torque and pull-out.",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 7
+          },
+          "retrieval_score": 0.47316702760511353
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "ab947af9ddd00b566dcbd9b0fc3f717451770e1a9d40a75fdfde085a1d46ce79": null,
+        "22bc46c8cc8e656635a068dd57603e64886ab33a252d8e2a9e36331de0602e22": null,
+        "657086cd7d266913a3102b1dc8d88bf6992bac22e47fee3353320c7fa1b19f78": null,
+        "c64bf094ad495a14035904e2bf5ac37f8c8577f38e30cda67453f20ff1921583": null,
+        "ac497907d07952ef18c3d03a1a696ce7bef9719d68d99b1320748f42ee1f35d6": null,
+        "1fb9a45557bf7ba8f6fb6518c9601a13fc50221a891d675fe970bff2c175a432": null,
+        "4f1f74cb74c23413540da21bb9f55ba64bc44fc7b6577929c82fea8fcde2178c": null,
+        "e7cfbdad7b82321fb65a27f3def43c51563b482b96ba6926bc085a88ff3166a4": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "28e6cb978d2e101151f2100598c3a603e9024e20ffaaebe732cec0fba7989352",
+      "group": "voron-2",
+      "split": "dev",
+      "query": "Quel est le composant qui doit être connecté à la sortie + et - du convertisseur 5V DC/DC pour alimenter le Raspberry Pi via le port USB \"Power-In\" ?",
+      "origin_page": 191,
+      "candidates": [
+        {
+          "id": "3e3ed55f1b2dd62821ce9f1a341c6cafa29a345d3be7645b14ca88c457569959",
+          "text": "191 WWW.VORONDESIGN.COM Controller Board 5V PSU RASPBERRY PI POWER While we suggest that you power the Raspberry Pi via the GPIO pins you may also power it using the “Power-In” USB port. Cut a suitable USB cable and wire the + and ground lines to the 5V DC/ DC converter instead. RASPBERRY PI + -",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 191
+          },
+          "retrieval_score": 0.7372697963410527
+        },
+        {
+          "id": "60f194d0d41114325760b0b9d155d09b9ad087862c4ab726ecdb3d900e333612",
+          "text": "190 WWW.VORONDESIGN.COM CABLE CROSS SECTION Cables to the controller board should be 1mm² (AWG18) or larger. 0.5mm² (AWG20) is sufficient for the connection to the Raspberry Pi. 24V Controller Board 5V Raspberry Pi L N PE -V +V LRS-200-24 PSU RS-25-5 PSU +V -V PE N L DC POWER + - + - TERMINAL COVER After installing all cables install the Meanwell TBC-09 Terminal Cover included in the BOM on the PSU. It clips onto the the terminal block.",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 190
+          },
+          "retrieval_score": 0.645710240806428
+        },
+        {
+          "id": "fbc8ad25913bc3241d2db10633d3906d2856e21acf5d6709af40d27f7d4224de",
+          "text": "149 WWW.VORONDESIGN.COM OVERVIEW Controller Board 24V PSU Power Inlet Raspberry Pi 5V PSU SSR",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 149
+          },
+          "retrieval_score": 0.6014942846416228
+        },
+        {
+          "id": "4f1f74cb74c23413540da21bb9f55ba64bc44fc7b6577929c82fea8fcde2178c",
+          "text": "175 WWW.VORONDESIGN.COM CONTROLLER BOARD The assembly manual will outline the wiring for a Bigtreetech Octopus V1.1 board. You can find additional documentation and alternative configurations on docs.vorondesign.com. JUMPERS Several jumpers need to be configured on the controller board. We will begin by removing all the JUMPERS from the controller board (MCU). 1) Remove the jumpers in the “driver sockets”. 2) Remove all the jumpers in the “DIAG” header when using microswitch or Hall Effect endstops. 3) Remove the “USB 5V power supply” jumper to avoid the interaction between the USB 5V of Raspberry Pi and the 5V of the MCU. 4) Remove all the jumpers on the “Fan Voltage Selection” headers so that you can set the correct supply voltage.",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 175
+          },
+          "retrieval_score": 0.579775514486929
+        },
+        {
+          "id": "832e4b659c31e3245156ed4e54330e8a4b0f92ee2d6329bfb69ac50dd8e84d96",
+          "text": "consult our documentation on docs.vorondesign.com. MOT PWR IN E3 OUT FAN3 FAN4 FAN5 FAN7 Y+ X+ RGB M6 To SSR + - + + - To Build Plate PWR IN PWR IN and MOT PWR IN are connected to 24V.",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 192
+          },
+          "retrieval_score": 0.562184757221757
+        },
+        {
+          "id": "b6019c52154ee973fdb92e7b7dc0d694c6178fc2db25a85d4324dd13e9e8ce48",
+          "text": "192 WWW.VORONDESIGN.COM CONTROLLER BOARD From 24V PSU PWR IN BED OUT E0 OUT E1 OUT E2 OUT FAN0 FAN1 FAN2 TE0 TB X- Y- Z- Z+ M0 M1 M2 M3 M4 M5 EXP1 EXP2 FAN6 Raspberry Pi AC BED CONTROL 2x 0.25mm²(AWG24) or larger BED THERMISTOR 2x 0.25mm²(AWG24) or larger Z END-STOP 2x 0.25mm²(AWG24) or larger BED IN CONTROLLER BOARD The assembly manual will outline the wiring for a Bigtreetech Octopus V1.1. You can find additional documentation and alternative configurations on docs.vorondesign.com. JUMPERS Several jumpers may need to be configured on the controller board. Please consult our documentation on docs.vorondesign.com. MOT PWR IN E3 OUT FAN3 FAN4 FAN5 FAN7 Y+ X+ RGB M6 To SSR + - + + -",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 192
+          },
+          "retrieval_score": 0.5594849218897728
+        },
+        {
+          "id": "dbb6793b6e1a71bf62092f9d09ab4d456acfea594d660043ee1a5977dd6a7d84",
+          "text": "217 WWW.VORONDESIGN.COM M3x8 SHCS M3x8 SHCS M3x8 SHCS SKIRTS OPTION: KEYSTONE INSERTS The picture is showing blanks for the keystone slots. Alternatively you can add modules for USB or ethernet and expose ports of the Raspberry PI on the back of the printer.",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 217
+          },
+          "retrieval_score": 0.5472202234647774
+        },
+        {
+          "id": "ab9067a6cc87e7cd9b3b875d73737b867c5f877a37318661ecb594e912b8ba7b",
+          "text": "the 5V of the MCU. 4) Remove all the jumpers on the “Fan Voltage Selection” headers so that you can set the correct supply voltage. 5) Remove the jumper in “Probe Voltage Selection” header so that you can set it to the correct supply voltage. 1 2 3 4 5 Diagram courtesy of @GadgetAngel CONTROLLER BOARD",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 175
+          },
+          "retrieval_score": 0.519954758514265
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "3e3ed55f1b2dd62821ce9f1a341c6cafa29a345d3be7645b14ca88c457569959": null,
+        "60f194d0d41114325760b0b9d155d09b9ad087862c4ab726ecdb3d900e333612": null,
+        "fbc8ad25913bc3241d2db10633d3906d2856e21acf5d6709af40d27f7d4224de": null,
+        "4f1f74cb74c23413540da21bb9f55ba64bc44fc7b6577929c82fea8fcde2178c": null,
+        "832e4b659c31e3245156ed4e54330e8a4b0f92ee2d6329bfb69ac50dd8e84d96": null,
+        "b6019c52154ee973fdb92e7b7dc0d694c6178fc2db25a85d4324dd13e9e8ce48": null,
+        "dbb6793b6e1a71bf62092f9d09ab4d456acfea594d660043ee1a5977dd6a7d84": null,
+        "ab9067a6cc87e7cd9b3b875d73737b867c5f877a37318661ecb594e912b8ba7b": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "2c0f87268a6e6c2899b294ffb8314b35dacfb1311396143169fd97584d053283",
+      "group": "voron-2",
+      "split": "dev",
+      "query": "Quel est le composant mécanique concerné par la consigne de tirer les deux extrémités de la bande avec des pinces pour la tendre ?",
+      "origin_page": 141,
+      "candidates": [
+        {
+          "id": "e664a1de47bcc4a5aa30fe40579e1330de0ac0f9d4a31ef46740ecab0e800368",
+          "text": "131 WWW.VORONDESIGN.COM CLAMP BELTS Clamp both A and B belts in place by installing the left X carriage part. The belt teeth face away from the extrusion. A/B BELTS GT2 Belt 6mm wide M3x8 SHCS",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 131
+          },
+          "retrieval_score": 0.4968227766379424
+        },
+        {
+          "id": "f8d37278671c6c72a68fab627c8e50d417f7187d24ac8ec4dcc5689a90c05578",
+          "text": "cut the second belt to the exact same length. As both belt paths have the same length this is an easy way of getting a consistent tension. OVERVIEW",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 125
+          },
+          "retrieval_score": 0.4958371859125277
+        },
+        {
+          "id": "ab947af9ddd00b566dcbd9b0fc3f717451770e1a9d40a75fdfde085a1d46ce79",
+          "text": "196 WWW.VORONDESIGN.COM HOTEND HEATER 2x 0.5mm²(AWG20) or larger PART COOLING FAN 2x 0.25mm²(AWG24) or larger HOTEND COOLING FAN 2x 0.25mm²(AWG24) or larger EXTRUDER MOTOR 4x 0.25mm²(AWG24) or larger HOTEND THERMISTOR 2x 0.25mm²(AWG24) or larger INDUCTIVE PROBE 3x 0.25mm²(AWG24) or larger WIRES, DRAG CHAINS AND CRIMPS The wires attached to the probe, fans, heater, etc. are usually not rated for use in drag chains. Add crimp connectors at the toolhead and run suitable wire down the drag chains. Refer to the sourcing guide for options. HOTEND To Controller Board OPTION: TOOLHEAD PCB If you are planing to use a toolhead PCB consult the Board manufacturer for wiring instructions.",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 196
+          },
+          "retrieval_score": 0.4924345896317369
+        },
+        {
+          "id": "65fb446902afb2b853a587fcb4b7537ebe58c9906384ec71a716ad6fb7de038b",
+          "text": "198 WWW.VORONDESIGN.COM ZIP TIE LOOPS Secure the wire bundle to the strain relief using small zip ties. To Controller Board X END-STOP 2x 0.25mm²(AWG24) or larger Y END-STOP 2x 0.25mm²(AWG24) or larger TOOLHEAD/XY END-STOP ROUTING OPTION: ENDSTOP BOARD/HALL EFFECT BOARD Those boards utilize a 4 pin connector instead. Please refer to https://voron.link/djhyygu and https://voron.link/d6qb7o6 for details.",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 198
+          },
+          "retrieval_score": 0.4874250565788736
+        },
+        {
+          "id": "08d068c68bf427d9575964a81d2c486f9a2db9aa25798726bc3ff060eda01f83",
+          "text": "92 WWW.VORONDESIGN.COM FLUSH INSTALL Make sure the plastic part sits flush with the end of the extrusion. If not flush check if you installed the correct idler. NOTCH ORIENTATION The indentation along the part is designed to clamp on the belt. The notch points away from the idler assembly. Y AXIS",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 92
+          },
+          "retrieval_score": 0.4846218534610557
+        },
+        {
+          "id": "0af41abb2f2e9ed41c7e596d43fadb683c86c7c575ad7fd7eca578931c7e577d",
+          "text": "75 WWW.VORONDESIGN.COM MOTOR ORIENTATION Pay attention to the orientation of the cable exit. The wires from the motors will be pointing towards each other once fully assembled. A DRIVE GT2 20 Tooth Pulley APPLY THREAD LOCKER Make sure to use thread locker on the set screws.",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 75
+          },
+          "retrieval_score": 0.4842720241570935
+        },
+        {
+          "id": "db1d8283c005d50a15831aba4adff36908ee945fcd64466cdf7b86aab4eea3fc",
+          "text": "112 WWW.VORONDESIGN.COM MIND THE PART ORIENTATION The cutout goes towards the outside. Z BEARING BLOCKS",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 112
+          },
+          "retrieval_score": 0.47903325421541887
+        },
+        {
+          "id": "d35852828fb29b923b0063465c7edf6de2bdc9e4f76e40316c3e2ad9cd5abbd1",
+          "text": "tightening the bolts tighten them from the center outward to ensure that the rail sits flush on the extrusion. LINEAR RAIL BASICS HANDLE WITH CARE The carriage can slide off the rail if not handled properly. Dropping the carriage will likely damage it. Any marks, dents or nicks might cause the linear rail to misbehave in operation. https://voron.link/agu0nes",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 24
+          },
+          "retrieval_score": 0.4769315117891425
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "e664a1de47bcc4a5aa30fe40579e1330de0ac0f9d4a31ef46740ecab0e800368": null,
+        "f8d37278671c6c72a68fab627c8e50d417f7187d24ac8ec4dcc5689a90c05578": null,
+        "ab947af9ddd00b566dcbd9b0fc3f717451770e1a9d40a75fdfde085a1d46ce79": null,
+        "65fb446902afb2b853a587fcb4b7537ebe58c9906384ec71a716ad6fb7de038b": null,
+        "08d068c68bf427d9575964a81d2c486f9a2db9aa25798726bc3ff060eda01f83": null,
+        "0af41abb2f2e9ed41c7e596d43fadb683c86c7c575ad7fd7eca578931c7e577d": null,
+        "db1d8283c005d50a15831aba4adff36908ee945fcd64466cdf7b86aab4eea3fc": null,
+        "d35852828fb29b923b0063465c7edf6de2bdc9e4f76e40316c3e2ad9cd5abbd1": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "3ab7d0687d86bcd2c692debd55ee697cfcb6ec128f3eba867d8b76fd3dc0b14e",
+      "group": "voron-2",
+      "split": "dev",
+      "query": "Quel est le nom du composant désigné par la lettre A dans l'assemblage du cadre ?",
+      "origin_page": 15,
+      "candidates": [
+        {
+          "id": "25097ca32c62a8eb9d67e6d87a8f9da68eaff7ce6965135ad550fd273ec50d95",
+          "text": "15 WWW.VORONDESIGN.COM https://voron.link/kdtpzam FRAME ASSEMBLY This design relies on blind joints to assemble the frame. We outlined the basics of blind joints on page 10. More tips on how to assemble a frame are linked below. BUILD ON A FLAT SURFACE Build the frame on a glass or granite surface to ensure you can get it as square as possible. A Extrusion A Extrusion B Extrusion FRAME",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 15
+          },
+          "retrieval_score": 0.5070180215305464
+        },
+        {
+          "id": "960be8e48fbfe450410c120b52020a67ea1242529922474bd253b395b859fe3f",
+          "text": "3 WWW.VORONDESIGN.COM TABLE OF CONTENTS Introduction Hardware Frame Z Drives and Idlers Build Plate A/B Drives and Idlers Gantry Z Axis 04 07 12 22 52 62 82 108 A/B Belts Stealthburner Electronics Controller Wiring Skirts Panels Next Steps 124 146 148 174 180 212 240 260",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 3
+          },
+          "retrieval_score": 0.4701255892592663
+        },
+        {
+          "id": "f31723ad72816842ea65e0e4cb69ec664902ef33fb97942d60f7f62419d87717",
+          "text": "16 WWW.VORONDESIGN.COM A Extrusion FRAME B Extrusion",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 16
+          },
+          "retrieval_score": 0.4484248240358104
+        },
+        {
+          "id": "f9c487306b1a98d8b31181aa8f2ba9ab1db8cea31910329b152574470d35d4ad",
+          "text": "105 WWW.VORONDESIGN.COM X AXIS CHECK YOUR WORK Compare your assembled part to the graphic shown here. Pay attention to the pulley orientation and alignment with the bearing stack ups.",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 105
+          },
+          "retrieval_score": 0.44734496062437473
+        },
+        {
+          "id": "7ccc82d380d6f5d75ba209918b804c6245d3102016cd5db9908a1c0ce4901c18",
+          "text": "18 WWW.VORONDESIGN.COM M5x16 BHCS Corner Brackets FRAME A Extrusion",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 18
+          },
+          "retrieval_score": 0.4434195583171413
+        },
+        {
+          "id": "b5fbb15e3a63965a97fce1a8704f3311a084b2a01504c2c8be0c0819ebc5afbf",
+          "text": "200 WWW.VORONDESIGN.COM A Motor B Motor Back SECURING MOTOR CABLES Secure the wire bundles for the A and B motors along the small extrusion that sits between the drives with small zip ties. These motor wires will both enter the Z cable chain that is installed on the next page. Z CABLE CHAIN",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 200
+          },
+          "retrieval_score": 0.4379816481291434
+        },
+        {
+          "id": "3f89463e06e75fa17148fad9bdc275480772f2a55b2a82590951dcd8b7b4a254",
+          "text": "8 WWW.VORONDESIGN.COM SHIM Not to be confused with stamped washers. These are used in all M5 call-out locations in this manual. DIN 988 IDLER GT2 idler used in the motion system of the Voron. PULLEY GT2 pulley used on the motion system of the Voron. HARDWARE REFERENCE F695 BEARING A ball bearing with a flange used in various gantry locations. THUMB NUT Used in the print bed as a spacer. DIN 466-B 625 BEARING A ball bearing used on the Voron Z drives. WASHER Usually stamped from sheet metal this type of spacer is not as consistent in thickness as the shims are. Only used in M3 size. DIN 125 SET SCREW Small headless screw with an internal drive. Used",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 8
+          },
+          "retrieval_score": 0.43674688176913873
+        },
+        {
+          "id": "a526773ee089e3265bcb37a4403be147d64f650a729dcec41fd283e7df58729b",
+          "text": "35 WWW.VORONDESIGN.COM CHECK SHAFT POSITION Compare your assembled parts to the graphics shown here. Z DRIVE",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 35
+          },
+          "retrieval_score": 0.43504383241033917
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "25097ca32c62a8eb9d67e6d87a8f9da68eaff7ce6965135ad550fd273ec50d95": null,
+        "960be8e48fbfe450410c120b52020a67ea1242529922474bd253b395b859fe3f": null,
+        "f31723ad72816842ea65e0e4cb69ec664902ef33fb97942d60f7f62419d87717": null,
+        "f9c487306b1a98d8b31181aa8f2ba9ab1db8cea31910329b152574470d35d4ad": null,
+        "7ccc82d380d6f5d75ba209918b804c6245d3102016cd5db9908a1c0ce4901c18": null,
+        "b5fbb15e3a63965a97fce1a8704f3311a084b2a01504c2c8be0c0819ebc5afbf": null,
+        "3f89463e06e75fa17148fad9bdc275480772f2a55b2a82590951dcd8b7b4a254": null,
+        "a526773ee089e3265bcb37a4403be147d64f650a729dcec41fd283e7df58729b": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "27be2b28c351b81a9a7d106486e1d88b7d08caba3a99e501e831a1edb6c81452",
+      "group": "voron-2",
+      "split": "dev",
+      "query": "Quel est le nom du composant mécanique de référence, identifié par le repère M3x30 SHCS, dans le système de mesure ?",
+      "origin_page": 143,
+      "candidates": [
+        {
+          "id": "b1cac1c4221ba6042015f29c802a6b8ba97557bc57a160c31b0323875b14a20d",
+          "text": "80 WWW.VORONDESIGN.COM M3x30 SHCS CHECK YOUR WORK Compare your assembled part to the graphic shown here. Pay attention to the pulley orientation and alignment with the bearing stacks. B DRIVE",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 80
+          },
+          "retrieval_score": 0.5745402710788043
+        },
+        {
+          "id": "7e8c541ee81377367e8fe0a8d6ee369e42f1376b8f6e1b7c402055920e8f5226",
+          "text": "76 WWW.VORONDESIGN.COM M3x30 SHCS CHECK YOUR WORK Compare your assembled part to the graphic shown here. Pay attention to the pulley orientation and alignment with the bearing stack ups. A DRIVE",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 76
+          },
+          "retrieval_score": 0.573661302618941
+        },
+        {
+          "id": "3ee48a4c2bbfb27792fdebda3d6b9aa85424019626a34ee38a406ee87981b6d9",
+          "text": "71 WWW.VORONDESIGN.COM M3x40 SHCS M3 Washer B IDLER",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 71
+          },
+          "retrieval_score": 0.5624195290566588
+        },
+        {
+          "id": "11124c765f418b19f6533fbcee4b132a75f5272f738ad3255ba0bca400974553",
+          "text": "167 WWW.VORONDESIGN.COM M3x8 SHCS POWER INLET",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 167
+          },
+          "retrieval_score": 0.5533618038903736
+        },
+        {
+          "id": "7d8b6f1d31d30f0db0900017fc6fb3ebdc3502a99c2b019b3bece1f4323b03f1",
+          "text": "164 WWW.VORONDESIGN.COM X/Y ENDSTOP M3x30 SHCS Front",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 164
+          },
+          "retrieval_score": 0.5500853823046618
+        },
+        {
+          "id": "9ad671703ab4bbb803944999bb593ec9b80511f8d68a7e6acb9350ee424265d3",
+          "text": "67 WWW.VORONDESIGN.COM M3x40 SHCS M3 Washer A IDLER",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 67
+          },
+          "retrieval_score": 0.5498171551586992
+        },
+        {
+          "id": "c64bf094ad495a14035904e2bf5ac37f8c8577f38e30cda67453f20ff1921583",
+          "text": "7 WWW.VORONDESIGN.COM BUTTON HEAD CAP SCREW (BHCS) Metric fastener with a domed shape head and hex drive. Most commonly found in locations where M5 fasteners are used. ISO 7380-1 SOCKET HEAD CAP SCREW (SHCS) Metric fastener with a cylindrical head and hex drive. The most common fastener used on the Voron. ISO 4762 HEX NUT Hex nuts couple with bolts to create a tight, secure joint. You’ll see these used in both M3 and M5 variants throughout this guide. ISO 4032 HARDWARE REFERENCE POST INSTALL T-SLOT NUT (T-NUT) Nut that can be inserted into the slot of an aluminium profile. Used in both M3 and M5 variants throughout this guide. Often also called “roll-in t-nut”. HAMMERHEAD NUT Nut that can",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 7
+          },
+          "retrieval_score": 0.5396790474421537
+        },
+        {
+          "id": "710d20bd1b3774e694b79d8d0e16cbc6a21957f1ab540264d0b36d8f86d509e9",
+          "text": "220 WWW.VORONDESIGN.COM M3x12 SHCS SKIRTS",
+          "source": {
+            "version": "2.4r2",
+            "sha256": "5deae644239870a7d265b15bd0158bf05d7cb416680959b386f19498afcfa888",
+            "path": "data/raw/Voron-2.pdf",
+            "document_id": "voron-2",
+            "page": 220
+          },
+          "retrieval_score": 0.5344531997390526
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "b1cac1c4221ba6042015f29c802a6b8ba97557bc57a160c31b0323875b14a20d": null,
+        "7e8c541ee81377367e8fe0a8d6ee369e42f1376b8f6e1b7c402055920e8f5226": null,
+        "3ee48a4c2bbfb27792fdebda3d6b9aa85424019626a34ee38a406ee87981b6d9": null,
+        "11124c765f418b19f6533fbcee4b132a75f5272f738ad3255ba0bca400974553": null,
+        "7d8b6f1d31d30f0db0900017fc6fb3ebdc3502a99c2b019b3bece1f4323b03f1": null,
+        "9ad671703ab4bbb803944999bb593ec9b80511f8d68a7e6acb9350ee424265d3": null,
+        "c64bf094ad495a14035904e2bf5ac37f8c8577f38e30cda67453f20ff1921583": null,
+        "710d20bd1b3774e694b79d8d0e16cbc6a21957f1ab540264d0b36d8f86d509e9": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "279acf38223453fa23e67c8369e2740cb18828d420e91d9be1eb98c4a5224c34",
+      "group": "voron-trident",
+      "split": "test",
+      "query": "Quelle est la fonction des deux outils espacés de 110 mm utilisés pour positionner les extrusions du Y gantry ?",
+      "origin_page": 22,
+      "candidates": [
+        {
+          "id": "146cacd62b2db750ab568e23d73f772d6f90684029db40335d1b55cc02b558eb",
+          "text": "VORONDESIGN.COM FRAME 22 22 FINDING THE RIGHT POSITION Use the two printed 110mm spacer tools to set the Y gantry extrusions parallel and at the correct height. Make sure they sit at a 90° angle and are free of any rotation or twist, with their outside faces ﬂush. Repeat for both sides.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 22
+          },
+          "retrieval_score": 0.7120914553318808
+        },
+        {
+          "id": "3c46cfd753382338ee2b93a1dd03cadfa445ab3f43a8d879512f8dfcdc70c70a",
+          "text": "VORONDESIGN.COM X AXIS SQUARING 140 140 SQUARING THE GANTRY Move the gantry all the way back until it hits the A and B drive on both sides. Fully tighten all screws on the X axis. https://voron.link/cekh81l",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 140
+          },
+          "retrieval_score": 0.5555930105479967
+        },
+        {
+          "id": "184d63fcdaf8c76f2afabe3c5fa219414a92c98c93a21fad54fac0b150b00d71",
+          "text": "VORONDESIGN.COM FRAME OVERVIEW 15 15 G F E BED FRAME This view shows the F and G extrusions used for the bed frame. X-AXIS This view shows the E extrusion used in the X-axis of the gantry.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 15
+          },
+          "retrieval_score": 0.534316212348209
+        },
+        {
+          "id": "5684ed009ae52d1efb25c52f81d43777e8f5cc61ad4f98ce16f4e9b5856da5e7",
+          "text": "VORONDESIGN.COM Y AXIS 75 75 M3x8 SHCS CENTERED RAIL INSTALLATION GUIDE Use the MGN9 guides to position the rail in the center of the extrusion prior to tightening the screws. Slightly short MGN9 rail? Center it in the available space..",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 75
+          },
+          "retrieval_score": 0.5291718770604643
+        },
+        {
+          "id": "b55adbc91f25f97854cac691c47e6177b03f954fb984f9f3f950fa3581a85ad9",
+          "text": "VORONDESIGN.COM Y AXIS 58 58 SLIDE INTO PLACE Leave the four M5x10 screws slightly loose, slide the motor mount into place against the vertical and tighten the screws. M5x10 BHCS M5x10 BHCS MAKE ROOM Loosening the idler stack M5x30s and the stepper mount screws provides the clearance needed to slide onto the extrusion.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 58
+          },
+          "retrieval_score": 0.5270855132095154
+        },
+        {
+          "id": "7d139b7ef723d31017a076b51d5c0b9fc35f0f1584fc2770fef93dc9c579d4fd",
+          "text": "VORONDESIGN.COM Y AXIS 73 73 M3x8 SHCS CENTERED RAIL INSTALLATION GUIDE Use the MGN9 guides to position the rail in the center of the extrusion prior to tightening the screws. Slightly short MGN9 rail? Center it in the available space.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 73
+          },
+          "retrieval_score": 0.5243619203601098
+        },
+        {
+          "id": "c4013d7803fec21bced5b4d9f0c8141f5b1ec8847310e6deb990f467eca233cd",
+          "text": "VORONDESIGN.COM Z EXTRUSION 68 68 Back View M5x10 BHCS Back View ARROWS UP The arrow points towards gantry the extrusion.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 68
+          },
+          "retrieval_score": 0.5220520242558355
+        },
+        {
+          "id": "81bef0143e30adfdbf424073b7fd78d83534b98221f45f1ee3706a0a4dc91d40",
+          "text": "VORONDESIGN.COM Y AXIS 59 59 SLIDE INTO PLACE Leave the three M5x10 screws slightly loose, slide the motor mount into place against the vertical and tighten the screws. M5x10 BHCS MISSING SCREW? The second screw on the bottom of the motor mount will be installed in a later step. MAKE ROOM Loosening the idler stack M5x30s and the stepper mount screws provides the clearance needed to slide onto the extrusion.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 59
+          },
+          "retrieval_score": 0.5154251751447161
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "146cacd62b2db750ab568e23d73f772d6f90684029db40335d1b55cc02b558eb": null,
+        "3c46cfd753382338ee2b93a1dd03cadfa445ab3f43a8d879512f8dfcdc70c70a": null,
+        "184d63fcdaf8c76f2afabe3c5fa219414a92c98c93a21fad54fac0b150b00d71": null,
+        "5684ed009ae52d1efb25c52f81d43777e8f5cc61ad4f98ce16f4e9b5856da5e7": null,
+        "b55adbc91f25f97854cac691c47e6177b03f954fb984f9f3f950fa3581a85ad9": null,
+        "7d139b7ef723d31017a076b51d5c0b9fc35f0f1584fc2770fef93dc9c579d4fd": null,
+        "c4013d7803fec21bced5b4d9f0c8141f5b1ec8847310e6deb990f467eca233cd": null,
+        "81bef0143e30adfdbf424073b7fd78d83534b98221f45f1ee3706a0a4dc91d40": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "6999c41cbae25bfa7b1d40731169b14e1b266c175a581f1c9c37e6877e17d407",
+      "group": "voron-trident",
+      "split": "test",
+      "query": "Quel est le composant mécanique nommé 'A Motor' et quel est son repère dans le schéma ?",
+      "origin_page": 266,
+      "candidates": [
+        {
+          "id": "b1a62221de89fade34469d139174616e67f468f7483d1ca04f4e822177fee756",
+          "text": "VORONDESIGN.COM A DRIVE - COMPONENT PREPARATION 34 34 M3x8 SHCS LOCATING SCREW This screw is used to align the upper and lower half of the motor mounts. M3 Heat Set Insert",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 34
+          },
+          "retrieval_score": 0.5337725491293288
+        },
+        {
+          "id": "82cd08c3dd6fc489d19303afb85fe3aa7bfe4bf6bc0dac92940ea82a8fcda78c",
+          "text": "VORONDESIGN.COM B DRIVE - COMPONENT PREPARATION 41 41 M3x8 SHCS LOCATING SCREW This screw is used to align the upper and lower half of the motor mounts. M3 Heat Set Insert",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 41
+          },
+          "retrieval_score": 0.5337237686178303
+        },
+        {
+          "id": "6b1ff807886ef44f9759c3b4ff71cc58288b828158453de364bfac48d18a1cf2",
+          "text": "VORONDESIGN.COM CONTROLLER WIRING 252 252 M8 M7 M5 M4 M6 M3 M2 M1 E0 OUT E0 Out E1 OUT E2 OUT BED OUT PWR IN BED IN FAN0 FAN1 FAN2 B Motor TE0 TE1 EXP1 EXP2",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 252
+          },
+          "retrieval_score": 0.5184188162255867
+        },
+        {
+          "id": "650e13f172305a356551c1ffcfbf12ae1cc1b573f9088763eea5f5ccdedbc61b",
+          "text": "VORONDESIGN.COM CABLE CHAINS - OVERVIEW 254 254 A Motor Toohead Endstop Pod Toolhead To Electronics Compartment Endstop Pod A Motor",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 254
+          },
+          "retrieval_score": 0.5178323720473093
+        },
+        {
+          "id": "e052bbb2f44d6cb38f9b6b0f0f793004693d136e9232a4963bc831daa39527a5",
+          "text": "VORONDESIGN.COM A DRIVE 40 40 CHECK YOUR WORK Compare your assembled part to the graphic shown here. Pay attention to the pulley orientation and its alignment with the bearing stacks.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 40
+          },
+          "retrieval_score": 0.5064866111878908
+        },
+        {
+          "id": "3945711ed642a7d23d9f0f1ba0c1b0c42cea44875dc4038148ad20d3670ecbe0",
+          "text": "TABLE OF CONTENTS VORONDESIGN.COM 3 3 Introduction 04 Hardware Reference 07 Frame 12 A/B Drive and Idler 24 Y Axis 49 Z Axis 77 X Axis 118 Belts 142 Print Bed 164 Stealthburner 188 Wiring Preparation 190 Electronics 213 Controller Preparation 233 Wiring 237 Skirts 269 Panels & Finishing Touches 291",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 3
+          },
+          "retrieval_score": 0.5063398418728438
+        },
+        {
+          "id": "6724bb3bb02806b38d38bdf3d1082a80327e4bbe2c3f363b1c9594f48c473dad",
+          "text": "VORONDESIGN.COM B DRIVE 47 47 CHECK YOUR WORK Compare your assembled part to the graphic shown here. Pay attention to the pulley orientation and its alignment with the bearing stacks.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 47
+          },
+          "retrieval_score": 0.5059519604288105
+        },
+        {
+          "id": "53f18c584ab58c5b3baa29a1580198c83ec4bb7a6179315e5f976d5f7e09b9da",
+          "text": "VORONDESIGN.COM CONTROLLER WIRING 266 266 HOTEND COOLING FAN 2x 0.25mm²(AWG24) or larger PART COOLING FAN 2x 0.25mm²(AWG24) or larger A MOTOR 4x 0.25mm²(AWG24) or larger - + M8 M7 M5 M4 M6 M3 M2 M1 E0 OUT E1 OUT E2 OUT BED OUT PWR IN BED IN FAN0 FAN1 FAN2 TE0 TE1 EXP1 EXP2 - + Hotend A Motor",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 266
+          },
+          "retrieval_score": 0.5040524132563815
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "b1a62221de89fade34469d139174616e67f468f7483d1ca04f4e822177fee756": null,
+        "82cd08c3dd6fc489d19303afb85fe3aa7bfe4bf6bc0dac92940ea82a8fcda78c": null,
+        "6b1ff807886ef44f9759c3b4ff71cc58288b828158453de364bfac48d18a1cf2": null,
+        "650e13f172305a356551c1ffcfbf12ae1cc1b573f9088763eea5f5ccdedbc61b": null,
+        "e052bbb2f44d6cb38f9b6b0f0f793004693d136e9232a4963bc831daa39527a5": null,
+        "3945711ed642a7d23d9f0f1ba0c1b0c42cea44875dc4038148ad20d3670ecbe0": null,
+        "6724bb3bb02806b38d38bdf3d1082a80327e4bbe2c3f363b1c9594f48c473dad": null,
+        "53f18c584ab58c5b3baa29a1580198c83ec4bb7a6179315e5f976d5f7e09b9da": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "2aa13ad07f7e1d06afaa431230d6a87709fc5976ed2aa9800cefac5f928be1eb",
+      "group": "voron-trident",
+      "split": "test",
+      "query": "Quel est le composant nommé M3 T-Nut et où est-il positionné dans le système ?",
+      "origin_page": 259,
+      "candidates": [
+        {
+          "id": "6b6075076374411d365569fb98483f1f5a5b9b38d465c57b8960d958d36a9a73",
+          "text": "VORONDESIGN.COM SKIRTS 277 277 M3 T-Nut M3 T-Nut",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 277
+          },
+          "retrieval_score": 0.5830246541993854
+        },
+        {
+          "id": "69aa8218dddb9a9a52126c65adb4c44d56c5ae2dc24aef9a3f79b74f9c2f3e74",
+          "text": "VORONDESIGN.COM Z CHAIN ANCHOR 191 191 M3 Heat Set Insert M3 T-Nut",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 191
+          },
+          "retrieval_score": 0.5820056054298913
+        },
+        {
+          "id": "dd3472af4dcaf32448ddee6ce21cdd7166e8c372cdc580374ec738efc65a3895",
+          "text": "VORONDESIGN.COM M3 T-Nut Z AXIS - REAR 85 85 T-NUT ORIENTATION Insert the t-nuts as shown in the highlight. MGN9 Rail M3x8 SHCS CENTERED RAIL INSTALLATION GUIDE Use the MGN9 guides to position the rail in the center of the extrusion prior to fastening the screws.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 85
+          },
+          "retrieval_score": 0.5737049234342084
+        },
+        {
+          "id": "38aef1318280a7b1a6aad7d93e6d1711bf766957ab940f49fd316a0cbbf74a63",
+          "text": "VORONDESIGN.COM PANELS 292 292 M5 T-Nut WHAT ARE THESE FOR? These roll-in nuts are used later when installing the ﬁlament inlet and spool holder. It's easier to install them now, before the panel is in the way.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 292
+          },
+          "retrieval_score": 0.5657246828269841
+        },
+        {
+          "id": "3050c0f89193140bfd66f2d0f857566abceb87a4eba330395b1be8f37c17e4ef",
+          "text": "VORONDESIGN.COM SKIRTS 279 279 M3 T-Nut M3x8 SHCS",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 279
+          },
+          "retrieval_score": 0.5584352587659026
+        },
+        {
+          "id": "2af3d34b3a2ffeb14e176cb67ed5fd35ff183256e0492c5423775fb91377e375",
+          "text": "VORONDESIGN.COM SKIRTS 281 281 M3 T-Nut M3 T-Nut M5 T-Nut",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 281
+          },
+          "retrieval_score": 0.5583187457173295
+        },
+        {
+          "id": "2e1d9596614d42f556652d1f6ded1c3150722ba1c6591263f27b9933e8bc0518",
+          "text": "VORONDESIGN.COM BED FRAME 174 174 M5 T-Nut M3 T-Nut M3 T-Nut M5 T-Nut M5 T-Nut M3 T-Nut",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 174
+          },
+          "retrieval_score": 0.5569274132147629
+        },
+        {
+          "id": "4074339f5e2e38cd83b73182e17c4aef22ba42de9c5b2270c1dfe6de7df98cba",
+          "text": "VORONDESIGN.COM SKIRTS 284 284 M3 T-Nut M3 T-Nut M5 T-Nut",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 284
+          },
+          "retrieval_score": 0.5514670227443071
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "6b6075076374411d365569fb98483f1f5a5b9b38d465c57b8960d958d36a9a73": null,
+        "69aa8218dddb9a9a52126c65adb4c44d56c5ae2dc24aef9a3f79b74f9c2f3e74": null,
+        "dd3472af4dcaf32448ddee6ce21cdd7166e8c372cdc580374ec738efc65a3895": null,
+        "38aef1318280a7b1a6aad7d93e6d1711bf766957ab940f49fd316a0cbbf74a63": null,
+        "3050c0f89193140bfd66f2d0f857566abceb87a4eba330395b1be8f37c17e4ef": null,
+        "2af3d34b3a2ffeb14e176cb67ed5fd35ff183256e0492c5423775fb91377e375": null,
+        "2e1d9596614d42f556652d1f6ded1c3150722ba1c6591263f27b9933e8bc0518": null,
+        "4074339f5e2e38cd83b73182e17c4aef22ba42de9c5b2270c1dfe6de7df98cba": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "cf4bdefc0ebad24892ea36cc72b3e4a0808ea2c0f1378ffe218c832c3ff706d2",
+      "group": "voron-trident",
+      "split": "test",
+      "query": "Quelle est l'orientation correcte des t-nuts M3 lors de l'installation du rail MGN9, selon le guide de montage ?",
+      "origin_page": 85,
+      "candidates": [
+        {
+          "id": "dd3472af4dcaf32448ddee6ce21cdd7166e8c372cdc580374ec738efc65a3895",
+          "text": "VORONDESIGN.COM M3 T-Nut Z AXIS - REAR 85 85 T-NUT ORIENTATION Insert the t-nuts as shown in the highlight. MGN9 Rail M3x8 SHCS CENTERED RAIL INSTALLATION GUIDE Use the MGN9 guides to position the rail in the center of the extrusion prior to fastening the screws.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 85
+          },
+          "retrieval_score": 0.759901031508545
+        },
+        {
+          "id": "2abb27cd311c49f4365748a08c7d9273acd1b75f5173339476eafcf598ab5c89",
+          "text": "VORONDESIGN.COM Z AXIS - FRONT LEFT 90 90 M3 T-Nut T-NUT ORIENTATION Insert the t-nuts as shown in the highlight. MGN9 Rail",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 90
+          },
+          "retrieval_score": 0.7306889542077897
+        },
+        {
+          "id": "37928b26b3471cdbe812cf41d3f5f5e41c63da9b0b1af26de4e0982a8762f40c",
+          "text": "VORONDESIGN.COM Z AXIS - FRONT RIGHT 95 95 MGN9 Rail M3 T-Nut T-NUT ORIENTATION Insert the t-nuts as shown in the highlight.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 95
+          },
+          "retrieval_score": 0.7220118447036401
+        },
+        {
+          "id": "52f60bdb79b19dbccea140c153f5a56d15c64b2fabcdad1c36b2d0ffdaa6c833",
+          "text": "VORONDESIGN.COM Y AXIS 74 74 M3 T-Nut MGN9 Rail T-NUT ORIENTATION Insert the t-nuts as shown in highlight. Front Top Back",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 74
+          },
+          "retrieval_score": 0.7133068371013381
+        },
+        {
+          "id": "1406555f1aef18c2d161159f266f7e37ae620aa10da054d241e57ababf4c76ba",
+          "text": "VORONDESIGN.COM M5x10 BHCS Y AXIS 72 72 M3 T-Nut MGN9 Rail MIND THE CARRIAGE The carriages are designed to slide along the rail easily. This unfortunately also includes sliding off the rails. Dropping the carriage will likely damage it. T-NUT ORIENTATION Insert the t-nuts as shown in highlight. Every other hole in the rail will be left empty. Front Top Back",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 72
+          },
+          "retrieval_score": 0.674829793393418
+        },
+        {
+          "id": "7d139b7ef723d31017a076b51d5c0b9fc35f0f1584fc2770fef93dc9c579d4fd",
+          "text": "VORONDESIGN.COM Y AXIS 73 73 M3x8 SHCS CENTERED RAIL INSTALLATION GUIDE Use the MGN9 guides to position the rail in the center of the extrusion prior to tightening the screws. Slightly short MGN9 rail? Center it in the available space.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 73
+          },
+          "retrieval_score": 0.6632068173958955
+        },
+        {
+          "id": "5684ed009ae52d1efb25c52f81d43777e8f5cc61ad4f98ce16f4e9b5856da5e7",
+          "text": "VORONDESIGN.COM Y AXIS 75 75 M3x8 SHCS CENTERED RAIL INSTALLATION GUIDE Use the MGN9 guides to position the rail in the center of the extrusion prior to tightening the screws. Slightly short MGN9 rail? Center it in the available space..",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 75
+          },
+          "retrieval_score": 0.6469344471184055
+        },
+        {
+          "id": "03aac80d32ba06fcae3b77cadd43c4ac126350d39693d42287159060ac507aca",
+          "text": "VORONDESIGN.COM Z AXIS - FRONT RIGHT 92 92 T-NUT ORIENTATION Insert the t-nuts as shown in the highlight. M5 T-Nut Front Top Back ARROWS FRONT Orient the part so the arrow points to the front frame extrusion.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 92
+          },
+          "retrieval_score": 0.6025050510679405
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "dd3472af4dcaf32448ddee6ce21cdd7166e8c372cdc580374ec738efc65a3895": null,
+        "2abb27cd311c49f4365748a08c7d9273acd1b75f5173339476eafcf598ab5c89": null,
+        "37928b26b3471cdbe812cf41d3f5f5e41c63da9b0b1af26de4e0982a8762f40c": null,
+        "52f60bdb79b19dbccea140c153f5a56d15c64b2fabcdad1c36b2d0ffdaa6c833": null,
+        "1406555f1aef18c2d161159f266f7e37ae620aa10da054d241e57ababf4c76ba": null,
+        "7d139b7ef723d31017a076b51d5c0b9fc35f0f1584fc2770fef93dc9c579d4fd": null,
+        "5684ed009ae52d1efb25c52f81d43777e8f5cc61ad4f98ce16f4e9b5856da5e7": null,
+        "03aac80d32ba06fcae3b77cadd43c4ac126350d39693d42287159060ac507aca": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
+    },
+    {
+      "id": "68e38945fd58fe54e5460aa0b3b2cb912c96f2fc1bfe4d8b2325baefcff85bde",
+      "group": "voron-trident",
+      "split": "test",
+      "query": "Quelle est l'orientation du câble à partir du moteur gauche (LEFT Z MOTOR) ?",
+      "origin_page": 108,
+      "candidates": [
+        {
+          "id": "7a7ef2b7530502cc3c5ac676cb0569a463406451daf0ddecef0ae3ee0f561a46",
+          "text": "VORONDESIGN.COM LEFT Z MOTOR 108 108 MOTOR ORIENTATION Pay attention to the orientation of the cable exit. APPLY LUBRICATION Apply a thin layer of grease to metal leadscrew nuts for smooth operation. Plastic or polymer leadscrew nuts don’t need grease because they self-lubricate. Refer to the Sourcing Guide for lubricant options. M3x16 SHCS",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 108
+          },
+          "retrieval_score": 0.6567951836069392
+        },
+        {
+          "id": "4bac6463e4b4aeac4b9f3d52bfe6bb929ed72209d97bf8c7cd3dcfb1898a2d37",
+          "text": "VORONDESIGN.COM A DRIVE 39 39 M3x30 SHCS MOTOR ORIENTATION Pay attention to the orientation of the cable exit. Once assembled, the motor wires point away from each other, toward the outside of the printer.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 39
+          },
+          "retrieval_score": 0.616463298749988
+        },
+        {
+          "id": "bcd1f07d033ecdfc50aaa6968199275944c54f0823d40a6222aa7847ecec2043",
+          "text": "VORONDESIGN.COM B DRIVE 46 46 M3x30 SHCS MOTOR ORIENTATION Pay attention to the orientation of the cable exit. Once assembled, the motor wires point away from each other, toward the outside of the printer.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 46
+          },
+          "retrieval_score": 0.6137786215151464
+        },
+        {
+          "id": "4a1c66d471dd77c90582823a1c9b7144279df59513f0f78116d05b6d6e815ca5",
+          "text": "VORONDESIGN.COM RIGHT Z MOTOR 109 109 M3x16 SHCS APPLY LUBRICATION Apply a thin layer of grease to metal leadscrew nuts for smooth operation. Plastic or polymer leadscrew nuts don’t need grease because they self-lubricate. MOTOR ORIENTATION Pay attention to the orientation of the cable exit.",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 109
+          },
+          "retrieval_score": 0.5940495960789206
+        },
+        {
+          "id": "01281bbee4cb652e10b637c2568175b9b257da8c694aaa4cfda515c6fe228630",
+          "text": "VORONDESIGN.COM Z AXIS 268 268 M8 M7 M5 M4 M6 M3 M2 M1 E0 OUT E1 OUT E2 OUT BED OUT PWR IN BED IN FAN0 FAN1 FAN2 TE0 TE1 EXP1 EXP2 Z Rear Motor Z Right Motor Z Left Motor Z Right Z Left Z Rear MOTOR CONNECTIONS 4x 0.25mm²(AWG24) or larger",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 268
+          },
+          "retrieval_score": 0.5890803966707865
+        },
+        {
+          "id": "6f24a81d6c7ca40a424055eb502f4243695a0c2ead828f4be0cd6c2d535b5521",
+          "text": "VORONDESIGN.COM REAR MOTOR 110 110 MOTOR ORIENTATION Pay attention to the orientation of the cable exit. APPLY LUBRICATION Apply a thin layer of grease to metal leadscrew nuts for smooth operation. Plastic or polymer leadscrew nuts don’t need grease because they self-lubricate. M3x16 SHCS",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 110
+          },
+          "retrieval_score": 0.5783091610369272
+        },
+        {
+          "id": "5dc04ce8fc7afc16ab02da149c681810a9c7c77644d2bead8565a74bb5a12b45",
+          "text": "VORONDESIGN.COM OVERVIEW 102 102 Z Rear Z Right Z Left",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 102
+          },
+          "retrieval_score": 0.5457846138067716
+        },
+        {
+          "id": "aa7edc4009f94060bfafe86346fcb845f9c205d2ddf052c09602a21f1d4a81f8",
+          "text": "VORONDESIGN.COM Z AXIS - FRONT LEFT 91 91 SEAT AGAINST THE RAIL STOP Push the linear rail up until it seats against the rail stop. BOTTOM GAP With the rail pushed up against the rail stop, a small gap remains at the bottom to ﬁt the motor cover. M3x8 SHCS",
+          "source": {
+            "version": "Trident",
+            "sha256": "a2d48981a2563a42e244a24fc55cd8cc5134aca5a92c3a59323ab4d522221f0c",
+            "path": "data/raw/Voron-Trident.pdf",
+            "document_id": "voron-trident",
+            "page": 91
+          },
+          "retrieval_score": 0.5449886111550305
+        }
+      ],
+      "candidate_collection": "v1_7325090ade73bc7d5beb07693c311f9236eb859cf4c2f403479339408ad0ae5e",
+      "gold": {
+        "7a7ef2b7530502cc3c5ac676cb0569a463406451daf0ddecef0ae3ee0f561a46": null,
+        "4bac6463e4b4aeac4b9f3d52bfe6bb929ed72209d97bf8c7cd3dcfb1898a2d37": null,
+        "bcd1f07d033ecdfc50aaa6968199275944c54f0823d40a6222aa7847ecec2043": null,
+        "4a1c66d471dd77c90582823a1c9b7144279df59513f0f78116d05b6d6e815ca5": null,
+        "01281bbee4cb652e10b637c2568175b9b257da8c694aaa4cfda515c6fe228630": null,
+        "6f24a81d6c7ca40a424055eb502f4243695a0c2ead828f4be0cd6c2d535b5521": null,
+        "5dc04ce8fc7afc16ab02da149c681810a9c7c77644d2bead8565a74bb5a12b45": null,
+        "aa7edc4009f94060bfafe86346fcb845f9c205d2ddf052c09602a21f1d4a81f8": null
+      },
+      "review": {
+        "verified": false,
+        "reviewer": "",
+        "reviewed_at": ""
+      }
     }
   ],
   "collection": "v1_6a958f935fc28ff537f6e683bd196691e681d54ffea9c97aca1ac14fa21668e9",

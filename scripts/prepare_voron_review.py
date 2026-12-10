@@ -1,4 +1,5 @@
-"""Prépare 800 paires à relire sur trois manuels indexés, sans attribuer de pertinence."""
+"""Prépare le lot Voron et sa réserve de paires à relire sur trois manuels indexés."""
+import argparse
 from contextlib import closing
 import json
 import os
@@ -17,10 +18,11 @@ from maintidoc.settings import Settings
 from scripts.qdrant_store import search
 
 SPLITS = {"voron-0": ("train", 60), "voron-2": ("dev", 20), "voron-trident": ("test", 20)}
+RESERVE = {"voron-0": 10, "voron-2": 5, "voron-trident": 5}
 DEST = ROOT / "data/adaptation"
 
 
-def draft_questions(doc, count):
+def draft_questions(doc, count, excluded):
     pages = json.loads((ROOT / f"data/extracted_v1/{doc['id']}.json").read_text())
     pages = [p for p in pages if len(p["text"].split()) >= 45 and p["page"] > 12]
     random.Random(42).shuffle(pages)
@@ -29,14 +31,15 @@ def draft_questions(doc, count):
     drafts = json.loads(cache.read_text()) if cache.exists() else {}
     url = Settings.from_env().ollama_url + "/api/generate"
     def usable(question):
-        return question and not any(term in question.casefold() for term in
-                                    ("extrait", "selon le texte", "dans le texte", "sur cette page"))
+        normalized = question.casefold()
+        return question and normalized not in excluded and not any(
+            term in normalized for term in ("extrait", "selon le texte", "dans le texte", "sur cette page"))
 
     for page in pages:
         key = str(page["page"])
         if key in drafts:
             continue
-        if len({q for q in drafts.values() if usable(q)}) >= count:
+        if len({q.casefold() for q in drafts.values() if usable(q)}) >= count:
             break
         response = httpx.post(url, timeout=180, json={
             "model": model, "stream": False, "format": "json",
@@ -55,27 +58,43 @@ def draft_questions(doc, count):
     origins = {}
     for page, question in drafts.items():
         if usable(question):
-            origins.setdefault(question, int(page))
-    result = list(origins.items())
+            origins.setdefault(question.casefold(), (question, int(page)))
+    result = list(origins.values())
     if len(result) < count:
         raise ValueError(f"{doc['id']} : seulement {len(result)} questions exploitables.")
     return result[:count]
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--reserve", action="store_true", help="Porte le lot à 120 questions, en conservant les candidats et revues existants.")
+    args = parser.parse_args()
     state = json.loads((ROOT / "data/index_v1.json").read_text())
     documents = {d["id"]: d for d in state["documents"]}
     output = DEST / "voron_a_relire.json"
-    if output.exists():
+    if output.exists() and not args.reserve:
         raise SystemExit(f"Lot déjà créé : {output}")
-    queries = []
+    dataset = json.loads(output.read_text()) if output.exists() else {
+        "schema_version": 1, "demo_only": False, "queries": [],
+        "collection": state["collection"], "question_origin": "model_generated",
+    }
+    queries = dataset["queries"]
     cache = {}
     assigned_text = {}
-    assigned_questions = set()
+    assigned_questions = {q["query"].casefold() for q in queries}
+    for query in queries:
+        for candidate in query["candidates"]:
+            verify_source(candidate["source"], candidate["text"], ROOT, cache)
+            assigned_text[candidate["text"].strip().casefold()] = query["split"]
     embedder = BGE(ROOT)
     for identifier, (split, count) in SPLITS.items():
         doc = documents[identifier]
-        drafts = draft_questions(doc, count)
+        existing = sum(q["group"] == identifier for q in queries)
+        target = count + (RESERVE[identifier] if args.reserve else 0)
+        needed = target - existing
+        if needed <= 0:
+            continue
+        drafts = draft_questions(doc, needed, assigned_questions)
         vectors = embedder.encode([question for question, _ in drafts])
         with closing(QdrantClient(path=str(ROOT / "data/qdrant_v1"))) as client:
             for (question, origin), vector in zip(drafts, vectors, strict=True):
@@ -100,13 +119,13 @@ def main():
                     raise ValueError("Nombre insuffisant de passages candidats.")
                 queries.append(dict(id=fingerprint([identifier, question]), group=identifier,
                                     split=split, query=question, origin_page=origin, candidates=candidates,
+                                    candidate_collection=state["collection"],
                                     gold={c["id"]: None for c in candidates},
                                     review={"verified": False, "reviewer": "", "reviewed_at": ""}))
-        print(f"{identifier} : {count} questions préparées", flush=True)
-    with output.open("x", encoding="utf-8") as handle:
-        json.dump({"schema_version": 1, "demo_only": False, "queries": queries,
-                   "collection": state["collection"], "question_origin": "model_generated"},
-                  handle, ensure_ascii=False, indent=2)
+        print(f"{identifier} : {len(drafts)} questions préparées", flush=True)
+    temporary = output.with_suffix(".tmp")
+    temporary.write_text(json.dumps(dataset, ensure_ascii=False, indent=2), encoding="utf-8")
+    temporary.replace(output)
 
 
 if __name__ == "__main__":

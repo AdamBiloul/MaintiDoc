@@ -1,0 +1,1805 @@
+{
+  "model": "qwen3-vl:4b-instruct",
+  "suggestions": {
+    "6529a6150789f739b1d09a9f9bc3ca91ebae52387a8a5a593871ae00004260aa": {
+      "notes": {
+        "e3c4da555990690db2676691c7f540c4eb377d7227f8344a61ba179e9955a23f": 2,
+        "e6d2c67c0eaff28bf36ffe0d32488b6b4f9f593d8dd6e9da2ef283cff775e7cb": 1,
+        "eabc8d775fd939917fe1bf22e24d8c463537be0168183f672c4dc6b8f7d72c7a": 0,
+        "2452272d7520344dcd4a866ca8f9fc34166edc5d9b740014651e53f1f2116bbd": 1,
+        "89f14407d01937f66b3e7e923fd083ccc39da6d21c9c3919c1012eb0bd6606b9": 2,
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 2,
+        "953807a9a5998fe016d9a2773fbc40064ddcfb42289c7fa4dc5a4599abfacf87": 0,
+        "61b768920b131a2e08a7153b2df5cd8ec5a04601fbf7e1d867366782cd5ab406": 0
+      },
+      "preuve": "We need to adjust the amount of engagement between the motor pinion and the 50T gear.",
+      "a_examiner": true,
+      "query_hash": "55e3b1aaa3389bddea86a11b1ad2382d45d503aa6a6796dc38c690ab4b3ac059"
+    },
+    "58a77cd6760167e85d59f64de3da636617bf15804159d13329a2569afa05df35": {
+      "notes": {
+        "94d68b0298e509ea6b2e968f51f5ade294e841a87b0cfc007f5bfb3f92be2c15": 3,
+        "a8c35a558756a6628fd3502ca5495fc19db0b1a5bfcb0fb4991387d1e4fc43eb": 0,
+        "18f3f24f2c30314996a087ba6e756104a324c2933cab9d09002c582a488e09a3": 0,
+        "140a857229b8a6b92ad46bdd544ec30bcedfbc3f117df6b6ca96844d7f375a7d": 0,
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": 0,
+        "d4d42a19885f4388b4d47e6d72e8c11122a3fd41df9a50adf7f34e04418c9fa4": 0,
+        "48633e0a78431b8eac88e370078ca24453f7cdd66f354d694906a56857105d41": 3,
+        "c2d28d482a05217acc236c2dfb743521a5582987133afd9a863544703d114b2c": 0
+      },
+      "preuve": "In order for the hinged tophat to lock correctly, these two screws need to be ﬁxed at 5mm.",
+      "a_examiner": true,
+      "query_hash": "c00f907133df4192f9f7d532e96ad9e044c351c073011fa0a68e737e45c89514"
+    },
+    "1833f1a65ec98db60161039b69b320a39c947bc6181fe48c2f6c414cd7941e11": {
+      "notes": {
+        "391bd41d2fafa35029c0581bb70064eab51743c14a9edca400c4c2ecaaae48a6": 2,
+        "6546b920eff9a37c9037e1e7ed475f615646b709de4868f533e0eeb0db743988": 1,
+        "35783c8d9ec5499a7b8783ab44f222b4c785516f0386f0f1ff546417d894d25a": 1,
+        "2386ad79e3167f01b7535bef7eb9a3d2ccdffa82e69853ecdb5737bcaa6ec581": 3,
+        "02f74aaa0aad8c802b303b98c919668e29fd0b5f44acd3afac88c322cf7e8a2f": 2,
+        "92d7792620af758bc692cbf055f9eff4cf863d4873deedc092dceadf115b21df": 1,
+        "f522e4584f5ebefcb5f2a78742749f5cb6330a0b95a685b086958252733160ed": 2,
+        "ae8851d942909efd5906fad639ba11f0fb556790cd6e0cca6eb04814d1069bc2": 1
+      },
+      "preuve": "Top 2 M3 Nuts",
+      "a_examiner": true,
+      "query_hash": "5c8f80dd74c5d90b4b836688380f5de66e104ca2292cfdf5c3eae4279f431cca"
+    },
+    "aae3f55c232a7b8baf351e3558b8eafec4ce170b88c6f6d3c85b2b6f6089b079": {
+      "notes": {
+        "29cb583769483dfdf081c248010b41a70878591332379e8bee6ad915452c9b84": 3,
+        "106f09df5ec7db46c3694126fde046e8f2f24d66504cbff438bf1e503878e11c": 0,
+        "ba7292d9e69d1a2e9cff7419da9ca55de77020f78d0240e9b1b8a465ca21d048": 0,
+        "c4b90e973488ab45c05a1a6b780dd52e819e042cb93819e3311f23aefc920ecf": 0,
+        "034bddc7f6b4a7b34fadf4a6304171a266f2fe5e852051ad18459d7848b8c342": 0,
+        "41398f048a6d3bd329d65f01ed09779022b86077c90f0f17fd173891df4580ac": 0,
+        "daad967639335067ca575b5f7b63cd01c4b9db50b92a166c97bb4d6afdfd5f7c": 0,
+        "843ff3e1fb43191f5257baafe5f76cfb109c44df1448cc96c8083d2c2ac2cb40": 3
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "377364ea898b7b0e53265f29b84756674cea28deda8458d0f19cf8c59ece2561"
+    },
+    "c60830bb73245f4fa91bdd480ff7807a26dfd7c8a3e3479a244fecbbf0b80830": {
+      "notes": {
+        "da78110a8e94b28b0c57085608a2a94821c267d9d824f43d23357af1ffec6198": 3,
+        "a5f1167c165f811347ba303d4e3cb9ad78cb9e76a7432bd0ff3fe0139bb001d7": 1,
+        "2a93b069029c64734fc35811ea1924ee6af185afe9118ba50c602109347ea149": 0,
+        "f66eadb630088c6e4b86387b4ed8c38220d44253963cc8ae666b899ff098769f": 0,
+        "4ebabc82961d1c083d51317ed128f4226d1b2668c7ad711f85c515c9d78e919b": 0,
+        "7a7ff891c8b92f082e6937ff0ff93f14489ff9c1e4720c6e30171f9d73ea775e": 0,
+        "d6361ea88762be8221a7b4d1c3be9372314b4519c1c3eec675398096059a8817": 0,
+        "daad967639335067ca575b5f7b63cd01c4b9db50b92a166c97bb4d6afdfd5f7c": 0
+      },
+      "preuve": "The total length of your PTFE tube will be dependant on the hotend you choose. Regardless, the tube must be cut to a length which enables it to protrude from the top of the hotend",
+      "a_examiner": true,
+      "query_hash": "d3ef2e750a3ee9a4e4a68d1c0fdebe4bc04e939e2d461f583dd644c4ebad599c"
+    },
+    "dea2ebeef165ed04ae2c80eb23fe6cc17cf1789e0dce4effd06fa7925c99e9d4": {
+      "notes": {
+        "f0bb6027299799065e52677324e13260302d37353453fba75e23a092d8a6a4d7": 0,
+        "843ff3e1fb43191f5257baafe5f76cfb109c44df1448cc96c8083d2c2ac2cb40": 0,
+        "088084c64bb77ec8829b221911c24b927c2beb397e8af7f248deff9914932654": 3,
+        "c4b90e973488ab45c05a1a6b780dd52e819e042cb93819e3311f23aefc920ecf": 3,
+        "29cb583769483dfdf081c248010b41a70878591332379e8bee6ad915452c9b84": 0,
+        "6dec4f36084c4f8c2123fdb5c2f8d223ec414329f704e35574fb0ea179404546": 3,
+        "c9c0f6aa52ff4419144554416663bc42f75434c4bf055dd50cb3c23f680c9edc": 0,
+        "034bddc7f6b4a7b34fadf4a6304171a266f2fe5e852051ad18459d7848b8c342": 0
+      },
+      "preuve": "PE",
+      "a_examiner": true,
+      "query_hash": "aaf66c2c14edb6310846ea8a8ce678d12a063d236694f93faab5fc8ce55ff19a"
+    },
+    "f0e990492bc206feedba8d808986f8fa7dad8bad1761dcb49d6634275f9ed67a": {
+      "notes": {
+        "f676cb92239f96869fe634a299c15eae17989d05bfe72ede6fd3dd9747a6220c": 1,
+        "8ca65824ade028cc1390ffe0f98aab74c5a73f533b08650e48273ad1a75a50f7": 0,
+        "9e9f73a521ec768a0ea2fef48770648955fa8cff2d6e6fbc3f8bcb9bf3a1027d": 2,
+        "41398f048a6d3bd329d65f01ed09779022b86077c90f0f17fd173891df4580ac": 0,
+        "106f09df5ec7db46c3694126fde046e8f2f24d66504cbff438bf1e503878e11c": 3,
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 0,
+        "caaf5109a6022f0f59c50caabba8f214f0f3acc73381a2e7bee56e151de88f34": 0,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "9c6eb7a071bbaa0294bf94dc91d0974d3241bc6ee48f312053ee872506b5579c"
+    },
+    "523c2128829cace61a9084c65c2693ce0049cca66cc4a34afbf3961f8256a82f": {
+      "notes": {
+        "5c526d1ae6babdc3739c967687170efe237a37fc7ef0f1f410a1ebfb4f430e14": 2,
+        "2a22e617ba0ba4ee8a64f065c1984f4518cc0da8840634fce41ffc40254189b4": 0,
+        "e3388eedbd4f21faf369759a0b85b23887ebf2e196cb3e175b8ca2c9ed0ba4eb": 0,
+        "94d68b0298e509ea6b2e968f51f5ade294e841a87b0cfc007f5bfb3f92be2c15": 0,
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 0,
+        "5ba869f551847c87bb2a71064f29427e7f19f24ebca9e03884beaf19d519b562": 0,
+        "38d89ea95aca7d31657b06d1481e1723d46d8a7306b27ffb31f69fd029f6a3ee": 0,
+        "0919aab4fb97c456a2579c578b0de5316f195c532ede514218b5b7e3439650ca": 0
+      },
+      "preuve": "If you sourced from a different vendor, check that it is roughly 12mm long with an outer diameter of 6mm and a wire thickness of 1mm.",
+      "a_examiner": true,
+      "query_hash": "ece60c7e346ff0ba4134b80cd51bdf25a88d140b1152f5d16c12b1e805e90429"
+    },
+    "293c5aa3c96f53afb04605c6ed95e9716e2292a67556509c619cfb242fb340bd": {
+      "notes": {
+        "38d89ea95aca7d31657b06d1481e1723d46d8a7306b27ffb31f69fd029f6a3ee": 2,
+        "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967": 0,
+        "475fd395e879da13c79125834765850dd1b7b501ab6fa17f8611b0f65a8a71ee": 3,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": 2,
+        "ea287679b3cf849e3c28947562483fba6e7e6c00b7c74059af96b0cb561d6027": 0,
+        "10ccae127db02f3f9edc10e217346787ca9da30344d93e80221b22bdac54d8a4": 0,
+        "611f8ff8a6d0efee44aa36d97ed79c6b33b6c256976341bec270ef503210f3b4": 0,
+        "704c5ba8b372d58a58be5dc4c3d1e669ba2ad084b54ac0c42ab4c032ce921050": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "eb9872031a8026dfc19fbf8e3dc440c36b18475b24157ea03f17f396f6cf43d3"
+    },
+    "4177aeefaaed2e83d0bd2cea55af0576db1c7cbfb1d04ad5077ada96d8811ace": {
+      "notes": {
+        "2a22e617ba0ba4ee8a64f065c1984f4518cc0da8840634fce41ffc40254189b4": 3,
+        "58f754ea6cd90b10540563de7ea98f6deec8d65218cadd8b3d95eec74d990c95": 0,
+        "dc1374f00db75e1030e080c26a3cfc2950dc2f703cfc3d8d02cd1197e83cb0ba": 0,
+        "4a88640f55ca220e150ecf1e1ee6ae215648e9b7d7fb5509077331dfe3680040": 0,
+        "89f14407d01937f66b3e7e923fd083ccc39da6d21c9c3919c1012eb0bd6606b9": 0,
+        "eabc8d775fd939917fe1bf22e24d8c463537be0168183f672c4dc6b8f7d72c7a": 0,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": 0
+      },
+      "preuve": "110Hz",
+      "a_examiner": true,
+      "query_hash": "e75434dee67fd92ff60a7d30030c5672bdc1ab08eb655686717aa20f133099c2"
+    },
+    "625151258c86bbd18ebc7248c0f7bbc758d434af6b221e1794a5fb5c46158f09": {
+      "notes": {
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 2,
+        "e6d2c67c0eaff28bf36ffe0d32488b6b4f9f593d8dd6e9da2ef283cff775e7cb": 0,
+        "9a3efd8bb5b8ecdb25d28d3bb081aedebe57dd098ad7f1473e0faac0816c89a7": 0,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0,
+        "e3c4da555990690db2676691c7f540c4eb377d7227f8344a61ba179e9955a23f": 2,
+        "7638c0b44d22e2363dbd19acbd15b5dbdd3648b5f297c16def61ab7341bf1273": 0,
+        "9f1d5c0292efc379922b5c32061527b5aabb3bd3cb7040457a66b9c412f6433a": 0,
+        "141867c2faf26f0a7eb868d47d17bde7f4ddd9e2d79714b2fb41213a192df0cb": 0
+      },
+      "preuve": "The screw hole on the right of the motor plate is slotted to allow proper gear mesh adjustment.",
+      "a_examiner": true,
+      "query_hash": "117a3438460b6333087f722a282d4170c2a25cca0df155e9de3e4be81bb7338a"
+    },
+    "c8782e3861235102f84155b1d350c9c76de5dc9b4e66b55797de33d35f56ab0c": {
+      "notes": {
+        "29cb583769483dfdf081c248010b41a70878591332379e8bee6ad915452c9b84": 0,
+        "088084c64bb77ec8829b221911c24b927c2beb397e8af7f248deff9914932654": 1,
+        "d6361ea88762be8221a7b4d1c3be9372314b4519c1c3eec675398096059a8817": 2,
+        "5a859998b2a088bdad92930d29ed07652675c2fe9c3491fb28722b1d6d45edfc": 0,
+        "bff94945d0f92c6e1a6df8ad7acec25c10150f5e77563b1a916252b0956e7c28": 0,
+        "a200f189c3ac2411aff5403fc7300a7e3acb94af5fc92310ece91489dc16e673": 0,
+        "b201ef1faed818af9ed0650cc4b53034255b77f9fa316216dbc0e81d59f32e96": 0,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "1c66593c36729a3b0cb6794ea58ad7e2ec0152e15d60399c9fb46628babaf66a"
+    },
+    "b8c3a43e8d6670d1fc7a45f8a7a34e1a8cc47a872ee9f60a6cf67307006f6e1f": {
+      "notes": {
+        "25b648e54873ec60d371b17caf72672856f7d37cf99cf0d5c79527f2108c0c22": 2,
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 1,
+        "22c0ce6491736229e14cc2f1b72f5f7f799046dd680275e4f9592a3a035dd4fb": 0,
+        "dc1374f00db75e1030e080c26a3cfc2950dc2f703cfc3d8d02cd1197e83cb0ba": 3,
+        "8ca65824ade028cc1390ffe0f98aab74c5a73f533b08650e48273ad1a75a50f7": 1,
+        "2386ad79e3167f01b7535bef7eb9a3d2ccdffa82e69853ecdb5737bcaa6ec581": 2,
+        "2f6ab66bc98dcf00ef1be62ea93ecfdc216c415cd5dbf1af9a6dff2517d370a6": 1,
+        "e63dc92712b50b5dc44c87be41745495e81ea9a2ace341dce3902d91d3db61bd": 0
+      },
+      "preuve": "M3x12 BHCS Preload 2 M3 Nuts DON’T TIGHTEN",
+      "a_examiner": true,
+      "query_hash": "13a3bcba7d0efeaca4eabb9970a4b94270115f31d58fb4b223fabb1f90b26bf7"
+    },
+    "e7dd4acc25cf65a804b81475059952a445dc1740ebea735f3bd0c8e5d888f20c": {
+      "notes": {
+        "f6dd7303249e569966eb4120498e70b862e299c36771a3bb2c38809b176ef568": 3,
+        "ce56c93716924be5cf42c79c7938d80c70c19c896bc03da33b261e9cc13fd8f5": 0,
+        "8714ae8336b4b2d359673d5ba3774d6692d90154b3075ff0cda73b4ae06a08a2": 0,
+        "daad967639335067ca575b5f7b63cd01c4b9db50b92a166c97bb4d6afdfd5f7c": 0,
+        "e63dc92712b50b5dc44c87be41745495e81ea9a2ace341dce3902d91d3db61bd": 0,
+        "9f1d5c0292efc379922b5c32061527b5aabb3bd3cb7040457a66b9c412f6433a": 2,
+        "eae02b0bccf7d7faf48be060ca0e8b7573e56a88c4892560ca4ab930bb21a287": 0,
+        "7a7ff891c8b92f082e6937ff0ff93f14489ff9c1e4720c6e30171f9d73ea775e": 3
+      },
+      "preuve": "Guide the heater wires down through the hole in the T8_Nut_Block and into the highlighted path.",
+      "a_examiner": true,
+      "query_hash": "6f9cfa2823733218522f41a58167be811c72804d991873ef4af67459466c9ece"
+    },
+    "e2f6d53a4e0c03a21a00364b60d6cc89eae0941335b535d98ac304301ef9e3af": {
+      "notes": {
+        "c4b90e973488ab45c05a1a6b780dd52e819e042cb93819e3311f23aefc920ecf": 3,
+        "daad967639335067ca575b5f7b63cd01c4b9db50b92a166c97bb4d6afdfd5f7c": 0,
+        "843ff3e1fb43191f5257baafe5f76cfb109c44df1448cc96c8083d2c2ac2cb40": 3,
+        "345999e1130bc8e493542716fd8bdfb0bdd0a25061f6268a0f004aeaa38a52c7": 0,
+        "41398f048a6d3bd329d65f01ed09779022b86077c90f0f17fd173891df4580ac": 0,
+        "01730b1ea0763cb562c6058ab9882cd113f8a5cf8b8811744142e4e1143fe35a": 2,
+        "f0bb6027299799065e52677324e13260302d37353453fba75e23a092d8a6a4d7": 0,
+        "c9c0f6aa52ff4419144554416663bc42f75434c4bf055dd50cb3c23f680c9edc": 3
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "8b623af733994a48de79f840ecd03ecb884d21554bb83f325251000449f90142"
+    },
+    "7f3962874db80fe03910705debf3e0986f18c8ee8e5443c1bdb1b68c3e593124": {
+      "notes": {
+        "e5fa2aecb5cb33d64f3f3d9d169dca64b5b1aa8c1da7ea5320741b796e6ed0b8": 3,
+        "d9bfb3b41abd916cf43f20be99f5dfdef832da40e0d50f9d558c633fc002333e": 0,
+        "843ff3e1fb43191f5257baafe5f76cfb109c44df1448cc96c8083d2c2ac2cb40": 2,
+        "25416a1a1156fd35b3ba23520b43a1cf6d40cd852704dbdd36e37d36d00941d6": 3,
+        "6529d44405f982338f62b982640c7aa47b81742bc11c24019e4d7f0188f38be9": 3,
+        "e599e9fd3f7247fc58803bbc576cb8f17129856acb1c0227b45884d5a1d6a0ab": 0,
+        "5f3e68d737e68793a5e025a7e776ef343a66a7c8e77d9e7661c2d667f2a1d008": 0,
+        "28d9ed6f2f07087b569cec5fc237d6c310927d4ae5632a95fee007f372070a90": 0
+      },
+      "preuve": "M3x12 BHCS",
+      "a_examiner": true,
+      "query_hash": "066f229aaa28fd9c20dba6e3be5c3d49bd560637748ab29e77ff2b9635cdbf63"
+    },
+    "ef8c3d765dcaab1b28ce9c5836653eb5b84b5a55948a0182e2f5ad7d9190f278": {
+      "notes": {
+        "5f3e68d737e68793a5e025a7e776ef343a66a7c8e77d9e7661c2d667f2a1d008": 3,
+        "611f8ff8a6d0efee44aa36d97ed79c6b33b6c256976341bec270ef503210f3b4": 1,
+        "38d89ea95aca7d31657b06d1481e1723d46d8a7306b27ffb31f69fd029f6a3ee": 0,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": 3,
+        "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967": 0,
+        "ea287679b3cf849e3c28947562483fba6e7e6c00b7c74059af96b0cb561d6027": 0,
+        "475fd395e879da13c79125834765850dd1b7b501ab6fa17f8611b0f65a8a71ee": 0,
+        "e240fa75b1aecf4a312d24e9f1db7de69c5ac91a53b984e41689f2717410c095": 0
+      },
+      "preuve": "Position the end of the rail 38mm from the extrusion edge.",
+      "a_examiner": true,
+      "query_hash": "b97daf6a093f4b46bee361d08a048f90794f0a17a3726b2880e81f89797dc8e2"
+    },
+    "2fcf7422b22b196ecbb94597ae6c7b89f1c99fc5f0bc59b1d374479e31b8b97c": {
+      "notes": {
+        "297969b0759f7577df0f96074d37dee03baf3609890203203f3627903ebedd4d": 2,
+        "5a859998b2a088bdad92930d29ed07652675c2fe9c3491fb28722b1d6d45edfc": 1,
+        "b4d3f0e47df27f47cee2c5a18d835607649b491bce517a0b47640f947a24b39c": 2,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 0,
+        "09ea66590c77a77f3e9842fa8218463febb6fff65b88e2f12085d487d5ddbc7e": 0,
+        "6546b920eff9a37c9037e1e7ed475f615646b709de4868f533e0eeb0db743988": 0,
+        "970bf948383b6c73c66dc7f7b941005343833af9a2dfc9450260b540d2d1422c": 0,
+        "bff94945d0f92c6e1a6df8ad7acec25c10150f5e77563b1a916252b0956e7c28": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "272ec99c3a5d359aad5e90a239b35291f1b6500f3612daea30b2fc78a164d008"
+    },
+    "718fb42e6607639c0ed86238b4c20914f52bfc8bf9521743d81e6adfe1f4d112": {
+      "notes": {
+        "e6d2c67c0eaff28bf36ffe0d32488b6b4f9f593d8dd6e9da2ef283cff775e7cb": 3,
+        "2452272d7520344dcd4a866ca8f9fc34166edc5d9b740014651e53f1f2116bbd": 0,
+        "8ca65824ade028cc1390ffe0f98aab74c5a73f533b08650e48273ad1a75a50f7": 2,
+        "9a3efd8bb5b8ecdb25d28d3bb081aedebe57dd098ad7f1473e0faac0816c89a7": 3,
+        "7638c0b44d22e2363dbd19acbd15b5dbdd3648b5f297c16def61ab7341bf1273": 0,
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": 0,
+        "9092d7941301bc78290e8727bba5d81c156bd962687373e6b622b8847930f688": 0,
+        "e3c4da555990690db2676691c7f540c4eb377d7227f8344a61ba179e9955a23f": 2
+      },
+      "preuve": "loosen the grub screw on the BMG drive gear with a small allen key, then adjust its position left to right so that the ﬁlament path is aligned with the gear teeth.",
+      "a_examiner": true,
+      "query_hash": "6b4bcbb0efa54cee9086ca494b7b3b1f5cacee933f323daa796aa9b00943d632"
+    },
+    "14e296dbc775a45ba8fde03f8df1b211476c45776031e263cc259459254cc3e5": {
+      "notes": {
+        "704c5ba8b372d58a58be5dc4c3d1e669ba2ad084b54ac0c42ab4c032ce921050": 3,
+        "475fd395e879da13c79125834765850dd1b7b501ab6fa17f8611b0f65a8a71ee": 0,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": 0,
+        "c7e78c3ddd09f388e3351e73f43733aefd8b486db8ae12e6eb8ff4c61cd60b76": 0,
+        "f1f11bf40ecdeb1ccb468d7a24f18ce75c32d3cfb8525357ee0efd6b2d264099": 0,
+        "38d89ea95aca7d31657b06d1481e1723d46d8a7306b27ffb31f69fd029f6a3ee": 0,
+        "297969b0759f7577df0f96074d37dee03baf3609890203203f3627903ebedd4d": 0,
+        "995f42d9213f0f7a4d1ba2f8d47a46424b00696e7750cea180fb12c2bd6549dd": 0
+      },
+      "preuve": "The chain must not extend past the top of the Z extrusions when the bed is at its highest point.",
+      "a_examiner": true,
+      "query_hash": "4640e5f92c55d09f95ee6e78be9289bec3a255ebc86a4d989f2dde4019406797"
+    },
+    "23523a622a231c9781807b294605213563a86b2bad40296e77a7993fb18f9e5f": {
+      "notes": {
+        "61b768920b131a2e08a7153b2df5cd8ec5a04601fbf7e1d867366782cd5ab406": 2,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0,
+        "10ccae127db02f3f9edc10e217346787ca9da30344d93e80221b22bdac54d8a4": 0,
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": 0,
+        "02f74aaa0aad8c802b303b98c919668e29fd0b5f44acd3afac88c322cf7e8a2f": 0,
+        "2386ad79e3167f01b7535bef7eb9a3d2ccdffa82e69853ecdb5737bcaa6ec581": 0,
+        "6a55299e50337a5846d8c7dc855e915c2b6a4d5f8671b4bd1db256ec39624651": 0,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "249bbf9ff9f64a7192145d6b4e48e0f9d310479dff2a8a213feeed9afe51cff3"
+    },
+    "3c065ed0892606bf5a4b4ea3d0226cc1424093b90d9b7ffbfc640f416d4d8c33": {
+      "notes": {
+        "8568c90d7d3adec9eb8d36e827888f30b8e75b6c50abd6ac06d196a7a6fe7b04": 2,
+        "e6d2c67c0eaff28bf36ffe0d32488b6b4f9f593d8dd6e9da2ef283cff775e7cb": 0,
+        "2e51a8bca926afdbebcdba262fd9511e33534829c3c92c9a4fa6673128a55bd9": 0,
+        "9a3efd8bb5b8ecdb25d28d3bb081aedebe57dd098ad7f1473e0faac0816c89a7": 0,
+        "c1eaa5f82416a6f83d434432c4dd3cc28a57af3595bc1d60218f80e1dd8ba9a3": 2,
+        "671bd34c34a069e4c7d29fb246caf7c81ee8f41fa0d28e8c3d02d520d622496c": 0,
+        "cf201ccd71486d84aff6f061f67ff9be0ec098be77fd76ff1471d6862b35628b": 0,
+        "141867c2faf26f0a7eb868d47d17bde7f4ddd9e2d79714b2fb41213a192df0cb": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "dd40b03e9fdada424adc660389e22adf33c530385860e9577702ee477b6c1464"
+    },
+    "aba51cccd8b9058cc1d35fb7cd9a475f66fa0a2109402ed01ea17e3caed768c4": {
+      "notes": {
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": 2,
+        "94d68b0298e509ea6b2e968f51f5ade294e841a87b0cfc007f5bfb3f92be2c15": 0,
+        "7638c0b44d22e2363dbd19acbd15b5dbdd3648b5f297c16def61ab7341bf1273": 0,
+        "c2d28d482a05217acc236c2dfb743521a5582987133afd9a863544703d114b2c": 0,
+        "27a5833b0a3f29116d86a0596de829b3161468b322a5c9437bae49510b5c80e8": 0,
+        "2386ad79e3167f01b7535bef7eb9a3d2ccdffa82e69853ecdb5737bcaa6ec581": 0,
+        "22c0ce6491736229e14cc2f1b72f5f7f799046dd680275e4f9592a3a035dd4fb": 0,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0
+      },
+      "preuve": "WWW.VORONDESIGN.COM FRAME - Z AXIS 46 USE A BALL-END DRIVER Use a 2mm ball-end driver to fasten the left screw. M3x8 BHCS PRELOADED NUTS Make sure that 2 of the preloaded nuts are",
+      "a_examiner": true,
+      "query_hash": "e931cc9620408b26f834a406657dcb7873b6921f789e8f50cd05155a6df8eef4"
+    },
+    "1d35d6e942f348f1e963dd03c49d7f209c39c1752c182406e990dfc6ed898ef1": {
+      "notes": {
+        "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09": 2,
+        "11eeb80c0e91e28fbf1be38d936fd67e3ccf45d838c4376a3726eb55f2bfd8ed": 2,
+        "909912fd858ba756cf9779bf305a9089ed6be00424ff8c855272f71049281c25": 0,
+        "953807a9a5998fe016d9a2773fbc40064ddcfb42289c7fa4dc5a4599abfacf87": 2,
+        "bcda4a029e0b2cc1506311c34a1cb9f7c1cde51d9dd3f8171055786a644218f5": 0,
+        "ad775f04bc6bea496388846c93a08556ef563770d1272c1ca3eee50411a21c26": 0,
+        "530baecdd7823c63efcffd0f713135657f9d8806269089b24d3fd9058e33427c": 0,
+        "99fd579688d255ecdb601d184be23011330be0dd6879522d628eaf4ecaf55407": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "01f188c9d96a9db12047791f2174e44fcd1a0a8672ef2a7765456946d056d7f6"
+    },
+    "b8ef056fa70991c0292d22a74fc1ea3022891879a9cca00ff2ef8f75afd9a3a1": {
+      "notes": {
+        "11eeb80c0e91e28fbf1be38d936fd67e3ccf45d838c4376a3726eb55f2bfd8ed": 2,
+        "953807a9a5998fe016d9a2773fbc40064ddcfb42289c7fa4dc5a4599abfacf87": 2,
+        "e6d2c67c0eaff28bf36ffe0d32488b6b4f9f593d8dd6e9da2ef283cff775e7cb": 0,
+        "9a3efd8bb5b8ecdb25d28d3bb081aedebe57dd098ad7f1473e0faac0816c89a7": 0,
+        "2452272d7520344dcd4a866ca8f9fc34166edc5d9b740014651e53f1f2116bbd": 0,
+        "f38336e8915483a38c2741a699b32ed7f4d6442c11b5a383b4a3f077d118f7fe": 0,
+        "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967": 0,
+        "ad775f04bc6bea496388846c93a08556ef563770d1272c1ca3eee50411a21c26": 0
+      },
+      "preuve": "Pay attention to the pulley orientation and alignment with the bearing stack ups. If needed, loosen the grub screws and adjust the pulley height so that the teeth are centered with",
+      "a_examiner": true,
+      "query_hash": "0883ed2c75ffbcc0f552e2d6990e8d68d933f3d143d7b82e511c2ab23c152b3b"
+    },
+    "6a5b6252fdbee90289dcf40449340fe790856051caf7ad6d865f8c7160175cbe": {
+      "notes": {
+        "fae6e6dac040f75e4d6d124bdc981adc3e145b69d29bc901e0bbe1f3f0d0ac5c": 2,
+        "b201ef1faed818af9ed0650cc4b53034255b77f9fa316216dbc0e81d59f32e96": 0,
+        "daad967639335067ca575b5f7b63cd01c4b9db50b92a166c97bb4d6afdfd5f7c": 0,
+        "a200f189c3ac2411aff5403fc7300a7e3acb94af5fc92310ece91489dc16e673": 2,
+        "034bddc7f6b4a7b34fadf4a6304171a266f2fe5e852051ad18459d7848b8c342": 0,
+        "01730b1ea0763cb562c6058ab9882cd113f8a5cf8b8811744142e4e1143fe35a": 0,
+        "41398f048a6d3bd329d65f01ed09779022b86077c90f0f17fd173891df4580ac": 0,
+        "7638c0b44d22e2363dbd19acbd15b5dbdd3648b5f297c16def61ab7341bf1273": 0
+      },
+      "preuve": "The thermal fuse is wired in-line with the heater wires.",
+      "a_examiner": true,
+      "query_hash": "d3752b4710462e1d9e79cd6f1d0ff346d5b09333828444f00d301884e6c6c08a"
+    },
+    "b3de8fba2bbdace97ceff4801a7690b853e3f49db2b1e0b2685a06083ee087d0": {
+      "notes": {
+        "a8c35a558756a6628fd3502ca5495fc19db0b1a5bfcb0fb4991387d1e4fc43eb": 3,
+        "d4d42a19885f4388b4d47e6d72e8c11122a3fd41df9a50adf7f34e04418c9fa4": 3,
+        "eec7841a3aafb87a15ab11ac7e9996344890442549395d058399927a0f3b60eb": 0,
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 0,
+        "088084c64bb77ec8829b221911c24b927c2beb397e8af7f248deff9914932654": 0,
+        "953807a9a5998fe016d9a2773fbc40064ddcfb42289c7fa4dc5a4599abfacf87": 0,
+        "11eeb80c0e91e28fbf1be38d936fd67e3ccf45d838c4376a3726eb55f2bfd8ed": 0,
+        "f66eadb630088c6e4b86387b4ed8c38220d44253963cc8ae666b899ff098769f": 0
+      },
+      "preuve": "The total height of the bearing stacks should be 18mm.",
+      "a_examiner": true,
+      "query_hash": "1dc40eb2a2d3c172eb09a2975d42d04f9db097505eb305416885aac3e20f9da3"
+    },
+    "088a602417c3749b7eadaca693c9fba2d4321df663d36d64cd1ba4cb6b2508b0": {
+      "notes": {
+        "d8eb24dc1da883083564ab9cbd070904aea35fafcab4ffa96a9237bfdf27916e": 3,
+        "22c0ce6491736229e14cc2f1b72f5f7f799046dd680275e4f9592a3a035dd4fb": 2,
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": 0,
+        "35481574a88f040c10bd9fdf7f5f9706d41a58f893d3d7b7cd06e90b68f00dd5": 0,
+        "9382ee4e598b980a8f8be67128011c914c215d16a1c219bb938268afe20947ee": 3,
+        "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c": 0,
+        "25b648e54873ec60d371b17caf72672856f7d37cf99cf0d5c79527f2108c0c22": 0,
+        "140a857229b8a6b92ad46bdd544ec30bcedfbc3f117df6b6ca96844d7f375a7d": 0
+      },
+      "preuve": "M3 Washer M3 Hex Nut M3x40 BHCS 150",
+      "a_examiner": true,
+      "query_hash": "7523d12d2735ee25e49b76409056b50e6639625b75f1c2eded9348d3ba1fee4d"
+    },
+    "d9156b8f27b698bc096d0a8dfe82c0574604eefefba1be6fcc4083b38bb222bc": {
+      "notes": {
+        "3279984fe1d2fa5974b3ca14bff67ede675f4d37531652e08e966431e3f23c78": 2,
+        "103c5bff9f73ad25e20359a8ba6440c3dc1c3b00cf04bac74b574cc65a8741f9": 0,
+        "141867c2faf26f0a7eb868d47d17bde7f4ddd9e2d79714b2fb41213a192df0cb": 0,
+        "2e3302baa623ac4647646bc8031517f478b20fa56666cfb33356b556f6884fb6": 0,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 0,
+        "45c162eb5a059886ed263e2312de0c1295b92a9496df3abf767fdc149905b5ef": 0,
+        "11eeb80c0e91e28fbf1be38d936fd67e3ccf45d838c4376a3726eb55f2bfd8ed": 0,
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": 0
+      },
+      "preuve": "WWW.VORONDESIGN.COM B DRIVE 76 PRINTED SPACER All 6 spacers are identical. Heat Set Insert M3x35 BHCS F623 Bearing M3 Shims Printed Spacer UPSIDE DOWN ASSEMBLY For ease of assembly",
+      "a_examiner": true,
+      "query_hash": "69bed9d13fc002ad8d909b6c13bdbeb66f010571103c2d43273cf1007fb0e125"
+    },
+    "f0e2759c57b133d79e40e6c3aa01f57de76f002ebf64fd8c1e072328274a6188": {
+      "notes": {
+        "0fbe381c6cb9041cdbaa3082a2df2a4de3b7e70995ee6dc04dcc90f893b72a1b": 2,
+        "a200f189c3ac2411aff5403fc7300a7e3acb94af5fc92310ece91489dc16e673": 0,
+        "034bddc7f6b4a7b34fadf4a6304171a266f2fe5e852051ad18459d7848b8c342": 0,
+        "3a8f78525439a565fc439431a2a7020109d5d15970986c6ee3c8d1fc9fef2afb": 3,
+        "475fd395e879da13c79125834765850dd1b7b501ab6fa17f8611b0f65a8a71ee": 0,
+        "ea287679b3cf849e3c28947562483fba6e7e6c00b7c74059af96b0cb561d6027": 0,
+        "7b5009d884b239d819d1c03da5f9107269938086a645468291782dc6ad47812a": 0,
+        "6d4815d695d1f0639f6b79bc0abcfd0461d3e5d5a65598fa884215b2f4a359e0": 0
+      },
+      "preuve": "Thread belt B through the printer. The B belt sits Above the A belt.",
+      "a_examiner": true,
+      "query_hash": "8682614ff25f2611e32ee98949235cc0a34f51aba8dfe823f2e858b3b8ac2e57"
+    },
+    "6924a67d34fa58c8ea0daff80159cad6ef17c2044f5490997b8b1e294d0ef662": {
+      "notes": {
+        "c1eaa5f82416a6f83d434432c4dd3cc28a57af3595bc1d60218f80e1dd8ba9a3": 2,
+        "0919aab4fb97c456a2579c578b0de5316f195c532ede514218b5b7e3439650ca": 0,
+        "ad775f04bc6bea496388846c93a08556ef563770d1272c1ca3eee50411a21c26": 0,
+        "9a3efd8bb5b8ecdb25d28d3bb081aedebe57dd098ad7f1473e0faac0816c89a7": 0,
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 0,
+        "e6d2c67c0eaff28bf36ffe0d32488b6b4f9f593d8dd6e9da2ef283cff775e7cb": 3,
+        "345999e1130bc8e493542716fd8bdfb0bdd0a25061f6268a0f004aeaa38a52c7": 0,
+        "ba7292d9e69d1a2e9cff7419da9ca55de77020f78d0240e9b1b8a465ca21d048": 0
+      },
+      "preuve": "164 LOOSE GRUB SCREW!? Be sure to loosen the grub screw enough that the gear can slide fully into position",
+      "a_examiner": true,
+      "query_hash": "5223d89c26e3cc2b56f3c7ba7c1737848b7ef27c30801fba8c89ff7eb835ad10"
+    },
+    "79b68881d447e4bfe097d52425edcff115e01eb0919b5438a374cb4549bc4e7b": {
+      "notes": {
+        "475fd395e879da13c79125834765850dd1b7b501ab6fa17f8611b0f65a8a71ee": 3,
+        "ea8d874e5ee39f0853c9d210ea8863ae601e561cc6355ffa86766af5b9e69249": 0,
+        "9f1d5c0292efc379922b5c32061527b5aabb3bd3cb7040457a66b9c412f6433a": 0,
+        "40a91795b661caece8cb4a6d3c2787d0a297d4fcdd90f6b0d327f6d64878c315": 0,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0,
+        "f1f11bf40ecdeb1ccb468d7a24f18ce75c32d3cfb8525357ee0efd6b2d264099": 3,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": 0,
+        "a200f189c3ac2411aff5403fc7300a7e3acb94af5fc92310ece91489dc16e673": 0
+      },
+      "preuve": "Now that the Z rails are properly spaced and the bed assembly is in position, you can tighten screw number 1.",
+      "a_examiner": true,
+      "query_hash": "f2db4035347947607fb1ea066cef7ecf3bd2d716529795f7adece2ac063a7412"
+    },
+    "93f56750a41ebf2813cb56a9e62d84ce8945486583fb3aa5b40b9c6e08978742": {
+      "notes": {
+        "e3388eedbd4f21faf369759a0b85b23887ebf2e196cb3e175b8ca2c9ed0ba4eb": 3,
+        "4314f43d164114bb22ea2826df97af4d7e28afab8eab82ad8ce0b0a0b94c2b48": 3,
+        "ad775f04bc6bea496388846c93a08556ef563770d1272c1ca3eee50411a21c26": 0,
+        "89f14407d01937f66b3e7e923fd083ccc39da6d21c9c3919c1012eb0bd6606b9": 0,
+        "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09": 0,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 0,
+        "e3c4da555990690db2676691c7f540c4eb377d7227f8344a61ba179e9955a23f": 0,
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 0
+      },
+      "preuve": "Equal belt tension is important to the proper function of a CoreXY motion system.",
+      "a_examiner": true,
+      "query_hash": "a3d3818e63788622236818452f450fc0cc3d0646a4e3f8656883f696d187b8c8"
+    },
+    "f561f6e3f423fd9b54d9fc81b7ee189356a20bd58d47d6165a88a580843cd98a": {
+      "notes": {
+        "b22928f9b3238794fe6cb02c66681b1f2543ccc2d1cf66419649689021a3ae1d": 2,
+        "843ff3e1fb43191f5257baafe5f76cfb109c44df1448cc96c8083d2c2ac2cb40": 0,
+        "caaf5109a6022f0f59c50caabba8f214f0f3acc73381a2e7bee56e151de88f34": 0,
+        "daad967639335067ca575b5f7b63cd01c4b9db50b92a166c97bb4d6afdfd5f7c": 0,
+        "034bddc7f6b4a7b34fadf4a6304171a266f2fe5e852051ad18459d7848b8c342": 0,
+        "a5e9f180f11d8a3ab168be4f0fdc1b1d2938d7c5e3958acb675bb867f97f0805": 3,
+        "8bb7804798b15af4b524d6f0cd9d78eb2d21243d4f9e917ca24c1f62b7e410bc": 0,
+        "40a91795b661caece8cb4a6d3c2787d0a297d4fcdd90f6b0d327f6d64878c315": 0
+      },
+      "preuve": "Center it on the underside of the build plate and make sure to ﬁrmly press it on the build plate.",
+      "a_examiner": true,
+      "query_hash": "5b49354901a65500b0f6487b9d410359acea57fe34443b9866c9fe0adda2f892"
+    },
+    "aafb0259b7fd1c77572ef916d9cc5ee017d6d11fb3bd82544f59bedf10fe21cc": {
+      "notes": {
+        "f1f11bf40ecdeb1ccb468d7a24f18ce75c32d3cfb8525357ee0efd6b2d264099": 3,
+        "475fd395e879da13c79125834765850dd1b7b501ab6fa17f8611b0f65a8a71ee": 0,
+        "ea8d874e5ee39f0853c9d210ea8863ae601e561cc6355ffa86766af5b9e69249": 0,
+        "f15214e44d6312403af6d217896695fdb6c12da27f7059483fb5ddca5dfcd9c0": 0,
+        "4a88640f55ca220e150ecf1e1ee6ae215648e9b7d7fb5509077331dfe3680040": 0,
+        "40a91795b661caece8cb4a6d3c2787d0a297d4fcdd90f6b0d327f6d64878c315": 0,
+        "9f1d5c0292efc379922b5c32061527b5aabb3bd3cb7040457a66b9c412f6433a": 0,
+        "c2d28d482a05217acc236c2dfb743521a5582987133afd9a863544703d114b2c": 0
+      },
+      "preuve": "Move the bed carrier back to the top and then tighten screw number 3.",
+      "a_examiner": true,
+      "query_hash": "cb35d0134c2ee860615e7c55dd122a024c080c6dd21b06f0f7d9a3f01ca2f5e7"
+    },
+    "8ba0bd1de013193b5a0bd6e4cbb1495992ef9a4113f352bca00f5e8c43d3a112": {
+      "notes": {
+        "c9c0f6aa52ff4419144554416663bc42f75434c4bf055dd50cb3c23f680c9edc": 0,
+        "b201ef1faed818af9ed0650cc4b53034255b77f9fa316216dbc0e81d59f32e96": 0,
+        "daad967639335067ca575b5f7b63cd01c4b9db50b92a166c97bb4d6afdfd5f7c": 0,
+        "f6c59987b2ff170dcf24e0db41d4dfd318d9afb77c1e6afca81998d0cda09ab0": 2,
+        "01730b1ea0763cb562c6058ab9882cd113f8a5cf8b8811744142e4e1143fe35a": 3,
+        "9fa93826c6e3b2226b4e8c34dc5f36af4385915115fb1d1336aee862de349a85": 0,
+        "2e3302baa623ac4647646bc8031517f478b20fa56666cfb33356b556f6884fb6": 0,
+        "fae6e6dac040f75e4d6d124bdc981adc3e145b69d29bc901e0bbe1f3f0d0ac5c": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "29d2d8c82f7ffa6c728d68bf3c45e0b68cbe091b71e255220c32b62fad710346"
+    },
+    "409137da1c8097fe5f4f6e507f0d176ef51f6d9fcd2d596e05149cc78411763f": {
+      "notes": {
+        "0862413046dc34377fc4e0156ec8ac7039491f8f79f0c1d026b9bd61ef95f6a3": 3,
+        "052c27216f9011b588f07b125fc559dbe874839a9ea533ea7a5176fe6b0168df": 3,
+        "caaf5109a6022f0f59c50caabba8f214f0f3acc73381a2e7bee56e151de88f34": 0,
+        "5f94983d824664ebd337a230bb051d76ff955c5ec803db1d3d5f252d30b0961d": 0,
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": 0,
+        "c9c0f6aa52ff4419144554416663bc42f75434c4bf055dd50cb3c23f680c9edc": 1,
+        "daad967639335067ca575b5f7b63cd01c4b9db50b92a166c97bb4d6afdfd5f7c": 0,
+        "44f23a850c247716ae04265ad87752759800097e3891839e1ca8e514ed814eaa": 0
+      },
+      "preuve": "Install all magnets in the latch with the same polarity and test the handle before glueing the magnets.",
+      "a_examiner": true,
+      "query_hash": "1329d50136bbc43e1ef336659b81ed6b8b0b3bf902267018ec7d2597e8c2796a"
+    },
+    "54786e4954d10ef7fc587c43ae25ab148156010b2a666de4da6cf5d5fe34e7b1": {
+      "notes": {
+        "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967": 2,
+        "ea287679b3cf849e3c28947562483fba6e7e6c00b7c74059af96b0cb561d6027": 2,
+        "611f8ff8a6d0efee44aa36d97ed79c6b33b6c256976341bec270ef503210f3b4": 3,
+        "474c578a967c7ac5eedc5219a54cb0b09c8e86c4b462020d1d01d9c3db8bffa6": 0,
+        "995f42d9213f0f7a4d1ba2f8d47a46424b00696e7750cea180fb12c2bd6549dd": 0,
+        "475fd395e879da13c79125834765850dd1b7b501ab6fa17f8611b0f65a8a71ee": 0,
+        "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c": 0,
+        "5301775f1d7dd1415c9ba9d8a3bd8232b61203818fea0eb789d7123b3742dc29": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "78af33f64769cac512856ecb4708111cc0f8c861e96b4e8695cb863995234cbd"
+    },
+    "44044bda00e05715d43d6aa69cce203d668978edd0339aa512eaa41905bc3754": {
+      "notes": {
+        "5ba869f551847c87bb2a71064f29427e7f19f24ebca9e03884beaf19d519b562": 3,
+        "7a7ff891c8b92f082e6937ff0ff93f14489ff9c1e4720c6e30171f9d73ea775e": 0,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 0,
+        "ec61a22b9baf81ff88dea4f337e6482726113b7dec0890006f5d1748c4eed3bb": 0,
+        "a200f189c3ac2411aff5403fc7300a7e3acb94af5fc92310ece91489dc16e673": 0,
+        "f522e4584f5ebefcb5f2a78742749f5cb6330a0b95a685b086958252733160ed": 0,
+        "ad775f04bc6bea496388846c93a08556ef563770d1272c1ca3eee50411a21c26": 0,
+        "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c": 0
+      },
+      "preuve": "In one cut, trim the ends of both belts together to get them to equal lengths before you start routing.",
+      "a_examiner": true,
+      "query_hash": "70a85f0dd322585fa7c40d391b355ed469c160e4a20c066f701f69d327e42135"
+    },
+    "4a340e85ca764581bd2d82b4350aec471ec3fa1dd903680d1ad2ead0d74e444a": {
+      "notes": {
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": 2,
+        "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c": 0,
+        "2386ad79e3167f01b7535bef7eb9a3d2ccdffa82e69853ecdb5737bcaa6ec581": 2,
+        "dc1374f00db75e1030e080c26a3cfc2950dc2f703cfc3d8d02cd1197e83cb0ba": 0,
+        "6a55299e50337a5846d8c7dc855e915c2b6a4d5f8671b4bd1db256ec39624651": 2,
+        "f1bfdaa1bdea1da01a97607eecd50e71dc08557e5cb25751dc9067a82c6163bf": 2,
+        "ce309a4c3a45dcaf9eeca27d9720b229b2eae51faf17c4ccb592831ad4abd202": 3,
+        "6546b920eff9a37c9037e1e7ed475f615646b709de4868f533e0eeb0db743988": 0
+      },
+      "preuve": "Use a 2mm ball-end driver to fasten the left screw. M3x8 BHCS PRELOADED NUTS",
+      "a_examiner": true,
+      "query_hash": "fcbe49673611893b355a609a14017271737ddde758e0884f3bd4fc378875e42f"
+    },
+    "471c2190815d5baca9ab40279e29f77c915384acfd8459b5e017160ad4195025": {
+      "notes": {
+        "eb9f114b6c1ec0073743e0c804e17dc550a1f6d8257c079c528b71eef831c68e": 3,
+        "35481574a88f040c10bd9fdf7f5f9706d41a58f893d3d7b7cd06e90b68f00dd5": 3,
+        "fc4300aaf5497771c3a9eefe190317a09b37eafe6736a7ef460163a8761c9c86": 0,
+        "9f1d5c0292efc379922b5c32061527b5aabb3bd3cb7040457a66b9c412f6433a": 0,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0,
+        "8568c90d7d3adec9eb8d36e827888f30b8e75b6c50abd6ac06d196a7a6fe7b04": 0,
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 0,
+        "9a3efd8bb5b8ecdb25d28d3bb081aedebe57dd098ad7f1473e0faac0816c89a7": 0
+      },
+      "preuve": "The anti-backlash nut works by applying constant pressure on the leadscrew threads.",
+      "a_examiner": true,
+      "query_hash": "9db916d737bb79cf04183f66388f025f4d3cb5a1c4008789946788d16d565b24"
+    },
+    "84c6e9d9d31f045bed4f06042f508de26b0b886ae258b7ce267432a131585561": {
+      "notes": {
+        "6dec4f36084c4f8c2123fdb5c2f8d223ec414329f704e35574fb0ea179404546": 0,
+        "2afbe29f8b21839828a81194add66e7eeb2aac3e31740d5137ae35f6847caf6e": 3,
+        "2e3302baa623ac4647646bc8031517f478b20fa56666cfb33356b556f6884fb6": 0,
+        "0e25318ee410e9880f2719c99b4ad116c60da040dbbb6c28ec63b92c8045480a": 0,
+        "bff94945d0f92c6e1a6df8ad7acec25c10150f5e77563b1a916252b0956e7c28": 0,
+        "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09": 0,
+        "e63dc92712b50b5dc44c87be41745495e81ea9a2ace341dce3902d91d3db61bd": 0,
+        "c9c0f6aa52ff4419144554416663bc42f75434c4bf055dd50cb3c23f680c9edc": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "481f2b0d272d2e63a085568507f6a4ed00f0da2963556ef443ef192a70b71ead"
+    },
+    "876f5971b240c82253b06616df52918b8c25ca5f5b9cae79c787aaeae25a883a": {
+      "notes": {
+        "0fbe381c6cb9041cdbaa3082a2df2a4de3b7e70995ee6dc04dcc90f893b72a1b": 2,
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": 0,
+        "ea287679b3cf849e3c28947562483fba6e7e6c00b7c74059af96b0cb561d6027": 0,
+        "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967": 0,
+        "2386ad79e3167f01b7535bef7eb9a3d2ccdffa82e69853ecdb5737bcaa6ec581": 0,
+        "475fd395e879da13c79125834765850dd1b7b501ab6fa17f8611b0f65a8a71ee": 0,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 0,
+        "843ff3e1fb43191f5257baafe5f76cfb109c44df1448cc96c8083d2c2ac2cb40": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "bc6774779397956d0fa9eb433d6d9af75ed2aa53030906739ba7bfcc3675e646"
+    },
+    "04b333890948f3051d92ec4353dd0470c4996e6c458cb0b4e9e656d3ad3f7f75": {
+      "notes": {
+        "5a859998b2a088bdad92930d29ed07652675c2fe9c3491fb28722b1d6d45edfc": 0,
+        "474c578a967c7ac5eedc5219a54cb0b09c8e86c4b462020d1d01d9c3db8bffa6": 0,
+        "671bd34c34a069e4c7d29fb246caf7c81ee8f41fa0d28e8c3d02d520d622496c": 2,
+        "970bf948383b6c73c66dc7f7b941005343833af9a2dfc9450260b540d2d1422c": 0,
+        "297969b0759f7577df0f96074d37dee03baf3609890203203f3627903ebedd4d": 2,
+        "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c": 3,
+        "94d68b0298e509ea6b2e968f51f5ade294e841a87b0cfc007f5bfb3f92be2c15": 0,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 2
+      },
+      "preuve": "M3x0.5",
+      "a_examiner": true,
+      "query_hash": "900bacee69b1e90addf561a20d0acbe36f442da90f16467ee724cb8d4369d8ad"
+    },
+    "0481d7bc181a0115cf08ca36df817c7efd5cabd4108572051d17c32f330b8f92": {
+      "notes": {
+        "672bfb8d50414836f290120f3e3300c1238ac7d613c4befb6edd5b08638a665b": 2,
+        "61b768920b131a2e08a7153b2df5cd8ec5a04601fbf7e1d867366782cd5ab406": 0,
+        "2bed86a1a59303fb19a011b0a7a465f1f1a64eb4bdc28a4640e2a37e4b903e61": 0,
+        "41398f048a6d3bd329d65f01ed09779022b86077c90f0f17fd173891df4580ac": 0,
+        "b201ef1faed818af9ed0650cc4b53034255b77f9fa316216dbc0e81d59f32e96": 0,
+        "01730b1ea0763cb562c6058ab9882cd113f8a5cf8b8811744142e4e1143fe35a": 2,
+        "a200f189c3ac2411aff5403fc7300a7e3acb94af5fc92310ece91489dc16e673": 0,
+        "16a33c9d1ea3cfd928cc0949ca9ec1deca066eae3bc30ecc9a78d463a06b6dbe": 0
+      },
+      "preuve": "The display has a micro USB port on the side or a USB header on the back for connecting to the Raspberry Pi.",
+      "a_examiner": true,
+      "query_hash": "c049d83d169864708bc9911ef0707243d2e35ee47869affa42bc5c50d79930e4"
+    },
+    "3e002c91baac9cc9c8c44883fcaca49ad472555a3ebbb2f3eff1621b5b9eb3f2": {
+      "notes": {
+        "7638c0b44d22e2363dbd19acbd15b5dbdd3648b5f297c16def61ab7341bf1273": 3,
+        "f1bfdaa1bdea1da01a97607eecd50e71dc08557e5cb25751dc9067a82c6163bf": 0,
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 0,
+        "27e51c674262e6a74e051244af63337028e43f33ce60b1de3cd2b6d4905a520e": 0,
+        "a2c2f867b288b931b2679b6caae32b21669a2d42cb5d83a9d32b551ea80dd688": 0,
+        "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c": 0,
+        "e6d2c67c0eaff28bf36ffe0d32488b6b4f9f593d8dd6e9da2ef283cff775e7cb": 0,
+        "ddb43bbfc6b3085e307480ec5105fd4b9bcea2e4b0d8be5f490d9ca85cec0cff": 0
+      },
+      "preuve": "This M2 screw threads into the plastic of the Mid-Body part. It will be used to adjust the meshing of the BMG gears at a later step.",
+      "a_examiner": true,
+      "query_hash": "ac9b3828e170023c47ae0ee528b39592381e69c4b56ee4597dd7ed37584d20fb"
+    },
+    "13690a921862789575a60d4830c49e510e46a25b0fdee9a7d5827def60090037": {
+      "notes": {
+        "141867c2faf26f0a7eb868d47d17bde7f4ddd9e2d79714b2fb41213a192df0cb": 2,
+        "345999e1130bc8e493542716fd8bdfb0bdd0a25061f6268a0f004aeaa38a52c7": 3,
+        "af2857fbdd280b471a340cbd9e3754c6ac5033eba4816b80e48b90a12799716e": 0,
+        "27e51c674262e6a74e051244af63337028e43f33ce60b1de3cd2b6d4905a520e": 0,
+        "7638c0b44d22e2363dbd19acbd15b5dbdd3648b5f297c16def61ab7341bf1273": 0,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0,
+        "e6d2c67c0eaff28bf36ffe0d32488b6b4f9f593d8dd6e9da2ef283cff775e7cb": 0,
+        "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09": 0
+      },
+      "preuve": "BMG Idler Assembly M2x10 Self Tapping 159 NO Grub Screw",
+      "a_examiner": true,
+      "query_hash": "92c672894edc33c7a59655460abc542c516ad17f8e79527c21c5d5f5c673e7fb"
+    },
+    "0238b3bfca8d3037537f6c187174b2823d0ffc74acf5b712021c632aefd6c703": {
+      "notes": {
+        "11eeb80c0e91e28fbf1be38d936fd67e3ccf45d838c4376a3726eb55f2bfd8ed": 2,
+        "e6d2c67c0eaff28bf36ffe0d32488b6b4f9f593d8dd6e9da2ef283cff775e7cb": 1,
+        "953807a9a5998fe016d9a2773fbc40064ddcfb42289c7fa4dc5a4599abfacf87": 2,
+        "9a3efd8bb5b8ecdb25d28d3bb081aedebe57dd098ad7f1473e0faac0816c89a7": 1,
+        "f38336e8915483a38c2741a699b32ed7f4d6442c11b5a383b4a3f077d118f7fe": 0,
+        "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967": 0,
+        "2452272d7520344dcd4a866ca8f9fc34166edc5d9b740014651e53f1f2116bbd": 0,
+        "ad775f04bc6bea496388846c93a08556ef563770d1272c1ca3eee50411a21c26": 0
+      },
+      "preuve": "Pay attention to the pulley orientation and alignment with the bearing stack ups. If needed, loosen the grub screws and adjust the pulley height so that the teeth are centered with",
+      "a_examiner": true,
+      "query_hash": "33136f0c4e270bf7fc56e4ffe2ae65aea0cb5afe74c271e52cec8105f838c599"
+    },
+    "95f61072987ee6aed5c67744491d427c739bb7c87afa322f4e31322ef0c71aa1": {
+      "notes": {
+        "574a6aa84384ff99b24223faa8a84606395c03260eed6d3d87dad8224f7e7b04": 2,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 0,
+        "5301775f1d7dd1415c9ba9d8a3bd8232b61203818fea0eb789d7123b3742dc29": 0,
+        "e5fa2aecb5cb33d64f3f3d9d169dca64b5b1aa8c1da7ea5320741b796e6ed0b8": 2,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0,
+        "44f23a850c247716ae04265ad87752759800097e3891839e1ca8e514ed814eaa": 0,
+        "ba7292d9e69d1a2e9cff7419da9ca55de77020f78d0240e9b1b8a465ca21d048": 0,
+        "f1bfdaa1bdea1da01a97607eecd50e71dc08557e5cb25751dc9067a82c6163bf": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "771682979019539ee2137257151195a1bb2f4f062d8a836f364a4f7f8972ed88"
+    },
+    "46aecf343fc413631780d655e6703e88834cdb2d766a8e60588af6439e0a03c2": {
+      "notes": {
+        "ab47fed5429a3459ba4b16e3975f7f91d0c667d1c5b78ee759bab5f2384cb9b9": 3,
+        "60e2b5473ebe4bbb97efb9b5ce117b2cd8fcb75749f4dc0e7b85fb3e826c2cdf": 3,
+        "daad967639335067ca575b5f7b63cd01c4b9db50b92a166c97bb4d6afdfd5f7c": 3,
+        "034bddc7f6b4a7b34fadf4a6304171a266f2fe5e852051ad18459d7848b8c342": 0,
+        "e5fa2aecb5cb33d64f3f3d9d169dca64b5b1aa8c1da7ea5320741b796e6ed0b8": 0,
+        "5301775f1d7dd1415c9ba9d8a3bd8232b61203818fea0eb789d7123b3742dc29": 0,
+        "995f42d9213f0f7a4d1ba2f8d47a46424b00696e7750cea180fb12c2bd6549dd": 0,
+        "ce309a4c3a45dcaf9eeca27d9720b229b2eae51faf17c4ccb592831ad4abd202": 0
+      },
+      "preuve": "Heat Set Insert 69",
+      "a_examiner": true,
+      "query_hash": "1831f41902753b95c981b7854ba5b0bf513e006c8af909a126bdbda5ee2634f3"
+    },
+    "d89a1bc7177ad8da7fd02558d4ba09d7c40c0e282cc3e8d1d673000a4d546a0f": {
+      "notes": {
+        "38d89ea95aca7d31657b06d1481e1723d46d8a7306b27ffb31f69fd029f6a3ee": 1,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": 2,
+        "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967": 0,
+        "475fd395e879da13c79125834765850dd1b7b501ab6fa17f8611b0f65a8a71ee": 0,
+        "ea287679b3cf849e3c28947562483fba6e7e6c00b7c74059af96b0cb561d6027": 0,
+        "611f8ff8a6d0efee44aa36d97ed79c6b33b6c256976341bec270ef503210f3b4": 0,
+        "5f3e68d737e68793a5e025a7e776ef343a66a7c8e77d9e7661c2d667f2a1d008": 0,
+        "714437420eb98c9f69591587e3cc77b2b27f4b7cbed2476f7047e2f696faceb7": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "9a53f041e306845ad48365ad90edd93024190f78a46c0645b706122c6b3bd477"
+    },
+    "bff7994c32361218e4575adce106b6a3adfbd3baf5258e293c325bcfba8f8cb0": {
+      "notes": {
+        "391bd41d2fafa35029c0581bb70064eab51743c14a9edca400c4c2ecaaae48a6": 2,
+        "eae02b0bccf7d7faf48be060ca0e8b7573e56a88c4892560ca4ab930bb21a287": 2,
+        "e5d0c0032df755eb2d4e930f4bb14aee557f7cb2e4b663ae33c8feba12b874a8": 3,
+        "d6361ea88762be8221a7b4d1c3be9372314b4519c1c3eec675398096059a8817": 0,
+        "27e51c674262e6a74e051244af63337028e43f33ce60b1de3cd2b6d4905a520e": 0,
+        "5c526d1ae6babdc3739c967687170efe237a37fc7ef0f1f410a1ebfb4f430e14": 0,
+        "02f74aaa0aad8c802b303b98c919668e29fd0b5f44acd3afac88c322cf7e8a2f": 0,
+        "2386ad79e3167f01b7535bef7eb9a3d2ccdffa82e69853ecdb5737bcaa6ec581": 0
+      },
+      "preuve": "Check the short end of the shaft. If it is longer than 3mm shorten it to under 3mm.",
+      "a_examiner": true,
+      "query_hash": "ca3dda1adc7452e3ffb23225028064cf505ccdfd17bbf2d6bbd7307e438895e5"
+    },
+    "943a86830d1bb9271230dbceba3ef9119bd480ce58bd3fc6a5c3360f7dd55477": {
+      "notes": {
+        "3a8f78525439a565fc439431a2a7020109d5d15970986c6ee3c8d1fc9fef2afb": 1,
+        "6d4815d695d1f0639f6b79bc0abcfd0461d3e5d5a65598fa884215b2f4a359e0": 2,
+        "60e2b5473ebe4bbb97efb9b5ce117b2cd8fcb75749f4dc0e7b85fb3e826c2cdf": 0,
+        "0fbe381c6cb9041cdbaa3082a2df2a4de3b7e70995ee6dc04dcc90f893b72a1b": 0,
+        "953807a9a5998fe016d9a2773fbc40064ddcfb42289c7fa4dc5a4599abfacf87": 0,
+        "e6d2c67c0eaff28bf36ffe0d32488b6b4f9f593d8dd6e9da2ef283cff775e7cb": 0,
+        "e3388eedbd4f21faf369759a0b85b23887ebf2e196cb3e175b8ca2c9ed0ba4eb": 0,
+        "3279984fe1d2fa5974b3ca14bff67ede675f4d37531652e08e966431e3f23c78": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "923b118416fda60e787b66c34ff20735dc8f0ff181aacc7b4e850d0589082705"
+    },
+    "c8fd65f9bcc4328ae2ae9254c866d70b74ded00cd40be7b35aeb328a3a535b69": {
+      "notes": {
+        "ba7292d9e69d1a2e9cff7419da9ca55de77020f78d0240e9b1b8a465ca21d048": 0,
+        "c2d28d482a05217acc236c2dfb743521a5582987133afd9a863544703d114b2c": 1,
+        "f38336e8915483a38c2741a699b32ed7f4d6442c11b5a383b4a3f077d118f7fe": 0,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0,
+        "ea8d874e5ee39f0853c9d210ea8863ae601e561cc6355ffa86766af5b9e69249": 0,
+        "845aa55809f8cd67750bb781bd8966e7e41c0735de81f8ba920e4e6132bc3a51": 0,
+        "995f42d9213f0f7a4d1ba2f8d47a46424b00696e7750cea180fb12c2bd6549dd": 0,
+        "b4d3f0e47df27f47cee2c5a18d835607649b491bce517a0b47640f947a24b39c": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "da4837bf2d801fda750f72d2f7b261c3213eb906f03d2295e36e6c7feb051f8a"
+    },
+    "6116025c75457d64191b52e4131dd69ce9928f87e2867679641bab257a8e4443": {
+      "notes": {
+        "45c162eb5a059886ed263e2312de0c1295b92a9496df3abf767fdc149905b5ef": 0,
+        "2e3302baa623ac4647646bc8031517f478b20fa56666cfb33356b556f6884fb6": 0,
+        "11eeb80c0e91e28fbf1be38d936fd67e3ccf45d838c4376a3726eb55f2bfd8ed": 0,
+        "953807a9a5998fe016d9a2773fbc40064ddcfb42289c7fa4dc5a4599abfacf87": 0,
+        "103c5bff9f73ad25e20359a8ba6440c3dc1c3b00cf04bac74b574cc65a8741f9": 0,
+        "a8c35a558756a6628fd3502ca5495fc19db0b1a5bfcb0fb4991387d1e4fc43eb": 0,
+        "60e2b5473ebe4bbb97efb9b5ce117b2cd8fcb75749f4dc0e7b85fb3e826c2cdf": 0,
+        "574a6aa84384ff99b24223faa8a84606395c03260eed6d3d87dad8224f7e7b04": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "014e61cb39da6a96d643d2a27830c8cee893951af5f5f2847ff6b9d0c1d25468"
+    },
+    "f7a3a4c766cb08851b0636f82539b4ae494a5026a148de7feca5dbfabc38d911": {
+      "notes": {
+        "6546b920eff9a37c9037e1e7ed475f615646b709de4868f533e0eeb0db743988": 3,
+        "35783c8d9ec5499a7b8783ab44f222b4c785516f0386f0f1ff546417d894d25a": 3,
+        "6a55299e50337a5846d8c7dc855e915c2b6a4d5f8671b4bd1db256ec39624651": 2,
+        "10ccae127db02f3f9edc10e217346787ca9da30344d93e80221b22bdac54d8a4": 0,
+        "02f74aaa0aad8c802b303b98c919668e29fd0b5f44acd3afac88c322cf7e8a2f": 2,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 0,
+        "ae8851d942909efd5906fad639ba11f0fb556790cd6e0cca6eb04814d1069bc2": 2,
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": 2
+      },
+      "preuve": "In the next few steps we will install the front extrusions, and in doing so we will be closing off the ends of the frame extrusions. This is the last chance to install preloaded M3",
+      "a_examiner": true,
+      "query_hash": "c36738a16b39b46da98c60aad25611147d2f28797fa510a633e2e8b7d1e8ddfe"
+    },
+    "4e6bc5a5b2180080a21edecf3a8881c3fc4a2ecc2a4cb063258b72c4e2e767a4": {
+      "notes": {
+        "47c69066bdb755ae363f853c14cf1b9b0230dc5688caef46d96d523329d3d318": 2,
+        "f66eadb630088c6e4b86387b4ed8c38220d44253963cc8ae666b899ff098769f": 2,
+        "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09": 0,
+        "bff94945d0f92c6e1a6df8ad7acec25c10150f5e77563b1a916252b0956e7c28": 0,
+        "ae8851d942909efd5906fad639ba11f0fb556790cd6e0cca6eb04814d1069bc2": 0,
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 0,
+        "45c162eb5a059886ed263e2312de0c1295b92a9496df3abf767fdc149905b5ef": 0,
+        "11eeb80c0e91e28fbf1be38d936fd67e3ccf45d838c4376a3726eb55f2bfd8ed": 0
+      },
+      "preuve": "The spool holder uses 2 screws and nuts and replaces the mid panel clip on this side.",
+      "a_examiner": true,
+      "query_hash": "8c526434e96215f6818b880494aed43f7509e6696dd98ff7f1507456177f449f"
+    },
+    "4059442bcf43fc9493487d965ce92d78e19c1a088dca00e74cfed549857d9e5a": {
+      "notes": {
+        "f38336e8915483a38c2741a699b32ed7f4d6442c11b5a383b4a3f077d118f7fe": 3,
+        "2386ad79e3167f01b7535bef7eb9a3d2ccdffa82e69853ecdb5737bcaa6ec581": 0,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": 0,
+        "6a55299e50337a5846d8c7dc855e915c2b6a4d5f8671b4bd1db256ec39624651": 0,
+        "995f42d9213f0f7a4d1ba2f8d47a46424b00696e7750cea180fb12c2bd6549dd": 0,
+        "44f23a850c247716ae04265ad87752759800097e3891839e1ca8e514ed814eaa": 0,
+        "5f94983d824664ebd337a230bb051d76ff955c5ec803db1d3d5f252d30b0961d": 0,
+        "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967": 0
+      },
+      "preuve": "WWW.VORONDESIGN.COM FRAME - Z AXIS 28 ORIENTATION AND ASSEMBLY",
+      "a_examiner": true,
+      "query_hash": "ecf848d72f33447542b7bf1a9b4adf02f2771cc0064bcf4e9dfba500de895f60"
+    },
+    "f44a63e1bc55a45e13d1d88babb45433a18348ab68482dee85d99e15e07f9538": {
+      "notes": {
+        "fc4300aaf5497771c3a9eefe190317a09b37eafe6736a7ef460163a8761c9c86": 3,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0,
+        "8abf271d7ae1e69e60cae8ad082a79053e8e34c444aec4235488044c16221cc7": 0,
+        "9f1d5c0292efc379922b5c32061527b5aabb3bd3cb7040457a66b9c412f6433a": 0,
+        "35481574a88f040c10bd9fdf7f5f9706d41a58f893d3d7b7cd06e90b68f00dd5": 0,
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 0,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 0,
+        "27e51c674262e6a74e051244af63337028e43f33ce60b1de3cd2b6d4905a520e": 0
+      },
+      "preuve": "WWW.VORONDESIGN.COM Z AXIS - LEADSCREW 107 M3x8 BHCS M3x8 BHCS M3x6 BHCS APPLY LUBRICATION Apply a thin layer of grease to the leadscrew to prevent rust and ensure a smooth opera",
+      "a_examiner": true,
+      "query_hash": "9ad76fb65640ebc806a45f2822a10bb205359e268f239fc99dd69b065375f04b"
+    },
+    "baff12a9f830c89d676503ca62ee3adc206084c50dde39627f0f88fb6cb65e31": {
+      "notes": {
+        "b201ef1faed818af9ed0650cc4b53034255b77f9fa316216dbc0e81d59f32e96": 1,
+        "f676cb92239f96869fe634a299c15eae17989d05bfe72ede6fd3dd9747a6220c": 0,
+        "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09": 0,
+        "034bddc7f6b4a7b34fadf4a6304171a266f2fe5e852051ad18459d7848b8c342": 0,
+        "c9c0f6aa52ff4419144554416663bc42f75434c4bf055dd50cb3c23f680c9edc": 0,
+        "574a6aa84384ff99b24223faa8a84606395c03260eed6d3d87dad8224f7e7b04": 0,
+        "2b6b029ac4c50ed7a9ec822460097dc502153ffa838d9bc5d6b5c06d57049929": 0,
+        "4a88640f55ca220e150ecf1e1ee6ae215648e9b7d7fb5509077331dfe3680040": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "a6f583f48705495923873dde3d14d041ac2117611f15d11279beee60e4ff8c2d"
+    },
+    "80c37be369a565ca3daf2233fb036863a920075c0c7a977629fe640854a39d35": {
+      "notes": {
+        "ba0071e8ddf3052bd961d2de144dfb173625cc34bc0dd31905f5a8aa1192a311": 3,
+        "b16d3bf4c6313783742f25aa60cb03cfb787e9a17370de72c53a8fa177bd76f3": 0,
+        "7d8b6f1d31d30f0db0900017fc6fb3ebdc3502a99c2b019b3bece1f4323b03f1": 0,
+        "65fb446902afb2b853a587fcb4b7537ebe58c9906384ec71a716ad6fb7de038b": 0,
+        "4250580aff625603fe631ce38d95aaa6c10ab55a647e62411cf2b4fa60ccdf30": 0,
+        "d07da228c5d9245f69a97eaee11d20457d64d0b17371f7dbbeae4907411eeb91": 0,
+        "60f194d0d41114325760b0b9d155d09b9ad087862c4ab726ecdb3d900e333612": 0,
+        "9d6384f2c0e9393abbad9646a17e8ebfc2979b4d9e0684506a19c831cafd6f29": 0
+      },
+      "preuve": "On microswitches those are the 2 outer terminals indicated by C and NC.",
+      "a_examiner": true,
+      "query_hash": "5199726b936b759be75c6a87bc24644a2d254c74ce692083ced570bab20c5966"
+    },
+    "a720973849f578d12d6bafa2b2cd809eff17a665f47986e6bcd3291de9b8003f": {
+      "notes": {
+        "5a8f2c0b1a4273f02cd920eea844c38f9691b7aa0a1a668c3158e5f1c9b12241": 2,
+        "1516b0ad529d8bbd92b78f40752bff7240ddd1159f37603a067f5b50fbb63132": 3,
+        "08d068c68bf427d9575964a81d2c486f9a2db9aa25798726bc3ff060eda01f83": 0,
+        "65fb446902afb2b853a587fcb4b7537ebe58c9906384ec71a716ad6fb7de038b": 0,
+        "0af41abb2f2e9ed41c7e596d43fadb683c86c7c575ad7fd7eca578931c7e577d": 0,
+        "6cdae68dcb1dc6194a0a5a2e700ed842b685b810757bdfce969bdf346728dad5": 0,
+        "1b81d79be7d9f92b30f1c5f7ceaff90c4e06944a0a81858dcdd91805b41a481d": 0,
+        "ce7d7862f0716103d652ef12a1245e33d638a9a1ee8360faaee05691c278eb16": 0
+      },
+      "preuve": "temporarily remove the M3x40 SHCS to get better access.",
+      "a_examiner": true,
+      "query_hash": "368817051a2553660baaf44e5e8ec5aa8ff00a50d5ffc6b9f0cd98145634d655"
+    },
+    "4b49fe9aa97729d8755e87f0dc1ea99b6c57071603e15c3a4b3edc34051d4034": {
+      "notes": {
+        "0d02cdd3f5cdac23cc0c62189477653fd393dd9a489dee52fb38f51b2188c31e": 2,
+        "657086cd7d266913a3102b1dc8d88bf6992bac22e47fee3353320c7fa1b19f78": 1,
+        "08d068c68bf427d9575964a81d2c486f9a2db9aa25798726bc3ff060eda01f83": 0,
+        "4663639cc907ea8449ce8a39ad29f172c860720f22aab231866df8f72a68cec8": 0,
+        "b9d36e0196a1d6c0c7960b2e27ad47f210bf7865265e4fa5eca2997e4d986284": 0,
+        "e7cfbdad7b82321fb65a27f3def43c51563b482b96ba6926bc085a88ff3166a4": 3,
+        "4a97e6abebcad0d50dfb1c3ea308608d7b936ad16dafcdda6fca10310c0b4148": 0,
+        "c426bbb4b0135357d330458c0f1ff60fee45ecfd831fb446dec260389163157c": 0
+      },
+      "preuve": "Heat Set Insert",
+      "a_examiner": true,
+      "query_hash": "88253484842b60d2343e3ef3150d281aeed48e9e3a9756db8e7b00e71a0fb4e7"
+    },
+    "de3fe11a99b9366a72a472a994e45cd80032629d1980acb2b694bc59daab83b6": {
+      "notes": {
+        "325e803b96b5e05ae2584249977317d2db47eb09d699477e7fe1e3b9373a478f": 3,
+        "0852285eee78b0018ac8e36d3f38c99c7efe91bf28f30f171438ece13bf4794a": 0,
+        "0d02cdd3f5cdac23cc0c62189477653fd393dd9a489dee52fb38f51b2188c31e": 0,
+        "96163afde0a17489e09c76b7db6a6d8dabd559378ffcc60ae2749c9264e224f9": 0,
+        "4bafe609c04979c1348da1ab288adf72850000391018c83db5428f0fd99b3379": 0,
+        "1177bfb29b87073f29cc298cf7284f22b84cf815ea3ee3d0278af595a1cde2a9": 0,
+        "64fd03d5de943f9124a310ff181ee09cb2b8aaf86c89b6dd64d08e8c2e52da0a": 0,
+        "4ce4b6e5f3fe467ec24833c746b922b268c789c9b500670da2374a2505cea6a8": 0
+      },
+      "preuve": "Use the edge of a plastic object or a small roller to firmly press the magnet on the plate to get a good bond from the adhesive backing.",
+      "a_examiner": true,
+      "query_hash": "454820f5ab034d9b832a389be3ad3fbd7a36bdba92e93ddafa2693d81c287ad0"
+    },
+    "a7a652e7e6b5e4efc1976c0ff8d78c8993aaa544faedd9809930d20e709b6d1b": {
+      "notes": {
+        "08d068c68bf427d9575964a81d2c486f9a2db9aa25798726bc3ff060eda01f83": 3,
+        "dec582213b8aeae40a21a794c881bb27aae5541b3341d167b30d215f9b292a55": 1,
+        "0852285eee78b0018ac8e36d3f38c99c7efe91bf28f30f171438ece13bf4794a": 2,
+        "c02777cef202dd066c4aee556e9b437574102eb09f15458fe8091727a92bd399": 2,
+        "0af41abb2f2e9ed41c7e596d43fadb683c86c7c575ad7fd7eca578931c7e577d": 0,
+        "9971242cfce3e9c54fa4aac0af1a05eded469e6a3e81c3907918381b8e3e90c7": 2,
+        "db1d8283c005d50a15831aba4adff36908ee945fcd64466cdf7b86aab4eea3fc": 0,
+        "960be8e48fbfe450410c120b52020a67ea1242529922474bd253b395b859fe3f": 0
+      },
+      "preuve": "The notch points away from the idler assembly.",
+      "a_examiner": true,
+      "query_hash": "49b08e89be727db8f64ecedd7e59d7f6d1be6cc96d9178512584bb173cec0a0d"
+    },
+    "1a0c4b39142e92bc0e36a1cc474c966753314ac187d264926250e2cd87f8c531": {
+      "notes": {
+        "ca6bab3010316f969f3709b6076995c2e5f9db2ae56701ff11d5f39e23700316": 3,
+        "3535de0375055f20a418e7da3f0001722d9d58bd790be6a21e7b142a13de0ef6": 3,
+        "0852285eee78b0018ac8e36d3f38c99c7efe91bf28f30f171438ece13bf4794a": 0,
+        "08d068c68bf427d9575964a81d2c486f9a2db9aa25798726bc3ff060eda01f83": 0,
+        "a0f3abf5d3c374dfac4d06efb3851a140ce41aeb7f753513e847bafa29ed82da": 0,
+        "c02777cef202dd066c4aee556e9b437574102eb09f15458fe8091727a92bd399": 3,
+        "23ccf7a7800a5e0ee5497a6ccb3ffb1198a3746ae5837f3d02f4c30587d477f5": 0,
+        "9971242cfce3e9c54fa4aac0af1a05eded469e6a3e81c3907918381b8e3e90c7": 0
+      },
+      "preuve": "Loosen the idler bolt to extend the idler. Once extended to the maximum tighten 4 turns.",
+      "a_examiner": true,
+      "query_hash": "ca02e9b52dbaa221e6b50fd0d171c9011f224178aa33615b02a05ff3390d1500"
+    },
+    "39f5fac11260d5b2ab62ce30e2ccbf536b8b3e11b7bf13bbaeb8f53e701d79ec": {
+      "notes": {
+        "c575968eed9fb0a30a6930822b86ba84947e8df964d2866fec6494dba1d95d68": 3,
+        "1fb9a45557bf7ba8f6fb6518c9601a13fc50221a891d675fe970bff2c175a432": 1,
+        "24dbf28bc7745b2de2431573dfdb4cba5d31aedd5bbb989b508627b3b6f2771e": 0,
+        "22bc46c8cc8e656635a068dd57603e64886ab33a252d8e2a9e36331de0602e22": 0,
+        "42a02203b05bf01f2aa018dd2333dc0df8cceaee52ca01c826a42253fc4d1005": 0,
+        "832e4b659c31e3245156ed4e54330e8a4b0f92ee2d6329bfb69ac50dd8e84d96": 0,
+        "02d0c237d95fc75327d3cc83722fd32238919c2b3eed0310865a7e90f1bdd87d": 3,
+        "9d6384f2c0e9393abbad9646a17e8ebfc2979b4d9e0684506a19c831cafd6f29": 0
+      },
+      "preuve": "CONTROLLER FANS (60X60X20 AXIAL) [FAN2]",
+      "a_examiner": true,
+      "query_hash": "3e9f96968cc1ab8a218ebe3ec3c082061bd5e9a0b3854b5602d91da34ccaf1fd"
+    },
+    "f7025b39d2de2c59ac02f4b06daaff7565f1cd0ef904902837265b59cff09f6f": {
+      "notes": {
+        "3f89463e06e75fa17148fad9bdc275480772f2a55b2a82590951dcd8b7b4a254": 0,
+        "0acbed71c8a417cb1b2ea077ac09f1a7cd168c9a358580f1547ba309de3eb1f5": 0,
+        "e62c331386e21678466e2cdc37a0414cd225b55e1e181ba1bdc187d6294009ec": 0,
+        "7c760bc785f1c39c9a66c4eeb8e489a712887db2fa657626172a00be17d6b601": 0,
+        "22bc46c8cc8e656635a068dd57603e64886ab33a252d8e2a9e36331de0602e22": 0,
+        "7604a56c929f207d3cf371722140f02382282c82acd4d654ccc40cf2865e7a5c": 3,
+        "832e4b659c31e3245156ed4e54330e8a4b0f92ee2d6329bfb69ac50dd8e84d96": 0,
+        "aefd3c6aa86f52ce7f5f0167d32534290e43be90939c397991e8b8a500dba26e": 0
+      },
+      "preuve": "ASSEMBLY COMPLETED! ... NEXT STEP: SETUP & CALIBRATION This manual is designed to be a reference manual for the build process of a Voron2 printer.",
+      "a_examiner": true,
+      "query_hash": "231c8ec96aaacf829370847ec1abc2be25e93ea4cbf0df36a53d0f971b39e0ea"
+    },
+    "6d2931c84074a026c3c8267148c23813e304b822dab385425282c4102b75ddd7": {
+      "notes": {
+        "d751dd689c52f2e59437e66e3e6e458b860aee141e67af8983a7160a9e730e82": 2,
+        "b9d36e0196a1d6c0c7960b2e27ad47f210bf7865265e4fa5eca2997e4d986284": 2,
+        "60f194d0d41114325760b0b9d155d09b9ad087862c4ab726ecdb3d900e333612": 0,
+        "08e42b2e00464a14506627f9d0013ad0626750fbf8e16353e34c49088827bfdc": 0,
+        "fbc8ad25913bc3241d2db10633d3906d2856e21acf5d6709af40d27f7d4224de": 0,
+        "832e4b659c31e3245156ed4e54330e8a4b0f92ee2d6329bfb69ac50dd8e84d96": 0,
+        "a60978d4aa1a8c1952867c7df45e9befda58857988635d5c7b333252eeb463e2": 0,
+        "b6019c52154ee973fdb92e7b7dc0d694c6178fc2db25a85d4324dd13e9e8ce48": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "d0cb880f66869e7b1f889bd999f58fdcc128d1f9ddea10a0d184da051043b87c"
+    },
+    "afcb9f143f736188214cf9e43f80a72cbf1ac7964f0fe82c73faadedbe35a892": {
+      "notes": {
+        "15031fb8fc575fab1db5c70d256df966a56f4e5f452b06669c10878891505711": 2,
+        "44cb0d70ab373ae72dc3100729fccc7c0820e1c77ce17e8bbb49ffe261340212": 1,
+        "95a42dbb19cf5f41ad1639f513e995c5b9aece6ca78a0baed7e6184f1ca64abf": 0,
+        "4367ca27041f06297bd48724e79cf546000b663c08c36e6e20d79f1ab0599939": 0,
+        "960be8e48fbfe450410c120b52020a67ea1242529922474bd253b395b859fe3f": 0,
+        "9f9689f3a0104b82f62aeebcf1fbe4904494f7be87ba99f9496967c238f1b90a": 0,
+        "dec582213b8aeae40a21a794c881bb27aae5541b3341d167b30d215f9b292a55": 0,
+        "8e869fbff77bd5635f19ffefd40508ae7d1aa44d1171318907030235f2ddb5df": 0
+      },
+      "preuve": "Secure the gantry with long zipties or similar while the gantry is being installed.",
+      "a_examiner": true,
+      "query_hash": "3a7a90d9b82319dbf0bf77ae8f34cf3bbdf130d8a0b82386abf4b785ca1ba07d"
+    },
+    "5e28d7f7cb6a217bf3d42b2360a484676409c631c200c85b8a15c8f925782f36": {
+      "notes": {
+        "9971242cfce3e9c54fa4aac0af1a05eded469e6a3e81c3907918381b8e3e90c7": 3,
+        "08d068c68bf427d9575964a81d2c486f9a2db9aa25798726bc3ff060eda01f83": 1,
+        "0852285eee78b0018ac8e36d3f38c99c7efe91bf28f30f171438ece13bf4794a": 2,
+        "ca6bab3010316f969f3709b6076995c2e5f9db2ae56701ff11d5f39e23700316": 0,
+        "0c3c76f7bb4c07ffccf818218b46805a8ed432428f1175f65e9f24466bc87714": 0,
+        "627d79665db0d5ef39e6068c420cd37d781ed2dad6893312f33322fa85d83836": 2,
+        "c02777cef202dd066c4aee556e9b437574102eb09f15458fe8091727a92bd399": 2,
+        "82b9defd348dacd9825286f79d63e0fa3af726396690e1a965cda41194f7f5ca": 0
+      },
+      "preuve": "The idler must face in the same orientation as the pulley in the drive below it.",
+      "a_examiner": true,
+      "query_hash": "38e8b3fc9509aa5b880c8463f8428865d03db5f1f67112ce3a6c32e59d40c9ea"
+    },
+    "91296edd5a34eb600003eb427ce2ea1c3c0fa3aefd763858ca1b99956d8d6715": {
+      "notes": {
+        "05d9a592a334e243495fb037de5e0a153a2524e62659e214662980c76000f021": 3,
+        "832e4b659c31e3245156ed4e54330e8a4b0f92ee2d6329bfb69ac50dd8e84d96": 0,
+        "6cdae68dcb1dc6194a0a5a2e700ed842b685b810757bdfce969bdf346728dad5": 0,
+        "ab9067a6cc87e7cd9b3b875d73737b867c5f877a37318661ecb594e912b8ba7b": 0,
+        "0af41abb2f2e9ed41c7e596d43fadb683c86c7c575ad7fd7eca578931c7e577d": 0,
+        "22bc46c8cc8e656635a068dd57603e64886ab33a252d8e2a9e36331de0602e22": 0,
+        "9d6384f2c0e9393abbad9646a17e8ebfc2979b4d9e0684506a19c831cafd6f29": 0,
+        "0aff85fead1b1e208558e812f6b44d8a4f899b3f123f0f7308cc8e547b235fb6": 0
+      },
+      "preuve": "1) Set the jumpers in the “driver sockets” as shown to set TMC2209 UART mode.",
+      "a_examiner": false,
+      "query_hash": "4db4337880e84dddf792b6f0766cb47711b9de6c02070d043ff1142d62352d5e"
+    },
+    "9d7c041781cefa10dd85939a46b0cafe65939c0d64de5d639fbf0b7464de7d04": {
+      "notes": {
+        "b5fbb15e3a63965a97fce1a8704f3311a084b2a01504c2c8be0c0819ebc5afbf": 2,
+        "12b1fefb19be26c68ea5a868a0b9cb6a341781e8558173532f6dcdf41f423986": 0,
+        "0af41abb2f2e9ed41c7e596d43fadb683c86c7c575ad7fd7eca578931c7e577d": 0,
+        "9d6384f2c0e9393abbad9646a17e8ebfc2979b4d9e0684506a19c831cafd6f29": 0,
+        "6cdae68dcb1dc6194a0a5a2e700ed842b685b810757bdfce969bdf346728dad5": 0,
+        "960be8e48fbfe450410c120b52020a67ea1242529922474bd253b395b859fe3f": 0,
+        "832e4b659c31e3245156ed4e54330e8a4b0f92ee2d6329bfb69ac50dd8e84d96": 0,
+        "22bc46c8cc8e656635a068dd57603e64886ab33a252d8e2a9e36331de0602e22": 0
+      },
+      "preuve": "Secure the wire bundles for the A and B motors along the small extrusion that sits between the drives with small zip ties.",
+      "a_examiner": true,
+      "query_hash": "4b75477962964f42e72919e25cc597e348bb325aa3c32cf3d10724eaed211cd6"
+    },
+    "61ed3bcaeee457a115343b6620765810f8b08226c48dff19ca23444e68cfde1c": {
+      "notes": {
+        "1b02b453b9a5a7b225d08d7c174ee24a63bd0d65b92fb2810e590e2493645030": 0,
+        "1b81d79be7d9f92b30f1c5f7ceaff90c4e06944a0a81858dcdd91805b41a481d": 3,
+        "1b6c2e49a05aa3f0f0ae16ff9afbf285408381e42f51eb4724e21adb990dcefa": 3,
+        "4bafe609c04979c1348da1ab288adf72850000391018c83db5428f0fd99b3379": 2,
+        "71258e63466a8a988bb028582a7e4469685778141af35eee204a52d77a9c5add": 0,
+        "3f89463e06e75fa17148fad9bdc275480772f2a55b2a82590951dcd8b7b4a254": 0,
+        "0852285eee78b0018ac8e36d3f38c99c7efe91bf28f30f171438ece13bf4794a": 0,
+        "0af41abb2f2e9ed41c7e596d43fadb683c86c7c575ad7fd7eca578931c7e577d": 1
+      },
+      "preuve": "PRESS FIT Apply the required force to fully seat the pulley in the printed part.",
+      "a_examiner": true,
+      "query_hash": "6ad84e5badeb597ce5963020a50193a168844912138801acb346e2ff7b99a83d"
+    },
+    "2579786ba350fc9b98d84d8d91db62c5b7b5b072a9f75a1850c95bd8edf892ba": {
+      "notes": {
+        "07ce4c1678bfdd74a53280d38dd447208bc744922150b68eb05ebc525435b968": 3,
+        "99b3a1de2118377588f218ed1b115d36c13c2f1503a09a498057a10d47d49313": 0,
+        "1f54218a8c4feb69d6e9a99d5b86973309ba999e7b3dc73c40fd1edc7dc6e7b7": 2,
+        "c4844deeaa8903b3e7cb934e26b01942176b64e2cd02c40b87cb6e26c2c44ea8": 0,
+        "3bf48006be081ee84b7563567d7dcf2064a145633c3dfd64169a55fb3bf308e3": 3,
+        "4358b03c9bf640750f26813d29929be277e52439f2a2e1f9b328337815e838bf": 0,
+        "3f89463e06e75fa17148fad9bdc275480772f2a55b2a82590951dcd8b7b4a254": 0,
+        "9e5d462db86e212c6c06898ef95a6970be54031a4d6367daf5bf7db3bd69fe50": 0
+      },
+      "preuve": "M3 T-Nut MGN9 Rail M3x8 SHCS BOTTOM GAP Leave a gap between the printer frame and the rail. ~3mm is fine.",
+      "a_examiner": true,
+      "query_hash": "fc63f833c50a626423b6fdd14299e17b6a17e6312b4294820bd0c77081dc9630"
+    },
+    "2ee1ca4f17f0ba3a6ca9d0b600822538322e601dfc8de5a221740ef48319c8eb": {
+      "notes": {
+        "44cb0d70ab373ae72dc3100729fccc7c0820e1c77ce17e8bbb49ffe261340212": 2,
+        "95a42dbb19cf5f41ad1639f513e995c5b9aece6ca78a0baed7e6184f1ca64abf": 0,
+        "dec582213b8aeae40a21a794c881bb27aae5541b3341d167b30d215f9b292a55": 0,
+        "15031fb8fc575fab1db5c70d256df966a56f4e5f452b06669c10878891505711": 0,
+        "e664a1de47bcc4a5aa30fe40579e1330de0ac0f9d4a31ef46740ecab0e800368": 0,
+        "0af41abb2f2e9ed41c7e596d43fadb683c86c7c575ad7fd7eca578931c7e577d": 0,
+        "0852285eee78b0018ac8e36d3f38c99c7efe91bf28f30f171438ece13bf4794a": 0,
+        "9971242cfce3e9c54fa4aac0af1a05eded469e6a3e81c3907918381b8e3e90c7": 0
+      },
+      "preuve": "Fully tighten all screws on the X axis.",
+      "a_examiner": true,
+      "query_hash": "31a873c8627b43439557dfe538e5abb97240630a6c77ae1ea7324d855bc38bd4"
+    },
+    "00b015244d0fb694c57fc6629eb25f7daebee4aa2935c743887ff57171247f71": {
+      "notes": {
+        "9d6384f2c0e9393abbad9646a17e8ebfc2979b4d9e0684506a19c831cafd6f29": 2,
+        "22bc46c8cc8e656635a068dd57603e64886ab33a252d8e2a9e36331de0602e22": 3,
+        "462709653e8a7aec0f5c4f29f256945c4c9b341630a15f6d5eeb360915ed68e1": 0,
+        "832e4b659c31e3245156ed4e54330e8a4b0f92ee2d6329bfb69ac50dd8e84d96": 0,
+        "b5fbb15e3a63965a97fce1a8704f3311a084b2a01504c2c8be0c0819ebc5afbf": 0,
+        "b6019c52154ee973fdb92e7b7dc0d694c6178fc2db25a85d4324dd13e9e8ce48": 0,
+        "1fb9a45557bf7ba8f6fb6518c9601a13fc50221a891d675fe970bff2c175a432": 0,
+        "08d068c68bf427d9575964a81d2c486f9a2db9aa25798726bc3ff060eda01f83": 0
+      },
+      "preuve": "EXTRUDER MOTOR 4x 0.25mm²(AWG24) or larger",
+      "a_examiner": true,
+      "query_hash": "86efe3a2573d58ec70e85645d3f640b7b6a1299775cfa82c36285d83fb1c5f4a"
+    },
+    "db75ee004f2d2333209f9c8dcbdfb434625f79ebba4b50a7e1c974189d99eeb0": {
+      "notes": {
+        "99b3a1de2118377588f218ed1b115d36c13c2f1503a09a498057a10d47d49313": 3,
+        "07ce4c1678bfdd74a53280d38dd447208bc744922150b68eb05ebc525435b968": 0,
+        "0aff85fead1b1e208558e812f6b44d8a4f899b3f123f0f7308cc8e547b235fb6": 0,
+        "08d068c68bf427d9575964a81d2c486f9a2db9aa25798726bc3ff060eda01f83": 0,
+        "4358b03c9bf640750f26813d29929be277e52439f2a2e1f9b328337815e838bf": 2,
+        "6e56a4be7d1b5d99f73336ffcb11ff512cd4b5390a4694de262528a978528be2": 0,
+        "faa82d967cf915ff3f93bfa0654fc62de80950e4bd66dc5f93a3e59014e7fad4": 0,
+        "1f54218a8c4feb69d6e9a99d5b86973309ba999e7b3dc73c40fd1edc7dc6e7b7": 0
+      },
+      "preuve": "make sure to fix each carriage in position with a piece of sticky tape",
+      "a_examiner": true,
+      "query_hash": "9b4e557b9e9e009e048cd37da3d187ec2e4aee061e5b89b03b1316001289f34b"
+    },
+    "40601d511c313b2b817bb8cd742fe3a2ebc3c43cc980d02fced5af10c2940a9a": {
+      "notes": {
+        "868e7c9e16eb7b657f1695956a9366bc22c57d1542af59700606df0b67bf06c0": 2,
+        "b16d3bf4c6313783742f25aa60cb03cfb787e9a17370de72c53a8fa177bd76f3": 3,
+        "1b6c2e49a05aa3f0f0ae16ff9afbf285408381e42f51eb4724e21adb990dcefa": 0,
+        "4367ca27041f06297bd48724e79cf546000b663c08c36e6e20d79f1ab0599939": 0,
+        "8a9384f4b487658a983620c931c4b146503a1d3cd48ee7a03e44e9cac9f71baf": 0,
+        "65fb446902afb2b853a587fcb4b7537ebe58c9906384ec71a716ad6fb7de038b": 0,
+        "404ca07146a1821ae6ea25fd27bc8dd63bfedc7f3fa4079f7439fe99b32737f2": 0,
+        "ba0071e8ddf3052bd961d2de144dfb173625cc34bc0dd31905f5a8aa1192a311": 0
+      },
+      "preuve": "5mm Shaft Z ENDSTOP PREVENTING MISHAPS You can add a notch to the Z endstop point and capture it with a set screw to prevent it from falling out.",
+      "a_examiner": true,
+      "query_hash": "fa46c6abd1aa6a6826e483b9139d78016d31e4b9016542a658c18bd261755781"
+    },
+    "0309f202ee346b8e5aa91c9dd82283ea953f581a89927f8861eb954834cb59f4": {
+      "notes": {
+        "4a97e6abebcad0d50dfb1c3ea308608d7b936ad16dafcdda6fca10310c0b4148": 3,
+        "4663639cc907ea8449ce8a39ad29f172c860720f22aab231866df8f72a68cec8": 0,
+        "e5007c35474ded1cb822237f21091f308273a3d0e5eb11e2e5948da16a137eb5": 0,
+        "96163afde0a17489e09c76b7db6a6d8dabd559378ffcc60ae2749c9264e224f9": 0,
+        "b9d36e0196a1d6c0c7960b2e27ad47f210bf7865265e4fa5eca2997e4d986284": 0,
+        "08d068c68bf427d9575964a81d2c486f9a2db9aa25798726bc3ff060eda01f83": 0,
+        "832e4b659c31e3245156ed4e54330e8a4b0f92ee2d6329bfb69ac50dd8e84d96": 0,
+        "4ce4b6e5f3fe467ec24833c746b922b268c789c9b500670da2374a2505cea6a8": 0
+      },
+      "preuve": "The plate has additional tapped holes to secure the Protective Earth (PE) connection and a thermal fuse, those are on the back side of the plate.",
+      "a_examiner": true,
+      "query_hash": "1b0dafe5c52f6f7ecf23a7c07344174dde73e2c0a52ae79dcdd62214334b61d8"
+    },
+    "7d0dfa21692721ee5f0beb85ac3df67ed4a03f5c2691e3af47e88951f1cb69c0": {
+      "notes": {
+        "c5fd8a16cc752f22482e1f3d07652796ef9870ca1eec00d7f137eb14ba51afe2": 0,
+        "a16c8127a924d8d860cafaf33d23642f46f926fcce12250b12e0cde61ad935b9": 0,
+        "707baddc9e3df785b0d5f763a3e00e95f1b95c4c888c41122e88ad709a36fe2f": 0,
+        "cec16b43b10cd90cee7092de5669ff05eaa72106c6df7d56480ad0d2281ce2ca": 3,
+        "7aabe9f36dcc730d63992812fcfb7ecc3ab6bd59b2438c7fb3246cd006b9c163": 0,
+        "640c9be430bf512c793b841f129d9e67c4c09cb1b7d117625b63ca51e7c5e867": 0,
+        "82cd08c3dd6fc489d19303afb85fe3aa7bfe4bf6bc0dac92940ea82a8fcda78c": 0,
+        "5992da349d2e87b062f94d30790408cff7bda26e158675be3ddf808ea2be9701": 0
+      },
+      "preuve": "REMOVE FLANGE & SET SCREWS Use a bottle opener or some pliers to remove the top ﬂange. PRESS FIT Apply the required force to fully seat the pulley in the printed part.",
+      "a_examiner": true,
+      "query_hash": "9d6cee14fa0637fb31e429a2dadac9aff02013e0a8ab79c1eff89b7db2080089"
+    },
+    "2b4d930c2d6ab8db5b3e898d407153151f0733a9c0e6e0c1745fcf6057502f75": {
+      "notes": {
+        "bf5e8e379cbe511e78426b94bbf33ce216886c6b5f174d580ca809bb2825cf3e": 3,
+        "63a47ef67742779daf6705e64fe558f5db3824ce273df51eed09b80ed4ea8056": 2,
+        "4d3edfb5f2e0b738cb368b7d3172b75fcd17eba76979dd6dc1d6c88c0c1cf756": 0,
+        "6f9a3c00f189e0e53460118babd8b4c45a98eb62c4f0f740179805537cfaabf9": 0,
+        "10c448f75ef60c3f0f7e24d43fe275f2fd88e9dcf781a39c5d343558ce65eefc": 2,
+        "fbdfdebac1916f4095c31e501f871b4ff7325d024408c421df23d2f8fbe83999": 0,
+        "2e86ae6bbf0a27e32210c421927352d592b9afc9e3dbae8a7f384516ab9c9b3b": 0,
+        "aa7edc4009f94060bfafe86346fcb845f9c205d2ddf052c09602a21f1d4a81f8": 0
+      },
+      "preuve": "VORONDESIGN.COM Z RAILS 84 84 RAIL SAFETY Mind the rail carriage during installation. If your rails were delivered with plastic stoppers you can also temporarily reinstall them to",
+      "a_examiner": true,
+      "query_hash": "1215f45066dc9feb1a8b31727579bd29634948954032e3f0394daa2e808f8ebc"
+    },
+    "0292bde627f64d064db0f71128830ceadf69ec0146b41cc4cf7dcc53c507bd61": {
+      "notes": {
+        "7b5e73cec53e2f5248b1c93520d1fc844388ac1e63c79bd2aa47dd8fb0c009e3": 0,
+        "342560319687b8f661b69b4afec36213689889a1a9cb521e455f1e43611f47e8": 0,
+        "71cce33b3d071620751ac4d58c699ae1c57c663dd2cee167a6b5e702858e2f34": 0,
+        "6b1ff807886ef44f9759c3b4ff71cc58288b828158453de364bfac48d18a1cf2": 0,
+        "c46fe83b7751384a1c7b84807a459d6964cee24be850a91538b1eccd0661e4c7": 0,
+        "7287ee6036a9cc9ef52024a31c527609b287a0632aa7f76b9183b11262999ff2": 0,
+        "de7172f9286a33fac620f5d38b87fcc45f233af0d51374128056a51b91c5e319": 0,
+        "4e8ddf8dca9be6e2af25e8a22ec8ffa010004b18728bd939c6a32f0711647a71": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "c451282a45e3d4add1671801708d008fc0cf8cf5914c55e153953acf66400907"
+    },
+    "ed083efa389f1999dc851fb61eac5877c9956c84100f3f4c4c5c6c8d1a6af1e6": {
+      "notes": {
+        "dc9b6e529d96ec1c884cd7dae6589bc4113f294afce60549fba6862e7912fef7": 2,
+        "46c4952b0b314c132be6961e5d0f1baf1b2e18396b109f26c48ea8b8380a246b": 0,
+        "6044c691ca84c333ad21a1d93e7bf94b22915ec506da9bd564b2254bb76f50ee": 2,
+        "fe5f59b46eba989a4a935be93c073046aa57f9d09ff9ec3ebf4d646853200c6c": 0,
+        "ae86060f795559077e5b9eaa5c1be85d1439211196f4ed55887e7b4b83935ccc": 1,
+        "7aabe9f36dcc730d63992812fcfb7ecc3ab6bd59b2438c7fb3246cd006b9c163": 0,
+        "7f938c16a3cdc648e10cc6f84058ae66fa8018a95b8f11c8caa8abccda26d35a": 2,
+        "26dc5cb2990622d0c630de8ef4b084653b2e29ae42f8d42aef3731200f016f1d": 0
+      },
+      "preuve": "The back has additional tapped holes for the protective earth (PE) connection and a thermal fuse.",
+      "a_examiner": true,
+      "query_hash": "d4c01230a8bc19b25a52b8c52dc23d5752b47067f36df2da3871b2689f44ad05"
+    },
+    "b3118ab21f52460142b9f2bf7bf3d3a23081d3f13ec9ac370568684dcb4387f7": {
+      "notes": {
+        "08d34a17ddd8896e6d7008baef0ddadf96177a025d979697ebf17590d1331a06": 2,
+        "eb34758265eb1e0ab85918bf62037a5b2fe0f4c67b1f7ec33ddd92e9b80d3433": 0,
+        "69aa8218dddb9a9a52126c65adb4c44d56c5ae2dc24aef9a3f79b74f9c2f3e74": 2,
+        "6133ab03b4f0f297543cc98b6c4c50b18a88151313c411afa22c8f95f6778651": 2,
+        "9460066516b11702883906372702f19afa4528f2f182cc2521ec49ad7c55b9d4": 0,
+        "50e02480cf5640bdafbdfee2fffe9322b583cfb2db4e2754baf4d00143048743": 0,
+        "afc50fab7d649c5fbf74890655acd28c5eaa50c0c9535e4459ebb7ecf3be5cd8": 2,
+        "d9b6ab39daa66dd5bec55f6b28477293edbc2ba2745c6cef5c2afbb4642e998b": 2
+      },
+      "preuve": "VORONDESIGN.COM Z-AXIS PARTS PREPARATION 81 81 M3 Heat Set Insert M3 Heat Set Insert M3 Heat Set Insert",
+      "a_examiner": true,
+      "query_hash": "797a475a688755a99f7f70aa084c0771417ebaf4d8bafc5b5e30644da53bfe81"
+    },
+    "950335f1154aa89717525f3adf61c300892ee8a487f505e579692c07df7fedbe": {
+      "notes": {
+        "3945711ed642a7d23d9f0f1ba0c1b0c42cea44875dc4038148ad20d3670ecbe0": 0,
+        "adc07e1770dc7098730e0f380025479be42e71c54210b2c9a213dd74ea21c03b": 0,
+        "d70de05dee9c47c46f24531dda82cf57aa3229b83107e171626b4db5d7d32ad1": 0,
+        "1805a3ff4558cfee3f9fccc3c61b6c4344a022f85ea2ff23f88c9f5ab2eccbf2": 0,
+        "17710da5fa2ca594373507f4975d801e057b77f28a5d9f899a98ca1bc4e6dbd0": 0,
+        "227e1dc68c702ee54300c1a382e8766dd8a29b6cc79a5b9471035652a05ba692": 3,
+        "d01e5c43665d4e909b3536ec93b1c445695f55009b428c9ce06a0be790d3a819": 0,
+        "9bd200b457d4933a2e1da1d7062645fa141847fb1282259c0bb988ebf8681a30": 0
+      },
+      "preuve": "VORONDESIGN.COM 319 319 There are some easter eggs hiding in this document. You might not spot them on a cursory glance.",
+      "a_examiner": true,
+      "query_hash": "0ecc85c0a10dab33465243e2b57b03e439a20322554b87472761940b74f906ac"
+    },
+    "a83eabfda1b1d0ff1e20840bd6a0a805fbcbf5913f9c38b2d3ebb37be9dfa3ae": {
+      "notes": {
+        "01281bbee4cb652e10b637c2568175b9b257da8c694aaa4cfda515c6fe228630": 2,
+        "82cd08c3dd6fc489d19303afb85fe3aa7bfe4bf6bc0dac92940ea82a8fcda78c": 0,
+        "6b1ff807886ef44f9759c3b4ff71cc58288b828158453de364bfac48d18a1cf2": 3,
+        "b1a62221de89fade34469d139174616e67f468f7483d1ca04f4e822177fee756": 0,
+        "fe5f59b46eba989a4a935be93c073046aa57f9d09ff9ec3ebf4d646853200c6c": 0,
+        "26dc5cb2990622d0c630de8ef4b084653b2e29ae42f8d42aef3731200f016f1d": 0,
+        "9460066516b11702883906372702f19afa4528f2f182cc2521ec49ad7c55b9d4": 0,
+        "aa7edc4009f94060bfafe86346fcb845f9c205d2ddf052c09602a21f1d4a81f8": 0
+      },
+      "preuve": "Z Right Motor",
+      "a_examiner": true,
+      "query_hash": "520bfea04bcda421a4ac5f503f65bae3a58d9aac58adc5fab44ac2a4fe8bdf35"
+    },
+    "32e5cfecb90c47f1a802fde8f4ff0b01922af852d17c50505963215d4a0a971f": {
+      "notes": {
+        "dda0ccba295ea9b38b0d39961f3ca53e32e4eaedfcd5946d8da607b775b1a4dd": 3,
+        "f9729694d2451e7d0c67143254c497e97bb5efc4dd47a1ce2aeb92e5590b26cf": 2,
+        "86d5c3df30dc7256e508a3172169e8ac9e42cad84c5bb3b50fad55b3d4de8b78": 3,
+        "416e0c6d2942a9925faddc890ffcd9d7daedecf36ce92b0d79e650ba129fd85d": 1,
+        "34e1d14df1b4cc9f5f00882e47ca313ee45a77716211a356ad26057d11871fa1": 0,
+        "142cd149e0628140294f06e50efc7440d1ac97a6fc93db9363e00646270ddfb1": 0,
+        "9e766b0a31e1d0626e6de37b0c7fe317b87d669ecf7dfe01ebb542eec0601410": 0,
+        "4e8ddf8dca9be6e2af25e8a22ec8ffa010004b18728bd939c6a32f0711647a71": 0
+      },
+      "preuve": "Y ENDSTOP PCB (OPTIONAL) 3x 0.25mm²(AWG24) or larger - only the two signal wires and one ground are required, despite the 4-pin connector.",
+      "a_examiner": true,
+      "query_hash": "c0d1cdddbba16d5c76638909a88741b416eec15545675ef50e7ae9baac315962"
+    },
+    "231a879d93594511a0593fa1dfc3e421cfe43d708c7acc3d3b008be384bedd39": {
+      "notes": {
+        "900bf068f409598061252637c7711eeed60bf94dbb482b5b0714b703ea97d7d5": 1,
+        "86d5c3df30dc7256e508a3172169e8ac9e42cad84c5bb3b50fad55b3d4de8b78": 1,
+        "edd66f72e94a010afacb2893fd47824c068e93ffa6a18ec1f35b5dac353f021d": 2,
+        "fecedea37f5f1f1b3872ba6b19c456313c8e7e47c87e6be70d3c9193a384d75a": 1,
+        "2833bff06c3897f6ef8637fd146fe1f971ae4fe33f52c11628e5c53194a59b9b": 1,
+        "4e8ddf8dca9be6e2af25e8a22ec8ffa010004b18728bd939c6a32f0711647a71": 1,
+        "14a9e8fe966c4cdc28e17c83b014d89223b44608b823e9266b3ace4e64731fbc": 1,
+        "707baddc9e3df785b0d5f763a3e00e95f1b95c4c888c41122e88ad709a36fe2f": 1
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "a72a6caa34b8d1e476439649dfe1d03d6c0971671392833077d18d172ee6499b"
+    },
+    "39c2a7780112f415f9080f7d49b168151d8ac098c6885a8757cd7249f45189bc": {
+      "notes": {
+        "7aabe9f36dcc730d63992812fcfb7ecc3ab6bd59b2438c7fb3246cd006b9c163": 3,
+        "e1008fb7928ac2ab1b0019b35297508147a6d446dde66fecfd60004452bb37e6": 3,
+        "d0f69597f269b12875ac129966f665a0783b92440a270b0d47096b0c9782d1bb": 0,
+        "a6f1ceacd0f5dca02314b5a51aac8948ef1c1dc0a1777e3f2df5705f0fe6c714": 0,
+        "900bf068f409598061252637c7711eeed60bf94dbb482b5b0714b703ea97d7d5": 0,
+        "86d5c3df30dc7256e508a3172169e8ac9e42cad84c5bb3b50fad55b3d4de8b78": 0,
+        "4ea7610ef6bf4f44ee45c7505e47b7cf8a3d7cd07c30a4ed6c65a598bcbaebc4": 0,
+        "15b693d6020034fab7a136ba987362f6b539c0f48924045a371738381104a325": 0
+      },
+      "preuve": "For the reverse bowden, use a PTFE tube with a 3mm inner and 4mm outer diameter.",
+      "a_examiner": true,
+      "query_hash": "21b8d6589e1002716c5b3d721a61812952204f4d781d2b9f0e292413794339dc"
+    },
+    "602faf1cac5fdbd9807df1c8159a1449fa1821002324f3be57e609a471c56e25": {
+      "notes": {
+        "6a8182b3682e819d1551bca5c15e43cd5c63083d9732ef97ad6642b6546a3970": 3,
+        "01281bbee4cb652e10b637c2568175b9b257da8c694aaa4cfda515c6fe228630": 0,
+        "82cd08c3dd6fc489d19303afb85fe3aa7bfe4bf6bc0dac92940ea82a8fcda78c": 0,
+        "53f18c584ab58c5b3baa29a1580198c83ec4bb7a6179315e5f976d5f7e09b9da": 0,
+        "6b1ff807886ef44f9759c3b4ff71cc58288b828158453de364bfac48d18a1cf2": 0,
+        "909fd4de2d1447fdf26cb0c2d96e1c30119cc8cd474aa2ca4edcdfe85c946c8d": 3,
+        "fe5f59b46eba989a4a935be93c073046aa57f9d09ff9ec3ebf4d646853200c6c": 3,
+        "9a514321cdfc7bbaba805c6fc5d60f405ab99b794fe1ef2433fd37216d344676": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "568569ad0f327ce37bfdfee63ed3b748a51f3b32c9a57ecc9caaef2b5eddd09c"
+    },
+    "168a7eab9ab92eb60d44a2ad825b45f8900fd9a298959eadce9747827d00ef48": {
+      "notes": {
+        "dd3472af4dcaf32448ddee6ce21cdd7166e8c372cdc580374ec738efc65a3895": 3,
+        "2abb27cd311c49f4365748a08c7d9273acd1b75f5173339476eafcf598ab5c89": 1,
+        "37928b26b3471cdbe812cf41d3f5f5e41c63da9b0b1af26de4e0982a8762f40c": 1,
+        "1406555f1aef18c2d161159f266f7e37ae620aa10da054d241e57ababf4c76ba": 3,
+        "52f60bdb79b19dbccea140c153f5a56d15c64b2fabcdad1c36b2d0ffdaa6c833": 1,
+        "7d139b7ef723d31017a076b51d5c0b9fc35f0f1584fc2770fef93dc9c579d4fd": 1,
+        "5684ed009ae52d1efb25c52f81d43777e8f5cc61ad4f98ce16f4e9b5856da5e7": 1,
+        "03aac80d32ba06fcae3b77cadd43c4ac126350d39693d42287159060ac507aca": 1
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "59acb63c869a52e8e91f389843aa6a535f20c6f95e0032c375d23504a3686ef8"
+    },
+    "b79a9bfa3faf5778caf39c6b8eadcccad0ed9ad22c95b85f02ab006698e7957e": {
+      "notes": {
+        "b1a62221de89fade34469d139174616e67f468f7483d1ca04f4e822177fee756": 3,
+        "82cd08c3dd6fc489d19303afb85fe3aa7bfe4bf6bc0dac92940ea82a8fcda78c": 3,
+        "26dc5cb2990622d0c630de8ef4b084653b2e29ae42f8d42aef3731200f016f1d": 2,
+        "fe5f59b46eba989a4a935be93c073046aa57f9d09ff9ec3ebf4d646853200c6c": 2,
+        "a57cce3331caf03ee0132d112c79c6e214b230623c67e0b378e57d08b88667f6": 1,
+        "4b07ce172d8a155965e74070404b716d406c069a39cc3969f3674b098017b1ce": 0,
+        "7d139b7ef723d31017a076b51d5c0b9fc35f0f1584fc2770fef93dc9c579d4fd": 0,
+        "e17a97bc5d4739706789667d25357d39664997b0e39cd67929d06731a800a641": 0
+      },
+      "preuve": "This screw is used to align the upper and lower half of the motor mounts.",
+      "a_examiner": true,
+      "query_hash": "ecdefd26621944cfb9667cb77604c01ff9277844cb2263f979a40e41664cd5e2"
+    },
+    "e05d4b715b62ee5d731dfd7a4a6526319c0ee3a47be1a988be093e9a143cf846": {
+      "notes": {
+        "5c24358caad27e2053af4b383c33c58b2bd0781a3405eae1887537caa1044300": 3,
+        "d49a78f4f06b6e12b0410b580db8408720d71c13fcc39eeb310897b69b976e6d": 3,
+        "609ad575077f2d43d09c28556589dbb6b59af518f575b6530b43a642fa9cf08a": 3,
+        "f95992703fbc82edce59e2c0e1c155fd20a13b12deb6c564417d85f84add0d95": 2,
+        "b957ddfeceea72eec5ecbb55c79ff48ffb6ef0ad9cd439380f639c3a91071116": 0,
+        "ef753b1a48fab92c8a5015631f4551ac4873771ade5d90596e48462cbf78e5c2": 0,
+        "a16c8127a924d8d860cafaf33d23642f46f926fcce12250b12e0cde61ad935b9": 0,
+        "d480ce04a868a20a7487e2928977ebb0b8e9d6b6c6aa9b7c837547682ba8a4e6": 0
+      },
+      "preuve": "The distance is shown for a 250 spec frame. Add 25mm for a 300 or 50 for a 350 sized frame.",
+      "a_examiner": true,
+      "query_hash": "5d6f75f8d9c5489b8a317e91db0001345a732f84af44919791cd4858888ca3a7"
+    },
+    "079821640b13c1da779e0a0e9a1d48e7782f810ab98dae76fb5e42875927e02f": {
+      "notes": {
+        "d521f93ed50a48fe0c43e134264880758d66d61e7821fdcfa6f8091de571f90d": 2,
+        "21801fe39723d3f87d7cec6cfd92a8cd62dfe4c421c630323f7964fa01bcad3a": 2,
+        "8cef075550c9415d8c111347b873e2022327e3e498f5a9f9c3f6ac0e9ef71938": 0,
+        "fe3bffce077c462c2eb2261ec4d7b34691985945d089d671216d36b988d207f2": 0,
+        "81bef0143e30adfdbf424073b7fd78d83534b98221f45f1ee3706a0a4dc91d40": 0,
+        "b55adbc91f25f97854cac691c47e6177b03f954fb984f9f3f950fa3581a85ad9": 0,
+        "627ad99fad343d8e215928190799ce11d5af44ed322fd789a4a994076eb733ff": 0,
+        "3d45107e5d764f86c70bdfaa7ffdcb45114fa6b3418237105cd17cd91a19518e": 0
+      },
+      "preuve": "Keep the M5 screws slightly loose to allow the front idler to slide into place.",
+      "a_examiner": true,
+      "query_hash": "a931960d64c913318bdf8fe302926b75e060cc010cdaa5922729882aa764b226"
+    },
+    "533791d30f263f7a011f7f0c6888d18947fb468c8eeab2583ca3ecd5c42fc5a6": {
+      "notes": {
+        "4b07ce172d8a155965e74070404b716d406c069a39cc3969f3674b098017b1ce": 3,
+        "26dc5cb2990622d0c630de8ef4b084653b2e29ae42f8d42aef3731200f016f1d": 0,
+        "b957ddfeceea72eec5ecbb55c79ff48ffb6ef0ad9cd439380f639c3a91071116": 2,
+        "c0d21af1b720ad9be89d728ad3786dc9546f44eb368e21fc5499fee22ab6a693": 0,
+        "82cd08c3dd6fc489d19303afb85fe3aa7bfe4bf6bc0dac92940ea82a8fcda78c": 0,
+        "fba88c954b127d3ff8ea5be0a95108237e4d7cf711694c2fe9c5b4c425a3881f": 0,
+        "fe3bffce077c462c2eb2261ec4d7b34691985945d089d671216d36b988d207f2": 0,
+        "ef753b1a48fab92c8a5015631f4551ac4873771ade5d90596e48462cbf78e5c2": 2
+      },
+      "preuve": "Use the alignment tool to bring the rear Z motor mount into alignment with the vertical brace, then snug up the M5 screws.",
+      "a_examiner": true,
+      "query_hash": "5c419210528a68f694f710eb2ac0ae7ce55aa982939a25090e33576877a56e58"
+    },
+    "1416ead90f9b16c6a7652e5972d0fdcd2aa1ab1d72b6915bd10394723b2cb6e0": {
+      "notes": {
+        "71cce33b3d071620751ac4d58c699ae1c57c663dd2cee167a6b5e702858e2f34": 2,
+        "c46fe83b7751384a1c7b84807a459d6964cee24be850a91538b1eccd0661e4c7": 1,
+        "6b1ff807886ef44f9759c3b4ff71cc58288b828158453de364bfac48d18a1cf2": 2,
+        "fe5f59b46eba989a4a935be93c073046aa57f9d09ff9ec3ebf4d646853200c6c": 0,
+        "26dc5cb2990622d0c630de8ef4b084653b2e29ae42f8d42aef3731200f016f1d": 0,
+        "76a652a4411adeb55eeda92c0a8cf486e303b31d1c801d8c310f9e9f01880bbc": 0,
+        "38aef1318280a7b1a6aad7d93e6d1711bf766957ab940f49fd316a0cbbf74a63": 0,
+        "342560319687b8f661b69b4afec36213689889a1a9cb521e455f1e43611f47e8": 0
+      },
+      "preuve": "M5",
+      "a_examiner": true,
+      "query_hash": "5faea9023d616fddab4f805c83e05be56d868f8fdd4ab65d64761a987543e66e"
+    },
+    "4cef924107666bf57fdaca77c38ea57c31d55b74ab5f5e5eb1b53f9d7e2fc130": {
+      "notes": {
+        "169aa82e794f691c4712e706911664e4b2c073d945e60aa3e8cafa198cdd36ed": 2,
+        "184d63fcdaf8c76f2afabe3c5fa219414a92c98c93a21fad54fac0b150b00d71": 0,
+        "a16c8127a924d8d860cafaf33d23642f46f926fcce12250b12e0cde61ad935b9": 0,
+        "7c439b8a9ae4ad3960de6c383610e9a28f3f5ada14be1f36a3d18ddd12377594": 3,
+        "d49a78f4f06b6e12b0410b580db8408720d71c13fcc39eeb310897b69b976e6d": 0,
+        "5c24358caad27e2053af4b383c33c58b2bd0781a3405eae1887537caa1044300": 0,
+        "a137f553704bd1434d285486c38c94a6cb24fb264754a413e3c5159b299362d6": 0,
+        "3e258da6122f2470dfdb25037663a622b3ad576574a25f159d101e2e52c821ca": 2
+      },
+      "preuve": "The extrusion between the A and B drives is offset inwards. The upright extrusion extends past it towards the back of the printer.",
+      "a_examiner": true,
+      "query_hash": "e726a806a7f7aebb21bc735eb43104597033d803ce85d65bc94b1283629f07c1"
+    },
+    "a22361caa63c7b082933f40a594ea23189aea8611fecc3d2a32594652d2f63dc": {
+      "notes": {
+        "97bd9254227d5476a7aafaa61c9cefd62bda4a0bb26e1dca0666ad4955df7708": 2,
+        "ef753b1a48fab92c8a5015631f4551ac4873771ade5d90596e48462cbf78e5c2": 0,
+        "b957ddfeceea72eec5ecbb55c79ff48ffb6ef0ad9cd439380f639c3a91071116": 0,
+        "86d5c3df30dc7256e508a3172169e8ac9e42cad84c5bb3b50fad55b3d4de8b78": 0,
+        "34e1d14df1b4cc9f5f00882e47ca313ee45a77716211a356ad26057d11871fa1": 0,
+        "de7172f9286a33fac620f5d38b87fcc45f233af0d51374128056a51b91c5e319": 3,
+        "dda0ccba295ea9b38b0d39961f3ca53e32e4eaedfcd5946d8da607b775b1a4dd": 0,
+        "6f9a3c00f189e0e53460118babd8b4c45a98eb62c4f0f740179805537cfaabf9": 0
+      },
+      "preuve": "Equal belt tension is important to the proper function of a CoreXY motion system. We recommend to run one belt to get the required length, remove the belt from the printer and cut",
+      "a_examiner": true,
+      "query_hash": "6a3a50694ca71c2e838abdc73a802df5843ec0a351c5797c35362cccc23faa39"
+    },
+    "7100fa892180c4e808a5b27d3ba64d25d165246e471987b521851c86e0836cbc": {
+      "notes": {
+        "142cd149e0628140294f06e50efc7440d1ac97a6fc93db9363e00646270ddfb1": 2,
+        "9e766b0a31e1d0626e6de37b0c7fe317b87d669ecf7dfe01ebb542eec0601410": 2,
+        "416e0c6d2942a9925faddc890ffcd9d7daedecf36ce92b0d79e650ba129fd85d": 0,
+        "650e13f172305a356551c1ffcfbf12ae1cc1b573f9088763eea5f5ccdedbc61b": 2,
+        "4e8ddf8dca9be6e2af25e8a22ec8ffa010004b18728bd939c6a32f0711647a71": 0,
+        "dda0ccba295ea9b38b0d39961f3ca53e32e4eaedfcd5946d8da607b775b1a4dd": 0,
+        "f9729694d2451e7d0c67143254c497e97bb5efc4dd47a1ce2aeb92e5590b26cf": 0,
+        "c0d21af1b720ad9be89d728ad3786dc9546f44eb368e21fc5499fee22ab6a693": 0
+      },
+      "preuve": "Use this endstop pod if you're using individual endstop switches — on the toolhead carriage for X, and under the A motor mount for Y.",
+      "a_examiner": true,
+      "query_hash": "248136ecc7f99e8724ade1046b49b36478ed7fa6134d8a4a888e5b0ac10c388a"
+    },
+    "4fe4de591563125a00c46ad401a2443919b5a6692bf06cf0695ea86454b05c1f": {
+      "notes": {
+        "e63dc92712b50b5dc44c87be41745495e81ea9a2ace341dce3902d91d3db61bd": 0,
+        "22c0ce6491736229e14cc2f1b72f5f7f799046dd680275e4f9592a3a035dd4fb": 0,
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": 2,
+        "2440e96eb72003e3582b4600c5c9eae3ad10fed2be153219098e594ab2b9d0a3": 0,
+        "eec7841a3aafb87a15ab11ac7e9996344890442549395d058399927a0f3b60eb": 2,
+        "ce56c93716924be5cf42c79c7938d80c70c19c896bc03da33b261e9cc13fd8f5": 0,
+        "7d1e881b2d1bfd58d797fc007412a950de836eb11cccceded11501f8b44ae715": 0,
+        "02f74aaa0aad8c802b303b98c919668e29fd0b5f44acd3afac88c322cf7e8a2f": 2
+      },
+      "preuve": "M3x30 BHCS",
+      "a_examiner": true,
+      "query_hash": "6ea8a18529a947ed120df5dadf6161b90441259cda9b52eff92a20f58ff4ac18"
+    },
+    "6245ba9cc15bca9863e8e32b976b63ae4eeefa9c0f41abaacc37abe7b03ad567": {
+      "notes": {
+        "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09": 0,
+        "bff94945d0f92c6e1a6df8ad7acec25c10150f5e77563b1a916252b0956e7c28": 0,
+        "b201ef1faed818af9ed0650cc4b53034255b77f9fa316216dbc0e81d59f32e96": 0,
+        "052c27216f9011b588f07b125fc559dbe874839a9ea533ea7a5176fe6b0168df": 0,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 0,
+        "27e51c674262e6a74e051244af63337028e43f33ce60b1de3cd2b6d4905a520e": 0,
+        "a4639832e46113c1ab1b23c6687677915afdd0382439862c2c0f05f111808bd6": 0,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "f3addbd6d8f1b610196a621ae534056edc595de1ba409843d04b9c56cb40ae3b"
+    },
+    "b8c78dd8376fe4890438ff0581137b4447d6ba841b3d7e0ed20a8aefd825120d": {
+      "notes": {
+        "106f09df5ec7db46c3694126fde046e8f2f24d66504cbff438bf1e503878e11c": 3,
+        "714437420eb98c9f69591587e3cc77b2b27f4b7cbed2476f7047e2f696faceb7": 3,
+        "4a88640f55ca220e150ecf1e1ee6ae215648e9b7d7fb5509077331dfe3680040": 3,
+        "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09": 0,
+        "9f1d5c0292efc379922b5c32061527b5aabb3bd3cb7040457a66b9c412f6433a": 0,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": 3,
+        "61b768920b131a2e08a7153b2df5cd8ec5a04601fbf7e1d867366782cd5ab406": 0,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "b19d2d0ec3d57241d6b9b61320f16e7163a7481655e259f4a9be5001e4f7dda0"
+    },
+    "f80abe4afa434a8511a49107da6e88571772ce6fe309c9cc83c7ba1ea36823bf": {
+      "notes": {
+        "ea8d874e5ee39f0853c9d210ea8863ae601e561cc6355ffa86766af5b9e69249": 2,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": 0,
+        "25416a1a1156fd35b3ba23520b43a1cf6d40cd852704dbdd36e37d36d00941d6": 0,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 2,
+        "d8eb24dc1da883083564ab9cbd070904aea35fafcab4ffa96a9237bfdf27916e": 0,
+        "22c0ce6491736229e14cc2f1b72f5f7f799046dd680275e4f9592a3a035dd4fb": 3,
+        "ce309a4c3a45dcaf9eeca27d9720b229b2eae51faf17c4ccb592831ad4abd202": 2,
+        "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "8136470cf26c8430235e08985608b669ba4d9f5b64c504da7925077446e0e48d"
+    },
+    "28846e09b6b7c4070d4835d61044b15105f87946bac6104336d02a5d8fccda9b": {
+      "notes": {
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 2,
+        "2f6ab66bc98dcf00ef1be62ea93ecfdc216c415cd5dbf1af9a6dff2517d370a6": 2,
+        "95d9102b43b2e53fdf9f70c31515a7da6a241616bd1a0802463658b0bf0828e5": 0,
+        "ebf5c0ee0a527a2fb95735c69b45518517976be5d264d84d04110007122947f5": 0,
+        "be0f3d7434789c8e2fbf3dd632d899f16115e1d9925d61cefa5d221a02f15713": 0,
+        "8ca65824ade028cc1390ffe0f98aab74c5a73f533b08650e48273ad1a75a50f7": 2,
+        "a2c2f867b288b931b2679b6caae32b21669a2d42cb5d83a9d32b551ea80dd688": 0,
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 2
+      },
+      "preuve": "M3x10 BHCS we are inserting here will need to be loose until proper backlash is found.",
+      "a_examiner": true,
+      "query_hash": "6608040210cdd099fdec0f35a96dad1e73fbfdb1faea4edbcbf053df934ec360"
+    },
+    "61b80799e53cd83bdf7b7b4c92e2e40cd92675370912abe3922db45beaf7c3f3": {
+      "notes": {
+        "00737c688cd1e0159aca8ea14f9d3d927b7d410d85deba6a45c3ba3779f042af": 3,
+        "f1f11bf40ecdeb1ccb468d7a24f18ce75c32d3cfb8525357ee0efd6b2d264099": 1,
+        "ad775f04bc6bea496388846c93a08556ef563770d1272c1ca3eee50411a21c26": 0,
+        "02af8f85e970f05d1ce95d0aad1cf163f72489b5a78c009232c1c30e761bd61a": 0,
+        "475fd395e879da13c79125834765850dd1b7b501ab6fa17f8611b0f65a8a71ee": 0,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0,
+        "38d89ea95aca7d31657b06d1481e1723d46d8a7306b27ffb31f69fd029f6a3ee": 0,
+        "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967": 0
+      },
+      "preuve": "WWW.VORONDESIGN.COM FRAME - BED CARRIER 42 CHECK BED MOUNT FLATNESS These two surfaces MUST be coplanar to prevent binding of the Z rails.",
+      "a_examiner": true,
+      "query_hash": "27a0af3b5e2978b638a552256fb07bad15a9ef43bfc4d053eb0299888062615b"
+    },
+    "e9e2d95a02cc38cec5016f9bfaa387d9b76308fb8ea5dd285da859817a44d013": {
+      "notes": {
+        "6529d44405f982338f62b982640c7aa47b81742bc11c24019e4d7f0188f38be9": 3,
+        "d9bfb3b41abd916cf43f20be99f5dfdef832da40e0d50f9d558c633fc002333e": 0,
+        "e5fa2aecb5cb33d64f3f3d9d169dca64b5b1aa8c1da7ea5320741b796e6ed0b8": 0,
+        "4a127687741a8e394a730d5d58f06dd7cd49de1fbc2e26aaec932ce77e24a942": 3,
+        "423fb273ca143bb8344c5d01b73a4ba436805d26711e4c51ae100d978ad0f967": 0,
+        "ea287679b3cf849e3c28947562483fba6e7e6c00b7c74059af96b0cb561d6027": 0,
+        "94d68b0298e509ea6b2e968f51f5ade294e841a87b0cfc007f5bfb3f92be2c15": 3,
+        "2e51a8bca926afdbebcdba262fd9511e33534829c3c92c9a4fa6673128a55bd9": 0
+      },
+      "preuve": "The rear panels needs to be opposite the side that has the screws protruding 5mm from the extrusions.",
+      "a_examiner": true,
+      "query_hash": "2851fd310ca4832365731592057005bc5cc0ae1021c9311d42c86b15f1d26c09"
+    },
+    "3662f06fb97314e3b39795943f3b84219048c7609eaf82236d134ec6352f196a": {
+      "notes": {
+        "b7683aeeccae2947a2d11543602c29b3cbf4cb4a92d757d08621bb7bc2eee1dc": 2,
+        "e7676f48e3f6521858d4d0473be08b113c7dcc948fce1c43f81058edfe8a6443": 0,
+        "2f6ab66bc98dcf00ef1be62ea93ecfdc216c415cd5dbf1af9a6dff2517d370a6": 3,
+        "f1bfdaa1bdea1da01a97607eecd50e71dc08557e5cb25751dc9067a82c6163bf": 0,
+        "fc4300aaf5497771c3a9eefe190317a09b37eafe6736a7ef460163a8761c9c86": 0,
+        "27e51c674262e6a74e051244af63337028e43f33ce60b1de3cd2b6d4905a520e": 0,
+        "23f09bdd1184678e9f4ca54975829ba5fe9646c2e081a59def6ff88031004927": 0,
+        "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c": 2
+      },
+      "preuve": "We are only slightly tightening this M3x10 for now. We will be setting the proper gear mesh before fully tightening the motor to the rear of the print head. Pancake Stepper Motor M",
+      "a_examiner": true,
+      "query_hash": "d2283b9bc9d8f80dc4fddcc49073444a97850c5430e5ba26bd78697842a0def4"
+    },
+    "79609adc158278dd984a972c7b30324d991ef5765004ea04825f4679d55db1e2": {
+      "notes": {
+        "ad775f04bc6bea496388846c93a08556ef563770d1272c1ca3eee50411a21c26": 0,
+        "cd95516837bf1de6056af5cd09270e142ee87b3f5c19ff9d72edf11b2523a7eb": 2,
+        "dc1374f00db75e1030e080c26a3cfc2950dc2f703cfc3d8d02cd1197e83cb0ba": 0,
+        "99fd579688d255ecdb601d184be23011330be0dd6879522d628eaf4ecaf55407": 0,
+        "b79e2d2ff6f1386a98c6814e69bd4cad504e927b9a5e42253afbd090fc02e261": 2,
+        "ea287679b3cf849e3c28947562483fba6e7e6c00b7c74059af96b0cb561d6027": 0,
+        "80bf55d56f920d4c97e40602a34e7b4038b3e93f86d3d0fd9b55f41e6e662aca": 0,
+        "b5c767038a86670eeb29eba55b862d7fd1b8de1a94f31750ca5f24165db0be09": 0
+      },
+      "preuve": "Thread the ends of the belts through the X carriage like so, a pick tool can be helpful here, begin tightening the screw on one of the Makerbeam nuts.",
+      "a_examiner": true,
+      "query_hash": "8da500fa3fcad14ef93ea522a9953e4253c43ee874c850891606e11b2ae0822c"
+    },
+    "fb25c80480917ade6219c60ed27e30fad2f354b80cc7ad45d918d652134d3e78": {
+      "notes": {
+        "192b1c9ca88f5bdcdd1242ed595f551979c6d6b41d4f53886a42789f8273348c": 2,
+        "6a55299e50337a5846d8c7dc855e915c2b6a4d5f8671b4bd1db256ec39624651": 2,
+        "ae8851d942909efd5906fad639ba11f0fb556790cd6e0cca6eb04814d1069bc2": 2,
+        "0963f5d2bcb7709b333b40cd1c088932406db964a80cc65dba1d2908fe591c6c": 0,
+        "0fbe381c6cb9041cdbaa3082a2df2a4de3b7e70995ee6dc04dcc90f893b72a1b": 0,
+        "140a857229b8a6b92ad46bdd544ec30bcedfbc3f117df6b6ca96844d7f375a7d": 0,
+        "5301775f1d7dd1415c9ba9d8a3bd8232b61203818fea0eb789d7123b3742dc29": 0,
+        "ce309a4c3a45dcaf9eeca27d9720b229b2eae51faf17c4ccb592831ad4abd202": 0
+      },
+      "preuve": "WWW.VORONDESIGN.COM EXTRUSION TOPHAT 237 B Extrusion M3x10 BHCS Preload 2 M3 Nuts M3x10 BHCS Preload 2 M3 Nuts CTRL+C, CTRL+V Assemble FOUR total of this component. The preloaded n",
+      "a_examiner": true,
+      "query_hash": "f287f289709ac25aab65bb86c16368877d4f252e26fd64b25b13214453ddc773"
+    },
+    "9a26847013d951a25cf50bd23486d4b1f966ac5858d061bf381153db8c3550e8": {
+      "notes": {
+        "ab947af9ddd00b566dcbd9b0fc3f717451770e1a9d40a75fdfde085a1d46ce79": 2,
+        "22bc46c8cc8e656635a068dd57603e64886ab33a252d8e2a9e36331de0602e22": 2,
+        "657086cd7d266913a3102b1dc8d88bf6992bac22e47fee3353320c7fa1b19f78": 0,
+        "c64bf094ad495a14035904e2bf5ac37f8c8577f38e30cda67453f20ff1921583": 0,
+        "ac497907d07952ef18c3d03a1a696ce7bef9719d68d99b1320748f42ee1f35d6": 0,
+        "1fb9a45557bf7ba8f6fb6518c9601a13fc50221a891d675fe970bff2c175a432": 2,
+        "4f1f74cb74c23413540da21bb9f55ba64bc44fc7b6577929c82fea8fcde2178c": 0,
+        "e7cfbdad7b82321fb65a27f3def43c51563b482b96ba6926bc085a88ff3166a4": 0
+      },
+      "preuve": "HOTEND HEATER 2x 0.5mm²(AWG20) or larger",
+      "a_examiner": true,
+      "query_hash": "5346e00973729c7609ee590fb130ae7a21ab1e52bba1631f392b70d1bb6da9b7"
+    },
+    "28e6cb978d2e101151f2100598c3a603e9024e20ffaaebe732cec0fba7989352": {
+      "notes": {
+        "3e3ed55f1b2dd62821ce9f1a341c6cafa29a345d3be7645b14ca88c457569959": 2,
+        "60f194d0d41114325760b0b9d155d09b9ad087862c4ab726ecdb3d900e333612": 0,
+        "fbc8ad25913bc3241d2db10633d3906d2856e21acf5d6709af40d27f7d4224de": 0,
+        "4f1f74cb74c23413540da21bb9f55ba64bc44fc7b6577929c82fea8fcde2178c": 2,
+        "832e4b659c31e3245156ed4e54330e8a4b0f92ee2d6329bfb69ac50dd8e84d96": 0,
+        "b6019c52154ee973fdb92e7b7dc0d694c6178fc2db25a85d4324dd13e9e8ce48": 2,
+        "dbb6793b6e1a71bf62092f9d09ab4d456acfea594d660043ee1a5977dd6a7d84": 0,
+        "ab9067a6cc87e7cd9b3b875d73737b867c5f877a37318661ecb594e912b8ba7b": 0
+      },
+      "preuve": "Cut a suitable USB cable and wire the + and ground lines to the 5V DC/ DC converter instead.",
+      "a_examiner": true,
+      "query_hash": "b4d59131de85e95b8cd0714619a1cd8a9f4f51ff405477f44caff7d15c0fff06"
+    },
+    "2c0f87268a6e6c2899b294ffb8314b35dacfb1311396143169fd97584d053283": {
+      "notes": {
+        "e664a1de47bcc4a5aa30fe40579e1330de0ac0f9d4a31ef46740ecab0e800368": 2,
+        "f8d37278671c6c72a68fab627c8e50d417f7187d24ac8ec4dcc5689a90c05578": 0,
+        "ab947af9ddd00b566dcbd9b0fc3f717451770e1a9d40a75fdfde085a1d46ce79": 0,
+        "65fb446902afb2b853a587fcb4b7537ebe58c9906384ec71a716ad6fb7de038b": 0,
+        "08d068c68bf427d9575964a81d2c486f9a2db9aa25798726bc3ff060eda01f83": 2,
+        "0af41abb2f2e9ed41c7e596d43fadb683c86c7c575ad7fd7eca578931c7e577d": 0,
+        "db1d8283c005d50a15831aba4adff36908ee945fcd64466cdf7b86aab4eea3fc": 0,
+        "d35852828fb29b923b0063465c7edf6de2bdc9e4f76e40316c3e2ad9cd5abbd1": 0
+      },
+      "preuve": "NOTCH ORIENTATION The indentation along the part is designed to clamp on the belt. The notch points away from the idler assembly.",
+      "a_examiner": true,
+      "query_hash": "0a2c1376abf4fc14205e4b25310c9bb8682584bc092710919b8fe40e5b9aabdf"
+    },
+    "3ab7d0687d86bcd2c692debd55ee697cfcb6ec128f3eba867d8b76fd3dc0b14e": {
+      "notes": {
+        "25097ca32c62a8eb9d67e6d87a8f9da68eaff7ce6965135ad550fd273ec50d95": 2,
+        "960be8e48fbfe450410c120b52020a67ea1242529922474bd253b395b859fe3f": 0,
+        "f31723ad72816842ea65e0e4cb69ec664902ef33fb97942d60f7f62419d87717": 3,
+        "f9c487306b1a98d8b31181aa8f2ba9ab1db8cea31910329b152574470d35d4ad": 0,
+        "7ccc82d380d6f5d75ba209918b804c6245d3102016cd5db9908a1c0ce4901c18": 2,
+        "b5fbb15e3a63965a97fce1a8704f3311a084b2a01504c2c8be0c0819ebc5afbf": 0,
+        "3f89463e06e75fa17148fad9bdc275480772f2a55b2a82590951dcd8b7b4a254": 0,
+        "a526773ee089e3265bcb37a4403be147d64f650a729dcec41fd283e7df58729b": 0
+      },
+      "preuve": "A Extrusion",
+      "a_examiner": true,
+      "query_hash": "d0bc6e375dfe3cdbe0111d22ce78ae002e40a29eb7e084f139c27beabe8cd0b8"
+    },
+    "27be2b28c351b81a9a7d106486e1d88b7d08caba3a99e501e831a1edb6c81452": {
+      "notes": {
+        "b1cac1c4221ba6042015f29c802a6b8ba97557bc57a160c31b0323875b14a20d": 1,
+        "7e8c541ee81377367e8fe0a8d6ee369e42f1376b8f6e1b7c402055920e8f5226": 1,
+        "3ee48a4c2bbfb27792fdebda3d6b9aa85424019626a34ee38a406ee87981b6d9": 0,
+        "11124c765f418b19f6533fbcee4b132a75f5272f738ad3255ba0bca400974553": 0,
+        "7d8b6f1d31d30f0db0900017fc6fb3ebdc3502a99c2b019b3bece1f4323b03f1": 2,
+        "9ad671703ab4bbb803944999bb593ec9b80511f8d68a7e6acb9350ee424265d3": 0,
+        "c64bf094ad495a14035904e2bf5ac37f8c8577f38e30cda67453f20ff1921583": 3,
+        "710d20bd1b3774e694b79d8d0e16cbc6a21957f1ab540264d0b36d8f86d509e9": 0
+      },
+      "preuve": "M3x30 SHCS",
+      "a_examiner": true,
+      "query_hash": "f6a59aa8313aafa93d78e428d84f62148d24a52634d2d05513e58baf39e0496a"
+    },
+    "279acf38223453fa23e67c8369e2740cb18828d420e91d9be1eb98c4a5224c34": {
+      "notes": {
+        "146cacd62b2db750ab568e23d73f772d6f90684029db40335d1b55cc02b558eb": 3,
+        "3c46cfd753382338ee2b93a1dd03cadfa445ab3f43a8d879512f8dfcdc70c70a": 0,
+        "184d63fcdaf8c76f2afabe3c5fa219414a92c98c93a21fad54fac0b150b00d71": 0,
+        "5684ed009ae52d1efb25c52f81d43777e8f5cc61ad4f98ce16f4e9b5856da5e7": 0,
+        "b55adbc91f25f97854cac691c47e6177b03f954fb984f9f3f950fa3581a85ad9": 0,
+        "7d139b7ef723d31017a076b51d5c0b9fc35f0f1584fc2770fef93dc9c579d4fd": 0,
+        "c4013d7803fec21bced5b4d9f0c8141f5b1ec8847310e6deb990f467eca233cd": 0,
+        "81bef0143e30adfdbf424073b7fd78d83534b98221f45f1ee3706a0a4dc91d40": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "1e7b68cd50a6febe811ddfc0868aa035cf260f05043db079318c70db13ab295b"
+    },
+    "6999c41cbae25bfa7b1d40731169b14e1b266c175a581f1c9c37e6877e17d407": {
+      "notes": {
+        "b1a62221de89fade34469d139174616e67f468f7483d1ca04f4e822177fee756": 0,
+        "82cd08c3dd6fc489d19303afb85fe3aa7bfe4bf6bc0dac92940ea82a8fcda78c": 0,
+        "6b1ff807886ef44f9759c3b4ff71cc58288b828158453de364bfac48d18a1cf2": 0,
+        "650e13f172305a356551c1ffcfbf12ae1cc1b573f9088763eea5f5ccdedbc61b": 3,
+        "e052bbb2f44d6cb38f9b6b0f0f793004693d136e9232a4963bc831daa39527a5": 0,
+        "3945711ed642a7d23d9f0f1ba0c1b0c42cea44875dc4038148ad20d3670ecbe0": 0,
+        "6724bb3bb02806b38d38bdf3d1082a80327e4bbe2c3f363b1c9594f48c473dad": 0,
+        "53f18c584ab58c5b3baa29a1580198c83ec4bb7a6179315e5f976d5f7e09b9da": 3
+      },
+      "preuve": "A Motor Toohead Endstop Pod Toolhead To Electronics Compartment Endstop Pod A Motor",
+      "a_examiner": true,
+      "query_hash": "54d1b03da95dbcf6c6bf6e5d3abb2765482176e9a8621e2a64b67f71faa0c073"
+    },
+    "2aa13ad07f7e1d06afaa431230d6a87709fc5976ed2aa9800cefac5f928be1eb": {
+      "notes": {
+        "6b6075076374411d365569fb98483f1f5a5b9b38d465c57b8960d958d36a9a73": 2,
+        "69aa8218dddb9a9a52126c65adb4c44d56c5ae2dc24aef9a3f79b74f9c2f3e74": 2,
+        "dd3472af4dcaf32448ddee6ce21cdd7166e8c372cdc580374ec738efc65a3895": 3,
+        "38aef1318280a7b1a6aad7d93e6d1711bf766957ab940f49fd316a0cbbf74a63": 0,
+        "3050c0f89193140bfd66f2d0f857566abceb87a4eba330395b1be8f37c17e4ef": 2,
+        "2af3d34b3a2ffeb14e176cb67ed5fd35ff183256e0492c5423775fb91377e375": 0,
+        "2e1d9596614d42f556652d1f6ded1c3150722ba1c6591263f27b9933e8bc0518": 0,
+        "4074339f5e2e38cd83b73182e17c4aef22ba42de9c5b2270c1dfe6de7df98cba": 2
+      },
+      "preuve": "M3 T-Nut Z AXIS - REAR 85 85 T-NUT ORIENTATION Insert the t-nuts as shown in the highlight. MGN9 Rail M3x8 SHCS CENTERED RAIL INSTALLATION GUIDE Use the MGN9 guides to position the",
+      "a_examiner": true,
+      "query_hash": "f17ff3ce19543565a0b5b67f38d2b9b7d3cb38040306363c06c9a5adeb2b601d"
+    },
+    "cf4bdefc0ebad24892ea36cc72b3e4a0808ea2c0f1378ffe218c832c3ff706d2": {
+      "notes": {
+        "dd3472af4dcaf32448ddee6ce21cdd7166e8c372cdc580374ec738efc65a3895": 2,
+        "2abb27cd311c49f4365748a08c7d9273acd1b75f5173339476eafcf598ab5c89": 1,
+        "37928b26b3471cdbe812cf41d3f5f5e41c63da9b0b1af26de4e0982a8762f40c": 1,
+        "52f60bdb79b19dbccea140c153f5a56d15c64b2fabcdad1c36b2d0ffdaa6c833": 1,
+        "1406555f1aef18c2d161159f266f7e37ae620aa10da054d241e57ababf4c76ba": 1,
+        "7d139b7ef723d31017a076b51d5c0b9fc35f0f1584fc2770fef93dc9c579d4fd": 1,
+        "5684ed009ae52d1efb25c52f81d43777e8f5cc61ad4f98ce16f4e9b5856da5e7": 1,
+        "03aac80d32ba06fcae3b77cadd43c4ac126350d39693d42287159060ac507aca": 0
+      },
+      "preuve": "",
+      "a_examiner": true,
+      "query_hash": "9f8868082c00e3c886e64a1b090c1517146f7f236a4358c0f34804c53d392367"
+    },
+    "68e38945fd58fe54e5460aa0b3b2cb912c96f2fc1bfe4d8b2325baefcff85bde": {
+      "notes": {
+        "7a7ef2b7530502cc3c5ac676cb0569a463406451daf0ddecef0ae3ee0f561a46": 2,
+        "4bac6463e4b4aeac4b9f3d52bfe6bb929ed72209d97bf8c7cd3dcfb1898a2d37": 1,
+        "bcd1f07d033ecdfc50aaa6968199275944c54f0823d40a6222aa7847ecec2043": 1,
+        "4a1c66d471dd77c90582823a1c9b7144279df59513f0f78116d05b6d6e815ca5": 2,
+        "01281bbee4cb652e10b637c2568175b9b257da8c694aaa4cfda515c6fe228630": 0,
+        "6f24a81d6c7ca40a424055eb502f4243695a0c2ead828f4be0cd6c2d535b5521": 0,
+        "5dc04ce8fc7afc16ab02da149c681810a9c7c77644d2bead8565a74bb5a12b45": 0,
+        "aa7edc4009f94060bfafe86346fcb845f9c205d2ddf052c09602a21f1d4a81f8": 0
+      },
+      "preuve": "Pay attention to the orientation of the cable exit.",
+      "a_examiner": true,
+      "query_hash": "9d178d73997864b158ab7ac2f4d51ab0270ae303c85aba56d316eae985c83b8c"
+    }
+  }
+}
