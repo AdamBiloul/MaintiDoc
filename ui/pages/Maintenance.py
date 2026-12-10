@@ -1,5 +1,9 @@
 """Page MCP de l’assistant MaintiDoc."""
 import asyncio
+import base64
+import os
+
+import httpx
 import hashlib
 from pathlib import Path
 import sys
@@ -18,9 +22,48 @@ token = st.sidebar.text_input("Jeton d’accès", type="password",
                               value=local.read_text().strip() if local.exists() else "")
 scope = hashlib.sha256(token.encode()).hexdigest()
 if st.session_state.get("maintenance_scope") != scope:
-    for key in ("inspection", "draft", "approval", "receipt", "observation"):
+    for key in ("inspection", "draft", "approval", "receipt", "observation", "investigation"):
         st.session_state.pop(key, None)
     st.session_state.maintenance_scope = scope
+with st.form("investigate"):
+    question = st.text_area("Question sur le banc MD-100", max_chars=2000)
+    image = st.file_uploader("Photo du panneau (facultatif)", type=["png", "jpg", "jpeg"])
+    prepare_ticket = st.checkbox("Proposer un ticket après consultation des tickets ouverts")
+    requested = st.form_submit_button("Analyser la demande et consulter l’historique")
+if requested:
+    for key in ("inspection", "investigation", "draft", "approval", "receipt"):
+        st.session_state.pop(key, None)
+    if len(question.strip()) < 3 or (image and image.size > 5 * 1024 * 1024):
+        st.error("Saisissez une question et utilisez une photo de 5 Mo maximum.")
+    else:
+        payload = {"question": question.strip(), "equipment_reference": "MD-100", "prepare_ticket": prepare_ticket}
+        if image:
+            payload["image_base64"] = base64.b64encode(image.getvalue()).decode()
+        try:
+            with st.spinner("Lecture du manuel et consultation du service MCP…"):
+                base = os.getenv("MAINTIDOC_API_URL", "http://127.0.0.1:8000")
+                response = httpx.post(f"{base}/maintenance/investigate", json=payload,
+                                      headers={"Authorization": f"Bearer {token}"}, timeout=600)
+                response.raise_for_status()
+                result = response.json()
+            st.session_state.investigation = result
+            st.session_state.inspection = result["history"], result["tickets"]
+            if result.get("draft"):
+                st.session_state.draft = result["draft"]
+        except httpx.HTTPError:
+            st.error("Analyse indisponible. Vérifiez que l’API MaintiDoc et ses services sont démarrés.")
+if "investigation" in st.session_state:
+    result = st.session_state.investigation
+    st.subheader("Réponse documentaire")
+    st.text(result["answer"]["answer"])
+    for citation in result["answer"]["citations"]:
+        st.text(f"{citation['document']} · page {citation['page']} · {citation['quote']}")
+    if result.get("observation"):
+        st.caption("Observation visuelle automatique à confirmer")
+        st.text(result["observation"])
+    for key in ("clarification", "message"):
+        if result.get(key):
+            st.info(result[key])
 if st.button("Consulter l’historique et les tickets ouverts"):
     try:
         st.session_state.inspection = asyncio.run(inspect_equipment(token, "MD-100"))

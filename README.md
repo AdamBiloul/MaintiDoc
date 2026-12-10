@@ -8,6 +8,8 @@
 .venv/bin/python -m streamlit run ui/pages/Maintenance.py --server.address 127.0.0.1 --server.port 8513
 ```
 
+**Parcours intégré avec LangGraph.** Avec l’API documentaire et Ollama démarrés, ouvrir la page Maintenance, saisir la question sur le MD-100 et joindre éventuellement une photo. Cocher la proposition de ticket, puis cliquer sur **Analyser la demande et consulter l’historique**. La réponse, les références et les interventions apparaissent sur la même page. Si des tickets sont déjà ouverts, le technicien les examine avant de préparer un brouillon. La création exige un clic distinct sur le contenu affiché. Le mode de consultation MCP seul reste disponible sur cette page.
+
 Le client démarre le serveur MCP local par stdio. Sur le banc fictif MD-100, consulter les interventions et les tickets ouverts, saisir une observation et préparer le brouillon. Le bouton **Approuver ce contenu et créer le ticket** autorise la création pour le technicien connecté, l’équipement, le titre et la description affichés. L’approbation expire après dix minutes. Une nouvelle tentative avec la même approbation renvoie le ticket déjà créé. Les tickets de démonstration sont conservés dans SQLite, sous `data/runtime/`.
 
 

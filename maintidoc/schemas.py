@@ -107,3 +107,9 @@ class MultimodalResult(StrictModel):
     pages: list[MatchedPage]
     figures_index_status: Literal["ready", "empty", "not_indexed"]
     notice: str = "Correspondances documentaires à vérifier. La ressemblance visuelle ne prouve pas la signification d'un symbole ou d'un voyant."
+
+
+class MaintenanceRequest(Question):
+    equipment_reference: Literal["MD-100"]
+    image_base64: str | None = Field(default=None, min_length=4, max_length=7 * 1024 * 1024)
+    prepare_ticket: bool = False

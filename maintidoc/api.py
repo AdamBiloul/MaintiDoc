@@ -10,6 +10,8 @@ from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from maintidoc.auth import authenticate
 from maintidoc.rag import RagEngine
 from maintidoc.schemas import Answer, Question, ImageQuestion, ImageAnswer, MultimodalQuestion, MultimodalResult
+from maintidoc.schemas import MaintenanceRequest
+from maintidoc.workflow import investigate
 from maintidoc.settings import Settings
 from maintidoc.vision import PhotoAssistant, InvalidImage, MAX_BODY_BYTES
 from maintidoc.multimodal import MultimodalExplorer, StaleFigureIndex
@@ -59,6 +61,20 @@ def create_app(settings=None, engine=None, photo=None, explorer=None):
             return schema.model_validate_json(bytes(body))
         except ValueError:
             raise HTTPException(422, "Question ou image encodée invalide.")
+
+    @app.post("/maintenance/investigate")
+    async def maintenance_request(request: Request, user=Depends(identity), credentials=Depends(bearer)):
+        if "technician" not in user.roles:
+            raise HTTPException(403, "Accès technicien requis.")
+        query = await bounded_json(request, MaintenanceRequest)
+        try:
+            return await investigate(query, user, credentials.credentials, app.state.engine, app.state.photo)
+        except InvalidImage as error:
+            raise HTTPException(400, str(error))
+        except StaleFigureIndex:
+            raise HTTPException(409, "Réindexation des figures nécessaire.")
+        except Exception:
+            raise HTTPException(503, "Parcours interrompu. Vérifiez les services documentaires et MCP.")
 
     @app.get("/documents")
     def documents(user=Depends(identity)):
