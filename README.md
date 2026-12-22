@@ -1,5 +1,7 @@
 # MaintiDoc — apprentissage progressif
 
+**Client Telegram** · [Lancer le bot de démonstration](docs/ETAPE_4_TELEGRAM.md).
+
 **Démonstration MCP.** Ouvrir la page **Maintenance** dans Streamlit ou la lancer seule depuis la racine du projet :
 
 ```sh

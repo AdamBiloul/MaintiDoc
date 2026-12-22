@@ -1,0 +1,2 @@
+-r requirements-app.txt
+python-telegram-bot>=22,<23
