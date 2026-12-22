@@ -15,21 +15,26 @@ sys.path.insert(0, str(ROOT))
 from maintidoc.maintenance import approve
 from maintidoc.mcp_client import inspect_equipment, submit
 
-st.title("Maintenance du banc MD-100")
-st.caption("Service MCP local · historique simulé et tickets de démonstration")
-local = ROOT / "data/runtime/demo-token.txt"
-token = st.sidebar.text_input("Jeton d’accès", type="password",
-                              value=local.read_text().strip() if local.exists() else "")
+token = st.session_state.access_token
 scope = hashlib.sha256(token.encode()).hexdigest()
 if st.session_state.get("maintenance_scope") != scope:
     for key in ("inspection", "draft", "approval", "receipt", "observation", "investigation"):
         st.session_state.pop(key, None)
     st.session_state.maintenance_scope = scope
-with st.form("investigate"):
-    question = st.text_area("Question sur le banc MD-100", max_chars=2000)
-    image = st.file_uploader("Photo du panneau (facultatif)", type=["png", "jpg", "jpeg"])
+work, log = st.columns([1.55, 1], gap="medium")
+with work, st.form("investigate"):
+    st.subheader("Analyse du banc")
+    question = st.text_area("Question sur le banc MD-100", placeholder="Décrivez le voyant ou le défaut observé…", max_chars=2000)
+    with st.expander("Joindre une photo", icon=":material/add_a_photo:"):
+        image = st.file_uploader("Photo du panneau (facultatif)", type=["png", "jpg", "jpeg"])
     prepare_ticket = st.checkbox("Proposer un ticket après consultation des tickets ouverts")
-    requested = st.form_submit_button("Analyser la demande et consulter l’historique")
+    requested = st.form_submit_button("Analyser et consulter l’historique", type="primary", use_container_width=True)
+with log, st.container(border=True, key="library"):
+    st.subheader("Journal du banc")
+    st.caption("Consultez les interventions et les tickets ouverts du MD-100 sans lancer d’analyse documentaire.")
+    inspect_only = st.button("Consulter le journal", icon=":material/history:", use_container_width=True)
+    st.divider()
+    st.caption("Un brouillon reste en attente jusqu’à votre approbation. Aucun ticket n’est créé pendant l’analyse.")
 if requested:
     for key in ("inspection", "investigation", "draft", "approval", "receipt"):
         st.session_state.pop(key, None)
@@ -64,7 +69,7 @@ if "investigation" in st.session_state:
     for key in ("clarification", "message"):
         if result.get(key):
             st.info(result[key])
-if st.button("Consulter l’historique et les tickets ouverts"):
+if inspect_only:
     try:
         st.session_state.inspection = asyncio.run(inspect_equipment(token, "MD-100"))
     except Exception:
@@ -76,7 +81,10 @@ if "inspection" not in st.session_state:
     st.stop()
 history, tickets = st.session_state.inspection
 st.subheader("Interventions précédentes")
-st.table(history)
+if history:
+    st.table(history)
+else:
+    st.caption("Aucune intervention enregistrée.")
 st.subheader("Tickets ouverts lors de la consultation")
 if tickets:
     st.table(tickets)
@@ -86,8 +94,11 @@ with st.form("prepare"):
     observation = st.text_area("Observation du technicien", max_chars=3000, key="observation")
     prepared = st.form_submit_button("Préparer le brouillon")
 if prepared and observation.strip():
+    description = observation.strip()
+    if history:
+        description += f"\nDernière intervention consultée : {history[0]['id']}"
     st.session_state.draft = {"equipment_id": "MD-100", "title": "Contrôle du panneau MD-100",
-                              "description": observation.strip() + "\nDernière intervention consultée : " + history[0]["id"]}
+                              "description": description}
     st.session_state.pop("approval", None)
     st.session_state.pop("receipt", None)
 if "draft" in st.session_state:

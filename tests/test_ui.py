@@ -18,6 +18,18 @@ def response(status, json=None, content=None):
 
 
 class InterfaceTests(unittest.TestCase):
+    def test_library_filters_only_accessible_titles_and_keeps_question(self):
+        docs = [{"id": "v0", "title": "Voron Zero", "family": "FDM", "pages": 253},
+                {"id": "banc", "title": "Banc MD-100", "family": "Démo", "pages": 2}]
+        with patch("httpx.get", return_value=response(200, json=docs)):
+            app = AppTest.from_file(str(APP)).run(timeout=15)
+            app.text_area[0].input("Comment régler le rail ?")
+            field = next(w for w in app.text_input if w.label == "Filtrer les manuels")
+            field.set_value("fdm").run()
+            self.assertFalse(app.exception)
+            self.assertIn("1 sur 2 documents accessibles", [c.value for c in app.caption])
+            self.assertEqual(app.text_area[0].value, "Comment régler le rail ?")
+
     def test_figure_explorer_renders_reference_and_authorized_preview(self):
         png = BytesIO()
         Image.new("RGB", (20, 20), "orange").save(png, format="PNG")

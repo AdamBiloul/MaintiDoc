@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 200" fill="none" stroke="#39617a" stroke-width="1.3" stroke-linejoin="round">
+ <defs>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 18V0H18" stroke="#c9d8e0" stroke-width=".8"/></pattern>
+  <g id="rail" fill="#e7f0f5"><path d="M0 0v130l7 3 6-3V0l-6-3Z"/><path d="M7 3v130M3 1v130M10 2v129" stroke-width=".8"/></g>
+  <g id="frame" fill="#eef5f8"><path fill-rule="evenodd" d="M95 40 201 0 327 38 220 83Z M117 40 201 9 304 39 220 73Z"/><path d="M95 40v9l125 44 107-46v-9L220 83Z"/><path d="M95 44 220 88 327 42M220 83v10M117 40l12 4 72-27 90 26 13-4M201 9v8" stroke-width=".8"/></g>
+ </defs>
+ <path fill="url(#grid)" stroke="none" d="M0 0h410v200H0z"/>
+ <g stroke="#7592a5" stroke-width=".8"><path d="M53 18v130m-9 0h44M44 18h44M49 22l8-8m-8 138 8-8M340 32h40m-40 131h40m-10 9V22m-4 14 8-8m-8 139 8-8"/><path stroke-dasharray="4 5" d="M0 108h410M205 0v200"/></g>
+ <g transform="translate(0 -21)">
+ <use href="#rail" x="195" y="8"/><use href="#frame" y="130"/>
+ <use href="#rail" x="96" y="46"/><use href="#rail" x="313" y="44"/>
+ <path fill="#d5e5eb" d="m119 140 82-32 100 30-82 35-100-33v6l100 34 82-36v-6"/><path d="M119 140l100 33 82-35m-82 35v7"/>
+ <path fill="#eef5f8" d="M107 69l93-35 118 36-99 42-112-35Z"/><path d="M107 69l112 35 99-42m-99 42v8m-65-60 115 36v7L154 60Z"/>
+ <g fill="#ff7338" stroke="#993e18"><path d="m168 62 19-7 22 7v25l-18 8-23-8Z"/><path d="m168 62 23 8 18-8m-18 8v25m-10-3 6 10 5-7"/><circle cx="179" cy="78" r="7" fill="#ffe3cc"/></g>
+ <path d="M185 56Q180 7 245 24t47 47" stroke-width="3"/>
+ <use href="#rail" x="214" y="85"/><use href="#frame"/>
+ <path fill="#ff7338" stroke="#993e18" d="M100 52l21 7v10l-21-7Zm208 1 15-6v12l-15 6Zm-91 41 14-6v12l-14 6Z"/>
+ <path stroke="#ed6328" stroke-dasharray="4 3" d="M187 103v45l51-21"/>
+ </g>
+</svg>

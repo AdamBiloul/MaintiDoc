@@ -1,0 +1,34 @@
+.stApp {background:#f5f7f9; color:#192f43; color-scheme:light}
+[data-testid=stHeader] {background:transparent; height:2.6rem}
+[data-testid=stToolbar] {visibility:hidden}
+.stMainBlockContainer {max-width:1280px; padding:3.3rem 4% 5rem}
+[data-testid=stSidebar] {background:#11293c; color:#fff}
+[data-testid=stSidebar] [data-testid=stSidebarUserContent] {padding:0 1.4rem}
+[data-testid=stSidebar] button,[data-testid=stSidebar] a {background:transparent; color:#edf5fa; border-color:#40576a}
+[data-testid=stSidebar] a {padding:.8rem; border-radius:7px}
+[data-testid=stSidebar] a:hover,[data-testid=stSidebar] a[aria-current=page],[data-testid=stSidebar] a[data-active=true] {background:#264359;box-shadow:inset 3px 0 #ff803e}
+[data-testid=stSidebar] hr {border-color:#354d60}
+[data-testid=stSidebar] [data-testid=stCaptionContainer] {color:#b2c6d5;line-height:1.6}
+.brand {display:flex;gap:12px;align-items:center;font-size:26px;font-weight:720;letter-spacing:-1px;margin:0 0 3rem}
+.brand i {background:#ff803e;width:32px;height:32px;clip-path:polygon(0 0,45% 22%,45% 100%,0 78%,0 0,55% 22%,100% 0,100% 78%,55% 100%,55% 22%)}
+.kicker {font:600 11px/1.5 monospace;letter-spacing:1.6px;text-transform:uppercase;color:#9db4c7}
+.hero {position:relative;isolation:isolate;overflow:hidden;padding:30px 32px;border:1px solid #d7e3e9;border-radius:14px;background:#eaf2f6;margin-bottom:8px}
+.hero:before {content:"";position:absolute;inset:0 0 0 auto;width:42%;background:url(data:image/svg+xml;base64,MACHINE_SVG) center right/auto 100% no-repeat;mask-image:linear-gradient(90deg,transparent,#000 28%);z-index:-1}
+.hero .kicker {color:#46627a;border-left:4px solid #f47332;padding-left:10px}
+.hero h1 {font-size:clamp(29px,3vw,42px);color:#11293c;letter-spacing:-1.5px;padding:13px 0 7px;line-height:1.12}
+.hero p {margin:0;color:#48647a;font-size:15px;max-width:61%}
+[data-testid=stForm],.st-key-library {border:1px solid #dde4eb!important;background:white;padding:23px!important;border-radius:13px!important;box-shadow:0 3px 8px #122e4305}
+.stMain h3 {font-size:1.23rem;letter-spacing:-.5px;padding:0;color:#172f43}
+.stMain [data-testid=stWidgetLabel] p {font-weight:550;color:#263f52}
+.stMain [data-baseweb=base-input],.stMain textarea,.stMain input {background:#f6f8fa;color:#172f43}
+.stMain [data-baseweb=input],.stMain [data-baseweb=textarea] {border:1px solid #dae2ea;border-radius:8px}
+.stMain [data-baseweb=input]:focus-within,.stMain [data-baseweb=textarea]:focus-within {border-color:#426d8d}
+.stMain button[kind*=primary] {background:#163c56;color:white;border:1px solid #163c56;min-height:45px}
+.stMain button[kind*=primary]:hover {background:#245875;border-color:#245875}
+.stMain [data-testid=stExpander] {background:#fff}
+.manual {display:flex;gap:12px;align-items:center;border-bottom:1px solid #edf0f3;padding:14px 0;font-size:14px;line-height:1.35}
+.manual b {font-weight:600;overflow-wrap:anywhere}
+.manual small {display:block;margin-top:5px;color:#576e82;font-size:12px}
+.manual span {color:#ad4217;background:#fff0e8;padding:11px 6px;border-radius:5px;font:700 11px monospace}
+@media(max-width:1050px){.hero:before {width:34%;background-position:40% center}.hero h1 {max-width:70%}}
+@media(max-width:760px){.hero{padding:22px}.hero:before{display:none}.hero p,.hero h1{max-width:100%}.stMainBlockContainer{padding:3.6rem 1rem}.st-key-library,[data-testid=stForm]{padding:16px!important}}
