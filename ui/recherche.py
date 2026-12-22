@@ -8,21 +8,24 @@ import streamlit as st
 
 base = os.getenv("MAINTIDOC_API_URL", "http://127.0.0.1:8000")
 token = st.session_state.access_token
-headers = {"Authorization": f"Bearer {token}"}
+headers = {"Authorization": f"Bearer {token}"} if token else {}
 try:
     response = httpx.get(f"{base}/documents", headers=headers, timeout=10)
     response.raise_for_status()
     documents = response.json()
 
-except httpx.HTTPError:
-    st.error("API indisponible ou session non autorisée. Vérifiez le démarrage et votre jeton.")
+except httpx.HTTPError as error:
+    if isinstance(error, httpx.HTTPStatusError) and error.response.status_code == 429:
+        st.error("Accès temporairement limité. Réessayez dans une minute.")
+    else:
+        st.error("API indisponible ou session non autorisée. Vérifiez le démarrage et votre jeton.")
     st.stop()
 
 workspace, library = st.columns([1.55, 1], gap="medium")
 with library, st.container(border=True, key="library"):
     st.subheader("Bibliothèque")
     term = st.text_input("Filtrer les manuels", placeholder="Titre, famille ou référence…",
-                         icon=":material/search:", label_visibility="collapsed").strip().casefold()
+                         key="manual_filter", icon=":material/search:", label_visibility="collapsed").strip().casefold()
     matches = [d for d in documents if term in " ".join(
         str(d.get(field, "")) for field in ("title", "family", "id")).casefold()]
     st.caption(f"{len(matches)} sur {len(documents)} documents accessibles")
@@ -40,11 +43,11 @@ with library, st.container(border=True, key="library"):
 with workspace, st.form("question_form"):
     st.subheader("Nouvelle recherche")
     question = st.text_area("Votre question", placeholder="Ex. Que signifie le voyant bleu SYNC sur le banc MD-100 ?",
-                            height=115, max_chars=2000)
-    explore_figures = st.checkbox("Rechercher des figures et des schémas")
+                            height=115, max_chars=2000, key="search_question")
+    explore_figures = st.checkbox("Rechercher des figures et des schémas", key="search_figures")
     with st.expander("Photo et référence de l’équipement", icon=":material/add_a_photo:"):
-        image = st.file_uploader("Photo · JPEG ou PNG, 5 Mo maximum", type=["jpg", "jpeg", "png"])
-        equipment = st.text_input("Référence exacte de l’équipement", max_chars=120,
+        image = st.file_uploader("Photo · JPEG ou PNG, 5 Mo maximum", type=["jpg", "jpeg", "png"], key="search_image")
+        equipment = st.text_input("Référence exacte de l’équipement", max_chars=120, key="search_equipment",
                                   help="Utilisée pour une recherche avec photo ou avec figures.")
     submitted = st.form_submit_button("Consulter les documents", icon=":material/search:",
                                       type="primary", use_container_width=True)
@@ -80,19 +83,20 @@ if submitted:
                 st.session_state.pop("references", None)
                 st.session_state["photo"] = result if image is not None else None
                 st.session_state["answer"] = result["documentary_answer"] if image is not None else result
-            st.session_state["answer_token"] = token
         except httpx.HTTPError as error:
             st.session_state.pop("answer", None)
             st.session_state.pop("photo", None)
             st.session_state.pop("references", None)
             status = error.response.status_code if isinstance(error, httpx.HTTPStatusError) else None
-            if status == 409:
+            if status == 429:
+                st.warning("Limite de recherche atteinte. Réessayez dans une minute.")
+            elif status == 409:
                 st.error("Les figures doivent être réindexées après la modification du corpus ou des modèles.")
             elif explore_figures:
                 st.error("La recherche des figures est indisponible. Vérifiez l'API, les modèles et l'index local.")
             else:
                 st.error("La réponse n'a pas pu être obtenue. Vérifiez l'API et Ollama.")
-if "answer" in st.session_state and st.session_state.get("answer_token") == token:
+if "answer" in st.session_state:
     answer = st.session_state["answer"]
     photo = st.session_state.get("photo")
     if photo:
@@ -125,7 +129,7 @@ if "answer" in st.session_state and st.session_state.get("answer_token") == toke
                 except httpx.HTTPError:
                     st.warning("PDF inaccessible ou modifié depuis l'indexation.")
 
-if "references" in st.session_state and st.session_state.get("answer_token") == token:
+if "references" in st.session_state:
     references = st.session_state["references"]
     st.subheader("Références à vérifier")
     st.caption(references["notice"])

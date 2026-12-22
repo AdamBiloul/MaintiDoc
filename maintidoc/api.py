@@ -8,6 +8,7 @@ from fastapi.responses import FileResponse
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 
 from maintidoc.auth import authenticate
+from maintidoc.security import RateLimit
 from maintidoc.rag import RagEngine
 from maintidoc.schemas import Answer, Question, ImageQuestion, ImageAnswer, MultimodalQuestion, MultimodalResult
 from maintidoc.schemas import MaintenanceRequest
@@ -38,25 +39,50 @@ def create_app(settings=None, engine=None, photo=None, explorer=None):
     app = FastAPI(title="MaintiDoc — V2 prototype", version="2.0.0", lifespan=lifespan)
     bearer = HTTPBearer(auto_error=False)
 
-    def identity(credentials: HTTPAuthorizationCredentials | None = Depends(bearer)):
+    failures = RateLimit(10)
+    analyses = RateLimit(20)
+
+    @app.middleware("http")
+    async def protect_response(request, call_next):
+        response = await call_next(request)
+        response.headers["Cache-Control"] = "no-store"
+        response.headers["X-Content-Type-Options"] = "nosniff"
+        response.headers["Referrer-Policy"] = "no-referrer"
+        return response
+
+    def enforce(limiter, key, *, record=True):
+        delay = limiter.retry_after(key, record=record)
+        if delay:
+            raise HTTPException(429, "Trop de requêtes. Réessayez plus tard.",
+                                headers={"Retry-After": str(delay)})
+
+    def identity(request: Request, credentials: HTTPAuthorizationCredentials | None = Depends(bearer)):
+        host = request.client.host if request.client else "local"
+        enforce(failures, host, record=False)
         try:
             user = authenticate(credentials.credentials if credentials else None, settings.root)
         except (OSError, ValueError, KeyError):
             raise HTTPException(503, "Identités non configurées.")
         if user is None:
+            enforce(failures, host)
+            logger.warning("Authentification refusée")
             raise HTTPException(401, "Authentification requise.", headers={"WWW-Authenticate": "Bearer"})
+        if request.method == "POST":
+            enforce(analyses, user.user_id)
         return user
 
     @app.get("/health")
     def health():
         return {"status": "ok", "version": "2.0.0"}
 
-    async def bounded_json(request, schema):
+    async def bounded_json(request, schema, limit=MAX_BODY_BYTES):
         body = bytearray()
         async for chunk in request.stream():
-            if len(body) + len(chunk) > MAX_BODY_BYTES:
-                raise HTTPException(413, "Requête supérieure à 8 Mo.")
+            if len(body) + len(chunk) > limit:
+                raise HTTPException(413, "Requête trop volumineuse.")
             body.extend(chunk)
+        if request.headers.get("content-type", "").split(";")[0].strip().lower() != "application/json":
+            raise HTTPException(415, "Contenu JSON requis.")
         try:
             return schema.model_validate_json(bytes(body))
         except ValueError:
@@ -91,10 +117,13 @@ def create_app(settings=None, engine=None, photo=None, explorer=None):
             raise HTTPException(409, "Document modifié : réindexation nécessaire.")
         return FileResponse(path, media_type="application/pdf", filename=path.name)
 
-    @app.post("/ask", response_model=Answer)
-    def ask(request: Question, user=Depends(identity)):
+    @app.post("/ask", response_model=Answer, openapi_extra={
+        "requestBody": {"required": True, "content": {"application/json": {"schema": Question.model_json_schema()}}}
+    })
+    async def ask(request: Request, user=Depends(identity)):
+        query = await bounded_json(request, Question, limit=32 * 1024)
         try:
-            return app.state.engine.ask(request.question, user)
+            return await run_in_threadpool(app.state.engine.ask, query.question, user)
         except httpx.HTTPError:
             raise HTTPException(503, "Modèle génératif indisponible. Vérifiez Ollama et le modèle local.")
         except (RuntimeError, OSError, TimeoutError):

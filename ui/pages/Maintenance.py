@@ -4,7 +4,6 @@ import base64
 import os
 
 import httpx
-import hashlib
 from pathlib import Path
 import sys
 
@@ -16,18 +15,16 @@ from maintidoc.maintenance import approve
 from maintidoc.mcp_client import inspect_equipment, submit
 
 token = st.session_state.access_token
-scope = hashlib.sha256(token.encode()).hexdigest()
-if st.session_state.get("maintenance_scope") != scope:
-    for key in ("inspection", "draft", "approval", "receipt", "observation", "investigation"):
-        st.session_state.pop(key, None)
-    st.session_state.maintenance_scope = scope
 work, log = st.columns([1.55, 1], gap="medium")
+if not token:
+    st.info("Renseignez le jeton technicien dans Session locale.")
+    st.stop()
 with work, st.form("investigate"):
     st.subheader("Analyse du banc")
-    question = st.text_area("Question sur le banc MD-100", placeholder="Décrivez le voyant ou le défaut observé…", max_chars=2000)
+    question = st.text_area("Question sur le banc MD-100", placeholder="Décrivez le voyant ou le défaut observé…", max_chars=2000, key="bank_question")
     with st.expander("Joindre une photo", icon=":material/add_a_photo:"):
-        image = st.file_uploader("Photo du panneau (facultatif)", type=["png", "jpg", "jpeg"])
-    prepare_ticket = st.checkbox("Proposer un ticket après consultation des tickets ouverts")
+        image = st.file_uploader("Photo du panneau (facultatif)", type=["png", "jpg", "jpeg"], key="bank_image")
+    prepare_ticket = st.checkbox("Proposer un ticket après consultation des tickets ouverts", key="prepare_ticket")
     requested = st.form_submit_button("Analyser et consulter l’historique", type="primary", use_container_width=True)
 with log, st.container(border=True, key="library"):
     st.subheader("Journal du banc")
@@ -55,8 +52,11 @@ if requested:
             st.session_state.inspection = result["history"], result["tickets"]
             if result.get("draft"):
                 st.session_state.draft = result["draft"]
-        except httpx.HTTPError:
-            st.error("Analyse indisponible. Vérifiez que l’API MaintiDoc et ses services sont démarrés.")
+        except httpx.HTTPError as error:
+            if isinstance(error, httpx.HTTPStatusError) and error.response.status_code == 429:
+                st.warning("Limite de requêtes atteinte. Réessayez dans une minute.")
+            else:
+                st.error("Analyse indisponible. Vérifiez votre session et les services MaintiDoc.")
 if "investigation" in st.session_state:
     result = st.session_state.investigation
     st.subheader("Réponse documentaire")

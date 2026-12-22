@@ -18,6 +18,19 @@ def response(status, json=None, content=None):
 
 
 class InterfaceTests(unittest.TestCase):
+    def test_session_change_removes_previous_results(self):
+        with patch("httpx.get", return_value=response(200, json=[])):
+            app = AppTest.from_file(str(APP)).run(timeout=15)
+            self.assertEqual(app.sidebar.text_input[0].value, "")
+            app.session_state["draft"] = {"title": "Brouillon privé"}
+            app.session_state["answer"] = {"answer": "Réponse privée"}
+            app.session_state["references"] = {"notice": "Extrait privé"}
+            app.sidebar.text_input[0].input("another-session").run()
+            self.assertFalse(app.exception)
+            self.assertNotIn("draft", app.session_state)
+            self.assertNotIn("answer", app.session_state)
+            self.assertNotIn("references", app.session_state)
+
     def test_library_filters_only_accessible_titles_and_keeps_question(self):
         docs = [{"id": "v0", "title": "Voron Zero", "family": "FDM", "pages": 253},
                 {"id": "banc", "title": "Banc MD-100", "family": "Démo", "pages": 2}]
@@ -82,7 +95,6 @@ class InterfaceTests(unittest.TestCase):
     def test_photo_observation_and_clarification_are_distinct_from_document_answer(self):
         with patch("httpx.get", return_value=response(200, json=[{"id": "roadmap"}])):
             app = AppTest.from_file(str(APP)).run(timeout=30)
-            app.session_state["answer_token"] = app.sidebar.text_input[0].value
             app.session_state["answer"] = {"status": "abstained", "answer": "Pas de preuve documentaire.", "notice": "Démonstration", "citations": []}
             app.session_state["photo"] = {"observation": "An orange circle on a panel.",
                                           "clarification": "Indiquez la référence exacte de l'équipement.",

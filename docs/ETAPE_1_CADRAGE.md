@@ -69,9 +69,9 @@ partir de l'identité et s'applique **avant** la sélection des passages et la g
 L'accès aux PDF est contrôlé séparément. Il n'existe aucun endpoint d'administration
 des droits ni de création de ticket dans V1.
 
-Le jeton prérempli dans Streamlit est une commodité de démonstration locale.
+Le lanceur local active une session de démonstration côté serveur. Voir le [bilan de sécurité](SECURITE.md).
 Ce système n'est pas un fournisseur d'identité de production : SSO, HTTPS,
-rotation des secrets et limitations d'usage seront traités à l'étape 4.
+rotation des secrets et quotas distribués seront traités à l'étape 4.
 Les trois services écoutent exclusivement sur `127.0.0.1`.
 
 ## Génération et abstention

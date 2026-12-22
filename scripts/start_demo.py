@@ -7,11 +7,13 @@ import urllib.request
 
 root = Path(__file__).resolve().parents[1]
 runtime = root / "data/runtime"
-runtime.mkdir(parents=True, exist_ok=True)
+runtime.mkdir(parents=True, exist_ok=True, mode=0o700)
+if os.name == "posix":
+    runtime.chmod(0o700)
 if not (root / "data/index_v1.json").exists() or not (root / "config/users.local.json").exists():
     raise SystemExit("Exécutez d'abord scripts/setup_demo.py puis python -m maintidoc.ingest.")
 for name, url, command in [
-    ("api", "http://127.0.0.1:8000/health", [sys.executable, "-m", "uvicorn", "maintidoc.api:app", "--host", "127.0.0.1", "--port", "8000", "--workers", "1"]),
+    ("api", "http://127.0.0.1:8000/health", [sys.executable, "-m", "uvicorn", "maintidoc.api:app", "--host", "127.0.0.1", "--port", "8000", "--workers", "1", "--no-proxy-headers"]),
     ("ui", "http://127.0.0.1:8501/_stcore/health", [sys.executable, "-m", "streamlit", "run", "ui/streamlit_app.py", "--server.address", "127.0.0.1", "--server.port", "8501", "--server.headless", "true", "--browser.gatherUsageStats", "false"]),
 ]:
     try:
@@ -19,7 +21,10 @@ for name, url, command in [
             print(f"{name} répond déjà ; processus conservé.")
     except OSError:
         with (runtime / f"{name}.out.log").open("a") as out, (runtime / f"{name}.err.log").open("a") as err:
-            process = subprocess.Popen(command, cwd=root, stdout=out, stderr=err,
+            environment = os.environ.copy()
+            if name == "ui":
+                environment["MAINTIDOC_LOCAL_DEMO"] = "1"
+            process = subprocess.Popen(command, cwd=root, stdout=out, stderr=err, env=environment,
                                        creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
         (runtime / f"{name}.pid").write_text(str(process.pid), encoding="ascii")
         print(f"{name} lancé (PID {process.pid}).")

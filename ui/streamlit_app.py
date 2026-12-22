@@ -1,5 +1,6 @@
 """Navigation commune aux postes de consultation et de maintenance."""
 import base64
+import os
 from pathlib import Path
 
 import streamlit as st
@@ -19,9 +20,24 @@ with st.sidebar:
     st.divider()
     with st.popover("Session locale", icon=":material/account_circle:", use_container_width=True):
         local = UI.parent / "data/runtime/demo-token.txt"
-        st.text_input("Jeton d’accès", type="password", key="access_token",
-                      value=local.read_text().strip() if local.exists() else "")
-        st.caption("Le jeton prérempli est réservé à la démonstration locale.")
+        demo = (os.getenv("MAINTIDOC_LOCAL_DEMO") == "1"
+                and st.get_option("server.address") == "127.0.0.1"
+                and os.getenv("MAINTIDOC_API_URL", "http://127.0.0.1:8000") == "http://127.0.0.1:8000"
+                and local.is_file() and not local.is_symlink())
+        entered = st.text_input("Jeton d’accès", type="password", key="manual_token")
+        if entered and (not entered.isascii() or not entered.isprintable() or " " in entered):
+            st.error("Format de jeton invalide.")
+            st.stop()
+        if demo:
+            st.caption("Démonstration locale · laisser vide pour utiliser le compte de démonstration.")
+        token = entered or (local.read_text().strip() if demo else "")
+        if st.session_state.get("access_token") != token:
+            for key in ("answer", "photo", "references", "answer_token", "inspection", "draft",
+                        "approval", "receipt", "observation", "investigation", "search_question",
+                        "search_image", "search_equipment", "search_figures", "bank_question",
+                        "bank_image", "prepare_ticket", "manual_filter"):
+                st.session_state.pop(key, None)
+        st.session_state.access_token = token
     st.caption("Aucun équipement n’est piloté. Toute création de ticket nécessite une approbation humaine.")
 
 if current.url_path == maintenance.url_path:

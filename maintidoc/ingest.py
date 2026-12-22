@@ -4,7 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 
-import pymupdf
+from maintidoc.pdf_guard import checked_pdf, MAX_PDF_BYTES
 from qdrant_client import QdrantClient
 
 from maintidoc.embeddings import BGE
@@ -28,13 +28,14 @@ def ingest(root=ROOT, manifest=None, ocr=False):
         path = (root / entry["path"]).resolve()
         if not path.is_relative_to((root / "data/raw").resolve()) or path.suffix.lower() != ".pdf":
             raise ValueError("Les documents doivent être des PDF placés dans data/raw.")
-        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        if path.stat().st_size > MAX_PDF_BYTES:
+            raise ValueError("Le PDF dépasse 100 Mo.")
+        raw = path.read_bytes()
+        digest = hashlib.sha256(raw).hexdigest()
         if entry.get("sha256") and entry["sha256"] != digest:
             raise ValueError(f"PDF différent de la version du manifeste : {identifier}")
         pages = []
-        with pymupdf.open(path) as pdf:
-            if pdf.needs_pass:
-                raise ValueError(f"PDF protégé : {identifier}")
+        with checked_pdf(raw) as pdf:
             for number, page in enumerate(pdf, 1):
                 text = page.get_text().strip()
                 if not text and ocr:

@@ -19,6 +19,10 @@ def technician(root, credential, equipment_id):
 def database(root):
     path = root / "data/runtime/maintenance.sqlite3"
     path.parent.mkdir(exist_ok=True, parents=True)
+    if path.is_symlink():
+        raise PermissionError("Chemin du registre invalide.")
+    if not path.exists():
+        path.touch(mode=0o600, exist_ok=True)
     with closing(sqlite3.connect(path, timeout=10)) as db, db:
         db.row_factory = sqlite3.Row
         db.execute("""CREATE TABLE IF NOT EXISTS approvals(
@@ -27,7 +31,16 @@ def database(root):
         db.execute("""CREATE TABLE IF NOT EXISTS tickets(
             id INTEGER PRIMARY KEY, approval TEXT NOT NULL UNIQUE REFERENCES approvals(digest),
             created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)""")
+        db.execute("""CREATE TABLE IF NOT EXISTS security_events(
+            id INTEGER PRIMARY KEY, event TEXT NOT NULL, actor TEXT NOT NULL,
+            equipment TEXT NOT NULL, ticket_id INTEGER,
+            recorded_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)""")
         yield db
+
+
+def audit(db, event, actor, equipment, ticket_id=None):
+    db.execute("INSERT INTO security_events(event,actor,equipment,ticket_id) VALUES (?,?,?,?)",
+               (event, actor, equipment, ticket_id))
 
 
 def approve(root, credential, equipment_id, title, description):
@@ -40,6 +53,7 @@ def approve(root, credential, equipment_id, title, description):
     with database(root) as db:
         db.execute("INSERT INTO approvals VALUES (?,?,?,?,?,?)",
                    (digest, owner, equipment_id, title, description, int(time.time()) + 600))
+        audit(db, "approval_granted", owner, equipment_id)
     return secret
 
 
@@ -59,6 +73,7 @@ def create(root, credential, equipment_id, title, description, approval_token):
         if row["expires"] <= time.time():
             raise PermissionError("Validation expirée.")
         ticket = db.execute("INSERT INTO tickets(approval) VALUES (?)", (digest,))
+        audit(db, "ticket_created", owner, equipment_id, ticket.lastrowid)
         return {"id": ticket.lastrowid, "status": "ouvert"}
 
 

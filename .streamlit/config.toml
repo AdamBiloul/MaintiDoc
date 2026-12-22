@@ -4,3 +4,11 @@ primaryColor = "#205477"
 backgroundColor = "#ffffff"
 secondaryBackgroundColor = "#eef3f7"
 textColor = "#192f43"
+
+[server]
+maxUploadSize = 100
+enableXsrfProtection = true
+enableCORS = true
+
+[client]
+showErrorDetails = "none"

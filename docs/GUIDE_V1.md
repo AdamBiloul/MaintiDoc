@@ -63,7 +63,7 @@ Les journaux et PID sont dans `data/runtime/`, sans journalisation applicative d
 questions, passages ou jetons. `/health` indique que l'API fonctionne, pas que chaque
 réponse ou le modèle génératif sont disponibles.
 
-Dans Streamlit, la session de démonstration locale est préremplie. Posez par exemple :
+Avec le lanceur local, Streamlit utilise le jeton de démonstration côté serveur. En lancement manuel, saisissez votre jeton dans **Session locale**. Posez par exemple :
 « Quels contrôles sont prévus avant la création d'un ticket ? ». Vérifiez les citations
 en téléchargeant le PDF depuis la réponse et en allant à la page indiquée.
 Une question sur une pompe ne peut pas être résolue tant que son manuel n'est pas indexé.
@@ -101,5 +101,5 @@ Ces résultats de démonstration ne remplacent pas une évaluation sur des manue
 - `MAINTIDOC_LLM` : modèle génératif (défaut `qwen2.5:1.5b`).
 - `MAINTIDOC_API_URL` : adresse API utilisée par Streamlit.
 
-Ne publiez pas la démonstration sur Internet avec ses identités locales et son jeton prérempli.
+Ne publiez pas la démonstration sur Internet avec ses identités locales et son accès automatique.
 Le client pose des questions textuelles ; photographies et fine-tuning appartiennent à V2.
