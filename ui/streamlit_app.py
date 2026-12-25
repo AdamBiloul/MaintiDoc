@@ -15,8 +15,12 @@ css = (UI / "atelier.css").read_text(encoding="utf-8").replace("MACHINE_SVG", dr
 st.html(f"<style>{css}</style>")
 with st.sidebar:
     st.html('<div class="brand"><i></i>MaintiDoc</div><div class="kicker">Espace technicien</div>')
-    st.page_link(search)
-    st.page_link(maintenance)
+    for page in (search, maintenance):
+        if current.url_path == page.url_path:
+            with st.container(key="nav_active"):
+                st.page_link(page)
+        else:
+            st.page_link(page)
     st.divider()
     with st.popover("Session locale", icon=":material/account_circle:", use_container_width=True):
         local = UI.parent / "data/runtime/demo-token.txt"

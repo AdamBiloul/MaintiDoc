@@ -5,10 +5,26 @@
 [data-testid=stSidebar] {background:#11293c; color:#fff}
 [data-testid=stSidebar] [data-testid=stSidebarUserContent] {padding:0 1.4rem}
 [data-testid=stSidebar] button,[data-testid=stSidebar] a {background:transparent; color:#edf5fa; border-color:#40576a}
-[data-testid=stSidebar] a {padding:.8rem; border-radius:7px}
-[data-testid=stSidebar] a:hover,[data-testid=stSidebar] a[aria-current=page],[data-testid=stSidebar] a[data-active=true] {background:#264359;box-shadow:inset 3px 0 #ff803e}
-[data-testid=stSidebar] hr {border-color:#354d60}
-[data-testid=stSidebar] [data-testid=stCaptionContainer] {color:#b2c6d5;line-height:1.6}
+[data-testid=stSidebar] [data-testid=stPageLink-NavLink] {
+    padding:.8rem;
+    border-radius:7px;
+    color:#edf5fa;
+}
+[data-testid=stSidebar] [data-testid=stPageLink-NavLink] * {color:inherit !important}
+[data-testid=stSidebar] [data-testid=stPageLink-NavLink]:is(:hover,:focus-visible) {
+    background:#203e54;
+    color:#fff;
+}
+[data-testid=stSidebar] .st-key-nav_active [data-testid=stPageLink-NavLink] {
+    background:#264359;
+    color:#fff;
+    box-shadow:inset 3px 0 #ff803e;
+}
+[data-testid=stSidebar] .st-key-nav_active [data-testid=stPageLink-NavLink] [data-testid=stIconMaterial] {
+    color:#ff995f !important;
+}
+[data-testid=stSidebar] hr {border-color:#405b70}
+[data-testid=stSidebar] [data-testid=stCaptionContainer] p:not([data-testid=stPopover] *) {color:#bfd2df;line-height:1.6}
 .brand {display:flex;gap:12px;align-items:center;font-size:26px;font-weight:720;letter-spacing:-1px;margin:0 0 3rem}
 .brand i {background:#ff803e;width:32px;height:32px;clip-path:polygon(0 0,45% 22%,45% 100%,0 78%,0 0,55% 22%,100% 0,100% 78%,55% 100%,55% 22%)}
 .kicker {font:600 11px/1.5 monospace;letter-spacing:1.6px;text-transform:uppercase;color:#9db4c7}
