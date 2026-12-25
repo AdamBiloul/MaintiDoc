@@ -1,6 +1,7 @@
 """Recette locale réutilisable : tests et preuves disponibles, sans entraîner un modèle."""
 from datetime import datetime, timezone
 import io
+import os
 import hashlib
 import json
 from pathlib import Path
@@ -41,7 +42,8 @@ def main():
     try:
         with urllib.request.urlopen("http://127.0.0.1:8000/health", timeout=5) as response:
             checks["api_v2_running"] = json.load(response).get("version") == "2.0.0"
-        with urllib.request.urlopen("http://127.0.0.1:8501/_stcore/health", timeout=5) as response:
+        ui_port = int(os.getenv("MAINTIDOC_UI_PORT", "8501"))
+        with urllib.request.urlopen(f"http://127.0.0.1:{ui_port}/_stcore/health", timeout=5) as response:
             checks["ui_running"] = response.status == 200
     except OSError:
         checks["services_reachable"] = False

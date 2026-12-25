@@ -36,15 +36,34 @@ class AnnotationWorkflowTests(unittest.TestCase):
             ui.text_input[0].set_value("Relecteur test").run()
             ui.button[0].click().run()
             self.assertTrue(ui.error)
+            ui.radio[1].set_value(3).run()
+            ui = AppTest.from_file(str(app)).run()
+            ui.text_input[0].set_value("Autre relecteur").run()
+            self.assertIsNone(ui.radio[1].value)
+            ui.text_input[0].set_value("Relecteur test").run()
+            self.assertEqual(ui.radio[1].value, 3)
+            self.assertIn("0 questions validées", ui.caption[0].value)
             for i, radio in enumerate(ui.radio):
                 radio.set_value(3 if i == 1 else 0)
             ui.button[0].click().run()
             self.assertFalse(ui.exception)
             with sqlite3.connect(data / "revues.sqlite3") as db:
+                self.assertEqual(db.execute("SELECT COUNT(*) FROM review_drafts").fetchone()[0], 0)
                 status, body = db.execute("SELECT status,payload FROM reviews").fetchone()
             self.assertEqual(status, "validée")
             self.assertEqual(json.loads(body)["gold"]["1"], 3)
             self.assertTrue(json.loads(body)["review"]["verified"])
+
+            query["query"] = "Question révisée ?"
+            (data / "voron_a_relire.json").write_text(json.dumps({"collection": "test", "queries": [query]}))
+            ui = AppTest.from_file(str(app)).run()
+            self.assertFalse(ui.exception)
+            self.assertIn("0 questions validées", ui.caption[0].value)
+            self.assertIn("Nouvelle lecture", ui.warning[0].value)
+            (folder / "manuel.pdf").unlink()
+            ui.run()
+            self.assertFalse(ui.exception)
+            self.assertIn("Manuel introuvable", ui.error[0].value)
 
 
     def test_unconfirmed_proposals_do_not_count_as_verified(self):

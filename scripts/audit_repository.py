@@ -11,10 +11,17 @@ local_token = token_path.read_bytes().strip() if token_path.exists() else b""
 forbidden = (".models/", ".venv/", ".tools/", "data/runtime/", "data/qdrant", "data/figures_v2/")
 patterns = [rb"gh[pousr]_[A-Za-z0-9_]{30,}", rb"github_pat_[A-Za-z0-9_]{30,}",
             rb"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----"]
+# Seuls les exemples et le lot Voron distribués avec le projet sont publiables.
+public_examples = {
+    "examples/manuel_md100_activite.pdf",
+    "data/adaptation/voron_a_relire.json",
+    "data/adaptation/voron_suggestions.json",
+    "data/adaptation/voron_revue_ia.csv",
+}
 issues, size = [], 0
 for name in paths:
     path = ROOT / name
-    if (name.startswith(forbidden) or name in {"config/users.local.json", "config/corpus.json"}
+    if name not in public_examples and (name.startswith(forbidden) or name in {"config/users.local.json", "config/corpus.json"}
             or (name.startswith("data/") and not name.endswith("/.gitkeep"))
             or path.suffix.lower() in {".pdf", ".bin", ".safetensors", ".pem", ".key"}
             or path.name == ".env" or path.name.startswith(".env.") and path.name != ".env.example"):

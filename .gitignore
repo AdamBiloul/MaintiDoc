@@ -32,3 +32,5 @@ data/index_figures_v2.json
 data/index_figures_v2.tmp
 data/adaptation/*
 !data/adaptation/.gitkeep
+
+!data/adaptation/voron_revue_ia.csv

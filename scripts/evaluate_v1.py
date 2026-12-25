@@ -1,6 +1,7 @@
 """Vérification réelle de l'API, de BGE-M3 et du modèle Ollama installé."""
 import json
 import argparse
+import os
 from pathlib import Path
 import time
 
@@ -18,8 +19,17 @@ cases = [
 ]
 results = []
 parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--md100", action="store_true", help="Tester le manuel de démonstration MD-100")
 parser.add_argument("--max-cases", type=int, default=4)
 args = parser.parse_args()
+if args.md100:
+    cases = [
+        ("Sur le MD-100, que signifie le voyant bleu SYNC ?", "answered", [2, 3], ["synchronisation"]),
+        ("Où se trouve la référence du banc MD-100 ?", "answered", [1], ["latérale droite"]),
+        ("Quelle est la capitale de l'Australie ?", "abstained", [], []),
+    ]
+if args.max_cases < 1:
+    parser.error("--max-cases doit être positif")
 with httpx.Client(timeout=240) as client:
     for question, expected, pages, evidence in cases[:args.max_cases]:
         started = time.perf_counter()
@@ -39,8 +49,10 @@ with httpx.Client(timeout=240) as client:
         print(f"{answer['status']} ; vérification : {valid} ; {results[-1]['seconds']} s", flush=True)
         (root / "data/evaluation/v1_live_progress.json").write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
     denied = client.post(f"{base}/ask", json={"question": "Question sans identité"}).status_code
-report = {"corpus": "Feuille de route uniquement", "model": "qwen2.5:1.5b", "results": results,
+report = {"corpus": "MD-100" if args.md100 else "Feuille de route uniquement",
+          "model": os.getenv("MAINTIDOC_LLM", "qwen2.5:1.5b"), "results": results,
           "unauthenticated_status": denied, "all_passed": all(r["passed"] for r in results) and denied == 401}
-(root / "data/evaluation/v1_live.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+destination = "v1_live.json" if len(results) == len(cases) else "v1_live_partial.json"
+(root / "data/evaluation" / destination).write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 if not report["all_passed"]:
-    raise SystemExit("Certaines vérifications ont échoué : consultez data/evaluation/v1_live.json.")
+    raise SystemExit(f"Certaines vérifications ont échoué : consultez data/evaluation/{destination}.")

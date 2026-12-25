@@ -4,13 +4,15 @@ import hashlib
 import json
 from pathlib import Path
 import sqlite3
+import sys
 
 import pymupdf
 import streamlit as st
 
-from maintidoc.adaptation import fingerprint
-
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from maintidoc.adaptation import fingerprint
+from maintidoc.voron_review import read_review, reviewed_pairs
 DATA = ROOT / "data/adaptation"
 
 
@@ -33,6 +35,38 @@ if not lot.exists():
     st.stop()
 dataset = json.loads(lot.read_text())
 queries = dataset["queries"]
+review_file = DATA / "voron_revue_ia.csv"
+if review_file.exists():
+    try:
+        decisions = read_review(dataset, review_file)
+    except (ValueError, KeyError, TypeError) as exc:
+        st.warning(f"Revue IA indisponible · {exc}")
+    else:
+        retained = [i for i, q in enumerate(queries) if decisions[q["id"]]["notes"]]
+        excluded = [i for i, q in enumerate(queries) if decisions[q["id"]]["motif_rejet"]]
+        st.info(f"Revue IA · {len(retained)} questions retenues · {len(excluded)} écartées. "
+                "Les validations humaines sont comptées séparément.")
+        with st.expander("Consulter les corrections et les motifs de rejet"):
+            choice = st.selectbox("Décision de l’IA", ["Retenues", "Écartées"])
+            indices = retained if choice == "Retenues" else excluded
+            if indices:
+                number = st.selectbox("Question du lot original", indices, format_func=lambda i: str(i + 1))
+                item = queries[number]
+                decision = decisions[item["id"]]
+                st.caption(item["query"])
+                if decision["motif_rejet"]:
+                    st.write(decision["motif_rejet"])
+                else:
+                    st.write(decision["question"])
+                    source = item["candidates"][decision["notes"].index("3")]["source"]
+                    st.caption(f"{Path(source['path']).name} · page {source['page']}")
+                    st.text(decision["extrait"])
+                    st.write("Notes proposées dans l’ordre des passages", list(map(int, decision["notes"])))
+            pairs = list(reviewed_pairs(dataset, decisions))
+            st.download_button(f"Exporter les {len(pairs)} paires annotées par IA",
+                               json.dumps(pairs, ensure_ascii=False, indent=2),
+                               file_name="voron_paires_ia.json", mime="application/json")
+        st.subheader("Relecture humaine du lot original")
 suggestions_file = DATA / "voron_suggestions.json"
 suggestions = {}
 if suggestions_file.exists():
@@ -42,8 +76,19 @@ if suggestions_file.exists():
 with sqlite3.connect(DATA / "revues.sqlite3") as db:
     db.execute("""CREATE TABLE IF NOT EXISTS reviews (
         collection TEXT, id TEXT, status TEXT, payload TEXT, PRIMARY KEY(collection,id))""")
+    db.execute("""CREATE TABLE IF NOT EXISTS review_drafts (
+        collection TEXT, query_hash TEXT, reviewer TEXT, payload TEXT,
+        PRIMARY KEY(collection, query_hash, reviewer))""")
     saved = {key: (status, json.loads(body)) for key, status, body in db.execute(
         "SELECT id,status,payload FROM reviews WHERE collection=?", (dataset["collection"],))}
+# Une même référence peut être réutilisée après une nouvelle extraction.
+for query in queries:
+    previous = saved.get(query["id"])
+    if previous:
+        reviewed = previous[1]
+        if any(reviewed.get(key) != query.get(key) for key in ("query", "candidates", "split", "group")):
+            del saved[query["id"]]
+            st.warning(f"Question {query['id']} modifiée depuis la dernière revue. Nouvelle lecture requise.")
 verified = [saved[q["id"]][1] for q in queries if saved.get(q["id"], ("",))[0] == "validée"]
 verified_pairs = sum(len(q["candidates"]) for q in verified)
 rejected = sum(saved.get(q["id"], ("",))[0] == "écartée" for q in queries)
@@ -80,12 +125,42 @@ index = st.selectbox("Question à examiner", visible, format_func=lambda i:
                      f"{i+1} · {queries[i]['group']} · {saved.get(queries[i]['id'], ('à relire',))[0]}")
 original = queries[index]
 status, q = saved.get(original["id"], ("à relire", original))
+draft_key = (dataset["collection"], fingerprint(original), reviewer.strip())
+draft = {}
+if reviewer.strip() and status == "à relire":
+    with sqlite3.connect(DATA / "revues.sqlite3") as db:
+        row = db.execute("SELECT payload FROM review_drafts WHERE collection=? AND query_hash=? AND reviewer=?",
+                         draft_key).fetchone()
+        if row:
+            draft = json.loads(row[0])
+
+
+def save_grade(cid, widget_key):
+    # Seules les modifications explicites sont enregistrées comme brouillon.
+    with sqlite3.connect(DATA / "revues.sqlite3") as db:
+        db.execute("BEGIN IMMEDIATE")
+        row = db.execute("SELECT payload FROM review_drafts WHERE collection=? AND query_hash=? AND reviewer=?",
+                         draft_key).fetchone()
+        grades = json.loads(row[0]) if row else {}
+        grades[cid] = st.session_state[widget_key]
+        db.execute("INSERT OR REPLACE INTO review_drafts VALUES (?,?,?,?)",
+                   (*draft_key, json.dumps(grades)))
+
+
 st.subheader(q["query"])
+if status == "à relire":
+    if reviewer.strip():
+        st.caption(f"Brouillon local · {len(draft)} notes saisies sur 8. Seule la validation compte pour l’entraînement.")
+    else:
+        st.caption("Renseigne ton nom avant de noter pour retrouver tes corrections après fermeture.")
 st.caption("0 · hors sujet　 1 · indice utile　 2 · réponse partielle　 3 · réponse complète")
 page_index = st.selectbox("Afficher la page source du candidat", range(8),
                           format_func=lambda i: f"{i+1} · page {q['candidates'][i]['source']['page']}")
 source = q["candidates"][page_index]["source"]
 path = ROOT / source["path"]
+if not path.is_file():
+    st.error(f"Manuel introuvable : {source['path']}. Installez les PDF Voron avant la validation.")
+    st.stop()
 stat = path.stat()
 if file_digest(path, stat.st_mtime_ns, stat.st_size) != source["sha256"]:
     st.error("Le PDF local diffère de la version indexée. Vérifiez la provenance du document.")
@@ -107,8 +182,11 @@ for i, candidate in enumerate(q["candidates"], 1):
     st.text(candidate["text"])
     cid = candidate["id"]
     initial_grade = suggestion["notes"][cid] if use_proposals else q["gold"][cid]
+    widget_key = f"{fingerprint(draft_key)}:{cid}:{use_proposals}:{status}"
+    autosave = bool(reviewer.strip()) and status == "à relire"
     labels[cid] = st.radio("Pertinence", [0, 1, 2, 3], horizontal=True,
-                           index=initial_grade, key=f"{q['id']}:{cid}:{use_proposals}")
+                           index=draft.get(cid, initial_grade), key=widget_key,
+                           on_change=save_grade if autosave else None, args=(cid, widget_key))
 approve = st.button("Valider les huit notes")
 reject = st.button("Écarter cette question")
 if approve or reject:
@@ -122,6 +200,7 @@ if approve or reject:
         entry = dict(q, gold=labels, review={"verified": approve, "reviewer": reviewer.strip(),
                                              "reviewed_at": datetime.now(timezone.utc).isoformat()})
         with sqlite3.connect(DATA / "revues.sqlite3") as db:
+            db.execute("DELETE FROM review_drafts WHERE collection=? AND query_hash=? AND reviewer=?", draft_key)
             db.execute("INSERT OR REPLACE INTO reviews VALUES (?,?,?,?)",
                        (dataset["collection"], q["id"], "validée" if approve else "écartée",
                         json.dumps(entry, ensure_ascii=False)))

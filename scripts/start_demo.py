@@ -12,9 +12,10 @@ if os.name == "posix":
     runtime.chmod(0o700)
 if not (root / "data/index_v1.json").exists() or not (root / "config/users.local.json").exists():
     raise SystemExit("Exécutez d'abord scripts/setup_demo.py puis python -m maintidoc.ingest.")
+ui_port = int(os.getenv("MAINTIDOC_UI_PORT", "8501"))
 for name, url, command in [
     ("api", "http://127.0.0.1:8000/health", [sys.executable, "-m", "uvicorn", "maintidoc.api:app", "--host", "127.0.0.1", "--port", "8000", "--workers", "1", "--no-proxy-headers"]),
-    ("ui", "http://127.0.0.1:8501/_stcore/health", [sys.executable, "-m", "streamlit", "run", "ui/streamlit_app.py", "--server.address", "127.0.0.1", "--server.port", "8501", "--server.headless", "true", "--browser.gatherUsageStats", "false"]),
+    ("ui", f"http://127.0.0.1:{ui_port}/_stcore/health", [sys.executable, "-m", "streamlit", "run", "ui/streamlit_app.py", "--server.address", "127.0.0.1", "--server.port", str(ui_port), "--server.headless", "true", "--browser.gatherUsageStats", "false"]),
 ]:
     try:
         with urllib.request.urlopen(url, timeout=2):
@@ -28,4 +29,4 @@ for name, url, command in [
                                        creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
         (runtime / f"{name}.pid").write_text(str(process.pid), encoding="ascii")
         print(f"{name} lancé (PID {process.pid}).")
-print("Interface : http://127.0.0.1:8501 — API : http://127.0.0.1:8000/docs")
+print(f"Interface : http://127.0.0.1:{ui_port} — API : http://127.0.0.1:8000/docs")

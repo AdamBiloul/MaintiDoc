@@ -16,9 +16,10 @@ with httpx.Client(timeout=600) as client:
     documents = client.get(f"{base}/documents", headers=headers)
     documents.raise_for_status()
     allowed = {d["id"] for d in documents.json()}
+    question = "assemblage de l’imprimante Voron" if "voron-0" in allowed else "planning des étapes du projet"
     started = time.perf_counter()
     response = client.post(f"{base}/search-multimodal", headers=headers,
-                           json={"question": "planning des étapes du projet", "top_k": 8})
+                           json={"question": question, "top_k": 8})
     response.raise_for_status()
     first = response.json()
     text_seconds = round(time.perf_counter() - started, 2)
@@ -43,7 +44,7 @@ with httpx.Client(timeout=600) as client:
     assert repeated and repeated[0]["scores"]["figure_image"] > 0.99
     pdf = client.get(f"{base}/documents/{page['document_id']}/pdf", headers=headers)
     pdf.raise_for_status()
-report = {"all_passed": True, "corpus": "Corpus actif, feuille de route lors de cette recette",
+report = {"all_passed": True, "corpus": sorted(allowed), "question": question,
           "authentication_required": True, "unknown_asset_rejected": True,
           "asset_downloaded": True, "pdf_downloaded": True,
           "text_search_seconds": text_seconds, "text_image_search_seconds": image_seconds,
