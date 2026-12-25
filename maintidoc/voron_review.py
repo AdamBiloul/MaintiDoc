@@ -45,3 +45,20 @@ def reviewed_pairs(dataset, decisions):
                    "question": row["question"], "grade": int(grade),
                    "candidate_id": candidate["id"], "text": candidate["text"],
                    "source": candidate["source"]}
+
+
+def experimental_dataset(dataset, path, root):
+    """Conserve les candidats figés et leur ordre de recherche d'origine."""
+    decisions = read_review(dataset, path, root=root)
+    queries = []
+    for query in dataset["queries"]:
+        row = decisions[query["id"]]
+        if row["motif_rejet"]:
+            continue
+        gold = {candidate["id"]: int(grade) for candidate, grade in
+                zip(query["candidates"], row["notes"], strict=True)}
+        queries.append({
+            "id": query["id"], "group": query["group"], "split": query["split"],
+            "query": row["question"], "candidates": query["candidates"], "gold": gold,
+        })
+    return {"schema_version": 1, "demo_only": True, "review_type": "IA", "queries": queries}

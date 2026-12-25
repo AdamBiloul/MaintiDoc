@@ -3,7 +3,8 @@ import json
 from pathlib import Path
 import unittest
 
-from maintidoc.voron_review import read_review, reviewed_pairs
+from maintidoc.adaptation import validate_dataset
+from maintidoc.voron_review import experimental_dataset, read_review, reviewed_pairs
 
 DATA = Path(__file__).resolve().parents[1] / "data/adaptation"
 
@@ -27,6 +28,17 @@ class VoronReviewTests(unittest.TestCase):
             for pair in pairs:
                 value = pair.get(key) or pair["source"][key]
                 self.assertEqual(splits.setdefault(value, pair["split"]), pair["split"])
+
+    def test_experiment_is_separate_from_verified_data(self):
+        dataset = experimental_dataset(self.dataset, self.path, root=None)
+        self.assertEqual(dataset["review_type"], "IA")
+        self.assertEqual(validate_dataset(dataset, demo=True)["split_pairs"],
+                         {"train": 456, "dev": 184, "test": 160})
+        with self.assertRaises(ValueError):
+            validate_dataset(dataset)
+        self.assertNotIn("review", dataset["queries"][0])
+        self.assertEqual(dataset["queries"][0]["query"],
+                         read_review(self.dataset, self.path)[dataset["queries"][0]["id"]]["question"])
 
     def test_rejects_stale_review(self):
         self.dataset["queries"][0]["candidates"].reverse()

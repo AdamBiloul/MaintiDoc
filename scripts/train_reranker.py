@@ -1,6 +1,6 @@
 """Adapte uniquement la tête de classement ; encodeur gelé pour cette machine CPU.
 
-Sans --demo, exige 800–1500 paires validées avec provenance PDF contrôlée.
+Hors démonstration ou expérience --voron-ia, exige 800–1500 paires validées avec provenance PDF contrôlée.
 Le test reste fermé jusqu'au checkpoint choisi sur dev puis sauvegardé.
 """
 import argparse
@@ -23,7 +23,9 @@ from maintidoc.reranker import verify_base
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dataset", type=Path, required=True)
-    parser.add_argument("--demo", action="store_true")
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--demo", action="store_true")
+    modes.add_argument("--voron-ia", type=Path, help="CSV Voron sans validation humaine, évaluation uniquement")
     parser.add_argument("--epochs", type=int, default=8)
     parser.add_argument("--learning-rate", type=float, default=0.0001)
     parser.add_argument("--output", type=Path)
@@ -31,9 +33,18 @@ def main():
     if not 1 <= args.epochs <= 100 or not 0 < args.learning_rate <= 0.01:
         parser.error("Epochs 1..100 ; learning-rate >0 et <=0.01.")
     dataset = json.loads(args.dataset.read_text(encoding="utf-8"))
-    validation = validate_dataset(dataset, demo=args.demo, root=ROOT)
+    if args.voron_ia:
+        from maintidoc.voron_review import experimental_dataset
+        dataset = experimental_dataset(dataset, args.voron_ia, ROOT)
+    evaluation_only = args.demo or bool(args.voron_ia)
+    validation = validate_dataset(dataset, demo=evaluation_only, root=ROOT)
+    if args.voron_ia:
+        validation["review_type"] = "IA"
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
-    output = (args.output or ROOT / ".models" / ("reranker-demo-" + stamp if args.demo else "reranker-adapte-" + stamp)).resolve()
+    prefix = "reranker-demo-" if args.demo else "reranker-adapte-"
+    if args.voron_ia:
+        prefix = "reranker-voron-ia-"
+    output = (args.output or ROOT / ".models" / (prefix + stamp)).resolve()
     if not output.is_relative_to((ROOT / ".models").resolve()) or output.exists():
         parser.error("Choisir un nouveau dossier dans .models ; aucun modèle existant n'est écrasé.")
     # Les erreurs de données sont détectées avant d'importer/charger les modèles.
@@ -63,12 +74,26 @@ def main():
         return tokenizer([question] * len(passages), passages, truncation=True,
                          padding=True, max_length=384, return_tensors="pt")
 
+    # XLM-R en mode eval : la tête utilise uniquement le premier jeton.
+    # Le cache est local à cet entraînement et ne contient aucun poids ajusté.
+    encoded = {}
+
+    def logits_for(question, passages):
+        if not args.voron_ia or model.config.model_type != "xlm-roberta":
+            return model(**features(question, passages)).logits.flatten()
+        key = (question, tuple(passages))
+        if key not in encoded:
+            with torch.no_grad():
+                hidden = model.base_model(**features(question, passages)).last_hidden_state
+                encoded[key] = hidden[:, :1, :].clone()
+        return model.classifier(encoded[key]).flatten()
+
     def predict(question, passages):
         model.eval()
         result = []
         with torch.inference_mode():
             for start in range(0, len(passages), 4):
-                result.extend(model(**features(question, passages[start:start + 4])).logits.flatten().tolist())
+                result.extend(logits_for(question, passages[start:start + 4]).tolist())
         return result
 
     history, best, best_metric, best_epoch, steps = [], None, -1.0, None, 0
@@ -81,7 +106,7 @@ def main():
             for start in range(0, len(candidates), 4):
                 batch = candidates[start:start + 4]
                 optimizer.zero_grad(set_to_none=True)
-                logits = model(**features(query["query"], [c["text"] for c in batch])).logits.flatten()
+                logits = logits_for(query["query"], [c["text"] for c in batch])
                 labels = torch.tensor([float(query["gold"][c["id"]] > 0) for c in batch])
                 loss = loss_fn(logits, labels)
                 loss.backward()
@@ -109,7 +134,7 @@ def main():
     changed = any(not torch.equal(initial[k], best[k]) for k in initial)
     if not changed:
         raise RuntimeError("Les poids n'ont pas changé : adaptation non démontrée.")
-    metadata = {"schema_version": 1, "created_at": stamp, "demo_only": args.demo,
+    metadata = {"schema_version": 1, "created_at": stamp, "demo_only": evaluation_only,
                 "base": base_record, "dataset": validation, "method": "frozen_encoder_classifier_head",
                 "trainable_parameters": sum(p.numel() for p in model.parameters() if p.requires_grad),
                 "epochs": args.epochs, "optimizer_steps": steps, "selected_epoch": best_epoch,
@@ -126,13 +151,16 @@ def main():
     from safetensors.torch import load_file
     best = load_file(str(adapter_path))
     comparison = compare_rankings(test, scorer)
-    report = {"demo_only": args.demo, "validation": validation, "adapter": str(output.relative_to(ROOT)),
+    report = {"demo_only": evaluation_only, "validation": validation, "adapter": str(output.relative_to(ROOT)),
               "training": metadata, "test": comparison, "seconds": round(time.perf_counter() - started, 2),
               "notice": "Démonstration technique synthétique ; aucune validation métier." if args.demo else
                         "Évaluation sur candidats figés ; compléter la recette métier et les contrôles terrain."}
+    if args.voron_ia:
+        report["notice"] = ("Annotations IA sans validation humaine. Le classement sans reranker "
+                            "correspond à la formulation originale avant correction.")
     report_path = ROOT / "data/evaluation" / ("v2_reranker_demo.json" if args.demo else f"v2_reranker_{stamp}.json")
     report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(json.dumps({"report": str(report_path), "test_means": comparison["means"], "demo_only": args.demo}, indent=2))
+    print(json.dumps({"report": str(report_path), "test_means": comparison["means"], "demo_only": evaluation_only}, indent=2))
 
 
 if __name__ == "__main__":
