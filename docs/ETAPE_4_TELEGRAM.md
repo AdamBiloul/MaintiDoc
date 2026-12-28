@@ -44,3 +44,9 @@ Dans la conversation privée, envoyer `/start`, puis « Que signifie le voyant b
 Envoyer `/brouillon Le voyant bleu SYNC reste allumé. Que dit le manuel ?` en message privé ou en légende de photo. Si un ticket est ouvert, le bot affiche son numéro et invite à vérifier son contenu. Sinon, il présente une proposition sans créer de ticket.
 
 Le brouillon reste dans la conversation. Pour poursuivre, recopier la question dans **Maintenance** sur Streamlit, cocher **Proposer un ticket après consultation des tickets ouverts** et relancer la recherche avec la photo éventuelle. Relire le nouveau résultat avant de décider de la création. Cette nouvelle consultation tient compte des changements intervenus depuis la demande Telegram.
+
+## Questions de suivi
+
+Dans la conversation privée associée, poser « Que signifie le voyant bleu ? », puis « Et s’il reste allumé pendant 30 minutes ? ». Le bot reprend le sujet pour les relances courantes en français. Il regroupe les extraits par page, montre la dernière intervention et signale les tickets ouverts. Pour le MD-100, la page 2 explique la synchronisation sans préciser sa durée normale.
+
+Le bot reconnaît aussi les relances numérotées, comme « 3 Est-ce normal ? ». La question principale et la dernière précision utile (500 caractères maximum chacune) servent de contexte en mémoire vive pendant 15 minutes après la dernière réponse. Une nouvelle question autonome remplace le sujet. Envoyer `/reset` pour l’effacer. Une nouvelle session ou `/start` réinitialise aussi ce contexte. Si une relance est ambiguë, préciser le composant. Les photos nécessitent toujours une pièce jointe ou une réponse directe à l’image. Chaque demande de brouillon exige sa propre commande `/brouillon`.

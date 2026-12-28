@@ -3,6 +3,7 @@ import argparse
 import base64
 from getpass import getpass
 from pathlib import Path
+import re
 import secrets
 import time
 import logging
@@ -18,19 +19,88 @@ MAX_PHOTO = 5 * 1024 * 1024
 logger = logging.getLogger(__name__)
 
 
-def format_result(result):
+CONTEXT_SECONDS = 15 * 60
+FOLLOW_UP = re.compile(
+    r"^(?:et (?:si|s'|après|ensuite|pour ça|il |elle )|s'il |si elle |il |elle |ça |cela |"
+    r"ce (?:voyant|repère|signal|dernier)|que faire|comment (?:le |la |l'|y )|"
+    r"où (?:est-il|est-elle|se trouve-t-il|le |la )|pourquoi\s*\?|depuis combien|"
+    r"combien de temps|est-ce (?:normal|grave)|c'est (?:normal|grave)|dans ce cas)"
+    r"|\b(?:celui-ci|celle-ci|ce voyant|ce signal|cette erreur|ce problème)\b",
+    re.IGNORECASE,
+)
+
+
+def strip_numbering(text):
+    # Préserver les mesures et références en tête de message (« 30 minutes », « 5 V »).
+    return re.sub(
+        r"^\d{1,2}(?:[.)]\s*|\s+)(?=(?:que|quel(?:le)?s?|comment|où|pourquoi|et|est-ce|"
+        r"il|elle|si|combien|depuis|ça|ce|le|la|les|mon|ma|c['’]est)\b)",
+        "", text, count=1, flags=re.I,
+    )
+
+
+def contextual_question(question, previous, detail=None):
+    normalized = question.replace("’", "'").strip()
+    if not previous or not FOLLOW_UP.search(normalized):
+        return question
+    # Un repère explicite prend le pas sur le sujet précédent.
+    if re.search(r"\bvoyant\s+(?:rouge|vert|bleu|violet|orange|jaune|blanc|sync)\b", normalized, re.I):
+        return question
+    original = question
+    if detail and re.match(r"^(?:est-ce|c'est|cela|ça|que faire|pourquoi)", normalized, re.I):
+        question = f"{question} {detail}"
+    combined = f"{question}\nSujet de la question précédente : {previous}"
+    return combined if len(combined) <= 2000 else original
+
+
+def format_result(result, question=""):
     answer = result["answer"]
+    citations = answer["citations"]
+    sources = {}
+    for citation in citations:
+        key = (citation["document"], citation["page"])
+        sources.setdefault(key, []).append(citation["quote"].strip())
+
     parts = []
+    if sources:
+        for (document, page), quotes in sources.items():
+            unique = list(dict.fromkeys(quotes))
+            heading = "📘 MD-100"
+            if unique[0].casefold().rstrip(".") == "voyant bleu sync":
+                heading = "🔵 MD-100 · Voyant bleu SYNC"
+                if len(unique) > 1:
+                    unique.pop(0)
+            if not parts:
+                parts.append(heading)
+            parts.append("\n".join(unique) + f"\n📖 {document} · page {page}")
+        duration = re.search(r"\b\d+\s*(?:minutes?|min|heures?|h|secondes?)\b", question, re.I)
+        if duration or "combien de temps" in question.casefold():
+            evidence = " ".join(c["quote"] for c in citations)
+            if not re.search(r"\b(?:durée|délai|minutes?|heures?|secondes?|temps)\b", evidence, re.I):
+                if duration:
+                    parts.insert(1, f"Les extraits cités ne permettent pas de dire si une durée de {duration[0]} est normale.")
+                else:
+                    parts.insert(1, "Les extraits cités ne précisent pas la durée normale de cette opération.")
+    else:
+        parts.append("📘 MD-100\n" + answer["answer"])
     if result.get("observation"):
-        parts.append("Photo reçue. Vérifie le repère sur le panneau avant de retenir une interprétation du manuel.")
-    parts.append(answer["answer"])
-    parts.extend(f"{c['document']} · page {c['page']}\n{c['quote']}" for c in answer["citations"])
+        parts.append("📷 Photo reçue. Vérifie le repère sur le panneau.")
     if result.get("clarification"):
         parts.append(result["clarification"])
-    history = [f"{item['date']} · {item['compte_rendu']}" for item in result["history"][:5]]
-    parts.append("Interventions récentes\n" + ("\n".join(history) or "Aucune intervention."))
-    tickets = [f"nº {item['id']} · {item['title']}" for item in result["tickets"][:5]]
-    parts.append("Tickets ouverts\n" + ("\n".join(tickets) or "Aucun ticket ouvert."))
+    history = result["history"]
+    if history:
+        latest = max(history, key=lambda item: item["date"])
+        parts.append(f"🔧 Dernière intervention · {latest['date']}\n{latest['compte_rendu']}")
+    else:
+        parts.append("🔧 Aucune intervention enregistrée.")
+    tickets = result["tickets"]
+    if tickets:
+        lines = [f"nº {item['id']} · {item['title']}" for item in tickets[:5]]
+        if len(tickets) > 5:
+            lines.append(f"Voir les {len(tickets)} tickets dans Maintenance.")
+        parts.append("🎫 Tickets ouverts\n" + "\n".join(lines))
+    else:
+        parts.append("🎫 Aucun ticket ouvert.")
     if result.get("message"):
         parts.append(result["message"])
     elif result.get("draft") and not result["tickets"]:
@@ -44,10 +114,16 @@ def format_result(result):
 class MaintiDocBot:
     def __init__(self, user_id, api_url, api_token):
         self.user_id = user_id
+        self.clear_context()
         self.pair_code = None
         self.expires = 0
         self.url = api_url.rstrip("/") + "/maintenance/investigate"
         self.headers = {"Authorization": f"Bearer {api_token}"}
+
+    def clear_context(self):
+        self.topic = None
+        self.detail = None
+        self.topic_expires = 0
 
     async def initialize(self, app):
         print(f"Bot prêt · @{app.bot.username}", flush=True)
@@ -96,11 +172,18 @@ class MaintiDocBot:
             self.pair_code = None
             print("Compte associé pour cette session.", flush=True)
         if self.allowed(update):
+            self.clear_context()
             await update.message.reply_text(
                 "Compte associé. Pose une question sur le banc MD-100, ou envoie une photo du panneau avec ta question en légende. "
                 "Pour proposer un ticket, écris /brouillon suivi de ta question. "
-                "La création nécessite une validation sur la page Maintenance."
+                "La création nécessite une validation sur la page Maintenance. "
+                "Je garde le sujet pendant 15 minutes. Utilise /reset pour changer de sujet."
             )
+
+    async def reset(self, update, context):
+        if self.allowed(update):
+            self.clear_context()
+            await update.message.reply_text("Contexte effacé. Quelle est ta nouvelle question ?")
 
     async def investigate(self, update: Update, context: ContextTypes.DEFAULT_TYPE):
         if not self.allowed(update):
@@ -113,6 +196,7 @@ class MaintiDocBot:
         prepare = command.split("@", 1)[0].lower() == "/brouillon"
         if prepare:
             question = body[0] if body else ""
+        question = strip_numbering(question)
         # Une réponse explicite permet de réutiliser le fichier, sans mémoriser les photos.
         source = message
         previous = getattr(message, "reply_to_message", None)
@@ -138,7 +222,10 @@ class MaintiDocBot:
         if not 3 <= len(question) <= 2000:
             await message.reply_text("Ajoute une question de 3 à 2 000 caractères.")
             return
-        payload = {"equipment_reference": "MD-100", "question": question, "prepare_ticket": prepare}
+        if time.monotonic() >= self.topic_expires:
+            self.clear_context()
+        resolved = question if photo else contextual_question(question, self.topic, self.detail)
+        payload = {"equipment_reference": "MD-100", "question": resolved, "prepare_ticket": prepare}
         try:
             if photo:
                 await message.reply_text("Image reçue. Analyse du panneau et consultation du manuel en cours…")
@@ -151,7 +238,8 @@ class MaintiDocBot:
             async with httpx.AsyncClient(timeout=httpx.Timeout(600, connect=5), trust_env=False) as client:
                 response = await client.post(self.url, headers=self.headers, json=payload)
                 response.raise_for_status()
-            report = format_result(response.json())
+            result = response.json()
+            report = format_result(result, resolved)
             print("Réponse MaintiDoc reçue.", flush=True)
         except (httpx.HTTPError, TelegramError, ValueError, KeyError) as error:
             logger.warning("Consultation indisponible (%s)", type(error).__name__)
@@ -160,6 +248,12 @@ class MaintiDocBot:
         # Une tranche de 1 900 caractères reste sous la limite Telegram même avec des emoji.
         for start in range(0, len(report), 1900):
             await message.reply_text(report[start:start + 1900])
+        if resolved == question:
+            self.topic = question if len(question) <= 500 else None
+            self.detail = None
+        elif len(question) <= 500 and not (self.detail and self.detail in resolved):
+            self.detail = question
+        self.topic_expires = time.monotonic() + CONTEXT_SECONDS
         print("Réponse transmise à Telegram.", flush=True)
 
 
@@ -205,6 +299,7 @@ def main():
         app = Application.builder().token(telegram_token).post_init(bot.initialize).build()
         app.add_handler(CommandHandler("start", bot.start))
         app.add_handler(pasted_start_handler(bot))
+        app.add_handler(CommandHandler("reset", bot.reset))
         app.add_handler(CommandHandler("brouillon", bot.investigate))
         app.add_handler(MessageHandler(INPUTS, bot.investigate))
 

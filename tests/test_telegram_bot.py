@@ -177,3 +177,59 @@ class TelegramBotTests(unittest.IsolatedAsyncioTestCase):
                                      effective_user=SimpleNamespace(id=42))
             await bot.investigate(update, None)
             msg.reply_text.assert_awaited_once()
+
+    def test_group_sources_and_keep_duration_uncertainty(self):
+        from maintidoc.telegram_bot import format_result
+        source = {"document": "manuel.pdf", "page": 2}
+        quote = "Le voyant bleu indique une synchronisation."
+        citations = [dict(source, quote=text) for text in ["Voyant bleu SYNC.", quote, quote]]
+        result = {"answer": {"answer": quote, "citations": citations}, "history": [], "tickets": []}
+        report = format_result(result, "Et après 30 minutes ?")
+        self.assertEqual(report.count("manuel.pdf · page 2"), 1)
+        self.assertEqual(report.count(quote), 1)
+        self.assertIn("durée", report)
+        self.assertIn("SYNC", report)
+
+    async def test_context_followup_reset_expiry_and_new_subject(self):
+        bot = MaintiDocBot(42, "http://localhost", "fixture")
+        msg = SimpleNamespace(reply_text=AsyncMock(), text="")
+        update = SimpleNamespace(effective_chat=SimpleNamespace(type="private", id=42),
+                                 effective_user=SimpleNamespace(id=42), message=msg)
+        with patch("maintidoc.telegram_bot.httpx.AsyncClient") as client:
+            post = client.return_value.__aenter__.return_value.post
+            post.return_value = httpx.Response(200, request=httpx.Request("POST", bot.url), json={
+                "answer": {"answer": "Réponse", "citations": []}, "history": [], "tickets": []})
+
+            async def ask(text):
+                msg.text = text
+                await bot.investigate(update, None)
+                return post.call_args.kwargs["json"]
+
+            initial = "Que signifie le voyant bleu ?"
+            follow = "Et s’il reste allumé pendant 30 minutes ?"
+            await ask("/brouillon 1 " + initial)
+            second = await ask("2 " + follow)
+            self.assertIn(initial, second["question"])
+            self.assertIn(follow, second["question"])
+            self.assertFalse(second["prepare_ticket"])
+            third = (await ask("3 Est-ce normal ?"))["question"]
+            self.assertIn(initial, third)
+            self.assertIn(follow, third)
+            self.assertTrue(third.startswith("Est-ce normal ?"))
+            self.assertIn(follow, (await ask("Que faire ?"))["question"])
+            other = "Et si le voyant violet clignote ?"
+            self.assertEqual((await ask(other))["question"], other)
+            self.assertIn(other, (await ask("Est-ce normal ?"))["question"])
+            await bot.reset(update, None)
+            self.assertEqual((await ask(follow))["question"], follow)
+            await ask(initial)
+            bot.topic_expires = 0
+            self.assertEqual((await ask(follow))["question"], follow)
+
+
+    def test_numbering_preserves_measurements(self):
+        from maintidoc.telegram_bot import strip_numbering
+        for prefix in ("2 ", "2. ", "2)", "2) "):
+            self.assertEqual(strip_numbering(prefix + "Et si ça dure ?"), "Et si ça dure ?")
+        for text in ("30 minutes après", "5 V", "1.5 mm", "12 heures"):
+            self.assertEqual(strip_numbering(text), text)
