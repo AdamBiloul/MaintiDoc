@@ -1,51 +1,87 @@
-# Installer depuis GitHub
+# Installer MaintiDoc depuis GitHub
 
-Le dépôt contient le code, les tests et les guides. Les PDF, modèles, index, données
-d'adaptation, rapports locaux, identités et jetons ne sont pas publiés. Les résultats
-historiques de démonstration sont décrits dans les bilans ; leurs fichiers locaux ne
-sont pas présents dans un nouveau clone.
+Le parcours ci-dessous utilise Python 3.12, Git et la commande `ollama`. Il prépare un nouveau clone avec le [manuel de démonstration MD-100](../examples/manuel_md100_activite.pdf). Prévoir plusieurs gigaoctets pour les modèles et une connexion Internet lors de la première installation.
 
-Depuis PowerShell, dans le dossier cloné :
+## 1. Créer un environnement isolé
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-app.txt
-Copy-Item config/corpus.example.json config/corpus.json
+Depuis le dossier où installer le projet, utiliser un terminal macOS ou Linux.
+
+```sh
+git clone https://github.com/AdamBiloul/MaintiDoc.git
+cd MaintiDoc
+python3.12 -m venv .venv
+source .venv/bin/activate
 ```
 
-Installer PyTorch adapté à la machine si nécessaire. Les versions observées sur la
-machine d'origine sont dans `constraints-v2.txt` et `environment-versions.json` ;
-elles ne constituent pas une garantie de compatibilité sur tout autre système.
+Sous Windows PowerShell, exécuter les deux premières commandes, puis utiliser `py -3.12 -m venv .venv` et `.\\.venv\\Scripts\\Activate.ps1`. Les commandes Python suivantes supposent l’environnement activé et le terminal à la racine du dépôt.
 
-Ajouter les PDF autorisés à `data/raw`, remplir le manifeste avec leurs références,
-versions et droits, puis passer `authorized` à `true` seulement après vérification.
-La feuille de route utilisée dans la démonstration n'est pas distribuée avec ce dépôt.
-
-```powershell
-.\.venv\Scripts\python.exe scripts/download_bge.py
-.\.venv\Scripts\python.exe scripts/download_vision.py
-.\.venv\Scripts\python.exe scripts/download_clip.py
-.\.venv\Scripts\python.exe scripts/download_reranker.py
-.\.venv\Scripts\python.exe scripts/setup_demo.py
-.\.venv\Scripts\python.exe -m maintidoc.ingest
-.\.venv\Scripts\python.exe -m maintidoc.figures
+```sh
+python -m pip install -c constraints-demo.txt -r requirements-telegram.txt
+python -m pip check
+python -m unittest discover -s tests
+python scripts/setup_demo.py
 ```
 
-Installer Ollama, puis préparer le générateur local selon le guide V1 :
+Le fichier Telegram inclut les dépendances de l’application. Les contraintes fixent les versions testées de Streamlit et Qdrant. Les tests fonctionnent avant le téléchargement des modèles. Le script de configuration crée le compte technicien et son jeton local en conservant les identités existantes.
 
-```powershell
-.\.venv\Scripts\python.exe scripts/start_ollama.py
-.\.venv\Scripts\python.exe scripts/pull_llm.py
-.\.venv\Scripts\python.exe scripts/start_demo.py
+## 2. Indexer le manuel fourni
+
+Ces commandes ciblent un clone neuf. Sur une installation existante, l’ingestion définit le corpus actif. Pour conserver plusieurs manuels, rassembler leurs entrées dans un même manifeste avant l’ingestion.
+
+```sh
+python -c "from shutil import copyfile; copyfile('examples/manuel_md100_activite.pdf', 'data/raw/manuel_md100_demo.pdf')"
+python scripts/download_bge.py
+python -m maintidoc.ingest --manifest config/corpus.md100.json
 ```
 
-Ouvrir http://127.0.0.1:8501. La session de démonstration est locale ; son jeton n'est
-jamais à publier. Pour les tests indépendants des modèles et des PDF privés :
+Le manifeste fixe la référence MD-100, le rôle technicien et l’empreinte du PDF. Le résultat attendu est un document, trois passages et zéro page sans texte. Pour utiliser ses propres PDF, partir de [corpus.example.json](../config/corpus.example.json), renseigner les droits, la version et les références, puis enregistrer le manifeste local dans `config/corpus.json`. Lancer alors `python -m maintidoc.ingest`.
 
-```powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+## 3. Préparer Ollama et démarrer
+
+```sh
+python scripts/start_ollama.py
 ```
 
-Pour reproduire l'adaptation fictive et les métriques, suivre `ETAPE_2_BILAN.md`.
-`validate_stage2.py` nécessite également les rapports des recettes exécutées sur
-votre propre corpus ; il n'est pas un test d'installation d'un clone vierge.
+Attendre que [la version d’Ollama](http://127.0.0.1:11435/api/version) s’affiche. Le port 11435 correspond à l’instance dédiée au projet. Sous macOS ou Linux, exécuter dans le même terminal :
+
+```sh
+export OLLAMA_HOST=127.0.0.1:11435
+export MAINTIDOC_LLM=qwen3-vl:4b-instruct
+export MAINTIDOC_RERANKER=off
+export MAINTIDOC_UI_PORT=8510
+ollama pull "$MAINTIDOC_LLM"
+python scripts/start_demo.py
+```
+
+Sous PowerShell, utiliser ce bloc à la place :
+
+```powershell
+$env:OLLAMA_HOST = "127.0.0.1:11435"
+$env:MAINTIDOC_LLM = "qwen3-vl:4b-instruct"
+$env:MAINTIDOC_RERANKER = "off"
+$env:MAINTIDOC_UI_PORT = "8510"
+ollama pull $env:MAINTIDOC_LLM
+python scripts/start_demo.py
+```
+
+Vérifier [la santé de l’API](http://127.0.0.1:8000/health), puis ouvrir [l’interface](http://127.0.0.1:8510). Pour les lancements suivants sur Mac, ouvrir `Lancer_MaintiDoc.command`. Le script Python seul utilise le port 8501 si la variable de port est absente.
+
+## 4. Ajouter les photos et les figures
+
+Avant le premier démarrage de l’API, ou après avoir arrêté celle du projet, exécuter :
+
+```sh
+python scripts/download_vision.py
+python scripts/download_clip.py
+python -m maintidoc.figures
+```
+
+Relancer ensuite l’API avec les variables de l’étape 3. SmolVLM décrit l’image et CLIP rapproche les figures des pages. Reconstruire l’index des figures après un changement du corpus. Le reranker est facultatif et se télécharge séparément avec `python scripts/download_reranker.py`.
+
+## Si le démarrage échoue
+
+- **Mauvaise application dans le navigateur** — vérifier que les ports 8000 et 8510 sont disponibles. Le lanceur conserve les services qui répondent déjà.
+- **Index Qdrant incompatible** — vérifier la version utilisée lors de sa création. Après sauvegarde et arrêt de l’API, déplacer les anciens répertoires d’index hors de leur emplacement et reconstruire les index à partir du manifeste complet.
+- **Modèle absent** — exécuter `ollama list` dans le terminal configuré pour le port 11435. Consulter les journaux locaux dans `data/runtime/`.
+
+Poursuivre avec le [scénario de démonstration](DEMONSTRATION.md) ou la [configuration Telegram](ETAPE_4_TELEGRAM.md). Les comptes, jetons, poids et validations nominatives sont propres à chaque installation.

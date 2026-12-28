@@ -1,0 +1,19 @@
+{
+  "documents": [
+    {
+      "id": "md100-demo",
+      "path": "data/raw/manuel_md100_demo.pdf",
+      "title": "Banc MD-100 · Manuel de démonstration",
+      "version": "1.0",
+      "family": "Banc pédagogique fictif",
+      "allowed_roles": [
+        "technician"
+      ],
+      "equipment_ids": [
+        "MD-100"
+      ],
+      "authorized": true,
+      "sha256": "66058087cba12406a4773e7ed2ce99206a94c9a224a29114fc68c5776bda7a1c"
+    }
+  ]
+}
