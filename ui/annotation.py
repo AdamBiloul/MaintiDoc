@@ -1,5 +1,7 @@
 """Relecture locale des questions et de leurs candidats documentaires."""
 from datetime import datetime, timezone
+from concurrent.futures import ThreadPoolExecutor
+from html import escape
 import hashlib
 import json
 from pathlib import Path
@@ -12,6 +14,8 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from maintidoc.adaptation import fingerprint
+from maintidoc.reading_aid import cache_path, generate_aid
+from maintidoc.settings import Settings
 from maintidoc.voron_review import read_review, reviewed_pairs
 DATA = ROOT / "data/adaptation"
 
@@ -26,6 +30,47 @@ def file_digest(path, modified_ns, size):
 def render_page(path, page, digest):
     with pymupdf.open(path) as pdf:
         return pdf[page - 1].get_pixmap(matrix=pymupdf.Matrix(1.2, 1.2)).tobytes("png")
+
+
+@st.cache_resource
+def translation_worker():
+    return ThreadPoolExecutor(max_workers=1)
+
+
+@st.fragment(run_every=2)
+def translation_progress(job):
+    if not job.done():
+        st.info("Traduction des huit passages en cours sur ce Mac… Tu peux déjà lire les originaux.")
+    elif job.exception():
+        st.warning("Traduction indisponible. Vérifie que le modèle Ollama local est lancé.")
+        if st.button("Réessayer la traduction"):
+            st.session_state.pop("translation_job", None)
+            st.rerun()
+    else:
+        st.rerun()
+
+
+def reading_aid(query, grades):
+    path = cache_path(DATA, query, grades)
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    previous = st.session_state.get("translation_job")
+    if not previous or previous[0] != path:
+        if previous:
+            previous[1].cancel()
+        endpoint = Settings.from_env().ollama_url.rstrip("/") + "/api/generate"
+        job = translation_worker().submit(generate_aid, query, grades, path, endpoint)
+        st.session_state.translation_job = (path, job)
+    translation_progress(st.session_state.translation_job[1])
+    return None
+
+
+def show_translation(row, explain):
+    text = escape(row["traduction"])
+    if explain and row["citation"]:
+        quote = escape(row["citation"])
+        text = text.replace(quote, f'<mark style="background:#ffdfb6;color:#11293c">{quote}</mark>', 1)
+    st.html(f'<p lang="fr" style="line-height:1.65">{text}</p>')
 
 
 st.title("MaintiDoc · Relecture des passages")
@@ -165,7 +210,8 @@ stat = path.stat()
 if file_digest(path, stat.st_mtime_ns, stat.st_size) != source["sha256"]:
     st.error("Le PDF local diffère de la version indexée. Vérifiez la provenance du document.")
     st.stop()
-st.image(render_page(path, source["page"], source["sha256"]))
+with st.expander("Consulter la page du manuel en anglais"):
+    st.image(render_page(path, source["page"], source["sha256"]))
 suggestion = suggestions.get(q["id"]) if status == "à relire" else None
 use_proposals = False
 if suggestion:
@@ -173,13 +219,29 @@ if suggestion:
         st.info("Vérifiez la preuve en priorité. Le modèle propose une réponse partielle ou une citation qui reste à retrouver.")
     use_proposals = st.checkbox("Préremplir avec les notes proposées par Qwen",
                                value=q["split"] != "test", key="suggest-" + q["id"])
-    if use_proposals and suggestion["preuve"]:
-        st.caption("Citation proposée par Qwen")
-        st.text(suggestion["preuve"])
+aid = None
+proposal = suggestions.get(original["id"])
+if proposal and st.checkbox("Traduire les passages en français", value=review_file.exists()):
+    grades = [proposal["notes"][c["id"]] for c in original["candidates"]]
+    aid = reading_aid(original, grades)
+    if aid:
+        st.caption("Traduction automatique · En cas de doute, vérifie le texte anglais et le schéma.")
+        if use_proposals:
+            st.markdown("**Réponse proposée par l’IA**")
+            st.text(aid["reponse"])
 labels = {}
 for i, candidate in enumerate(q["candidates"], 1):
     st.write(f"**Passage {i} · page {candidate['source']['page']}**")
-    st.text(candidate["text"])
+    if aid:
+        row = aid["passages"][i - 1]
+        show_translation(row, use_proposals)
+        if use_proposals:
+            st.caption(f"Note proposée · {grades[i - 1]}/3")
+            st.text(row["motif"])
+        with st.expander(f"Original anglais · passage {i}"):
+            st.text(candidate["text"])
+    else:
+        st.text(candidate["text"])
     cid = candidate["id"]
     initial_grade = suggestion["notes"][cid] if use_proposals else q["gold"][cid]
     widget_key = f"{fingerprint(draft_key)}:{cid}:{use_proposals}:{status}"
