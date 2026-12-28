@@ -102,9 +102,12 @@ class PhotoAssistant:
                 answer = abstain("manuel_equipement_absent")
                 clarification = "Aucun manuel accessible n'est associé à cette référence. Ajoutez le manuel et son association à l'équipement."
             else:
-                query = f"{request.question}\nRéférence fournie : {reference}\nObservation automatique non vérifiée : {observation}"
-                answer = self.engine.chain.invoke({"question": query, "identity": identity,
-                                                   "document_ids": matching, "visual_query": sanitized})
+                # La référence filtre les manuels et l’image contribue au classement.
+                # La description automatique ne doit pas modifier la question du technicien.
+                answer = self.engine.chain.invoke({
+                    "question": request.question, "identity": identity,
+                    "document_ids": matching, "visual_query": sanitized,
+                })
                 clarification = None if answer.status == "answered" else "Précisez le repère du voyant ou fournissez un gros plan lisible et la légende du panneau."
             return ImageAnswer(
                 status="clarification_required" if clarification else answer.status,

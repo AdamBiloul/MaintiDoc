@@ -75,6 +75,17 @@ class PhotoTests(unittest.TestCase):
         self.assertNotIn("SECRET_FIXTURE", result.model_dump_json())
         self.assertEqual(self.hits_seen, [])
 
+    def test_photo_keeps_original_question_and_visual_input(self):
+        self.engine.state["documents"][0]["equipment_ids"] = ["PUMP-A"]
+        request = ImageQuestion(question="Que signifie le voyant bleu SYNC ?",
+                                image_base64=image_data(), equipment_reference="pump-a")
+        with patch.object(self.engine, "chain", wraps=self.engine.chain) as chain:
+            self.photo.analyze(request, self.identity)
+        inputs = chain.invoke.call_args.args[0]
+        self.assertEqual(inputs["question"], request.question)
+        self.assertEqual(inputs["visual_query"], self.vision_calls[0])
+        self.assertEqual(inputs["document_ids"], ["public"])
+
     def test_matching_equipment_keeps_acl_filter_before_generation(self):
         self.engine.state["documents"][0]["equipment_ids"] = ["PUMP-A"]
         result = self.photo.analyze(ImageQuestion(question="Quelle validation ?", image_base64=image_data(), equipment_reference="pump-a"), self.identity)
