@@ -2,7 +2,7 @@
 
 MaintiDoc aide un technicien à retrouver une information dans les manuels auxquels il a accès. Il accepte une question et une photo facultative, cite le PDF et la page, puis affiche les interventions et tickets du banc de démonstration MD-100. Le technicien décide de créer un ticket après relecture.
 
-**[Installer depuis GitHub](docs/INSTALLATION_DEPUIS_GITHUB.md) · [Faire la démonstration](docs/DEMONSTRATION.md) · [Connecter Telegram](docs/ETAPE_4_TELEGRAM.md)**
+**[Installer depuis GitHub](docs/INSTALLATION_DEPUIS_GITHUB.md) · [Docker Compose](docs/DOCKER.md) · [Faire la démonstration](docs/DEMONSTRATION.md) · [Connecter Telegram](docs/ETAPE_4_TELEGRAM.md)**
 
 ## Essayer le prototype
 

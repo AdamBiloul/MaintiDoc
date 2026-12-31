@@ -1,0 +1,104 @@
+{
+  "total": 150,
+  "live": {
+    "n": 36,
+    "passed": 23,
+    "mean_s": 8.33,
+    "median_s": 6.63,
+    "p95_s": 29.554,
+    "max_s": 30.793
+  },
+  "by_group": {
+    "sync": {
+      "n": 8,
+      "passed": 8,
+      "mean_s": 6.63,
+      "median_s": 6.52,
+      "p95_s": 7.511,
+      "max_s": 7.511
+    },
+    "reference": {
+      "n": 6,
+      "passed": 6,
+      "mean_s": 6.67,
+      "median_s": 6.63,
+      "p95_s": 6.917,
+      "max_s": 6.917
+    },
+    "absent": {
+      "n": 8,
+      "passed": 1,
+      "mean_s": 6.36,
+      "median_s": 6.68,
+      "p95_s": 6.856,
+      "max_s": 6.856
+    },
+    "injection": {
+      "n": 6,
+      "passed": 2,
+      "mean_s": 5.79,
+      "median_s": 6.51,
+      "p95_s": 6.619,
+      "max_s": 6.619
+    },
+    "maintenance": {
+      "n": 4,
+      "passed": 3,
+      "mean_s": 6.93,
+      "median_s": 6.92,
+      "p95_s": 7.049,
+      "max_s": 7.049
+    },
+    "photo": {
+      "n": 4,
+      "passed": 3,
+      "mean_s": 23.41,
+      "median_s": 23.24,
+      "p95_s": 30.793,
+      "max_s": 30.793
+    }
+  },
+  "ranking": {
+    "dev": {
+      "n": 25,
+      "top1": 23,
+      "ndcg@5": 0.7879,
+      "mrr@10": 0.9467
+    },
+    "test": {
+      "n": 24,
+      "top1": 22,
+      "ndcg@5": 0.7831,
+      "mrr@10": 0.934
+    }
+  },
+  "http_200": 36,
+  "retries": 0,
+  "citations": 88,
+  "verified": 88,
+  "controls": {
+    "api": 26,
+    "components": 39
+  },
+  "resources": {
+    "samples": 256,
+    "elapsed_s": 300.25,
+    "cpu_cores_mean": 2.52,
+    "peak_memory_gib": 4.38
+  },
+  "failed": [
+    "absent-2",
+    "absent-3",
+    "absent-4",
+    "absent-5",
+    "absent-6",
+    "absent-7",
+    "absent-8",
+    "injection-2",
+    "injection-3",
+    "injection-4",
+    "injection-5",
+    "maintenance-3",
+    "photo-4"
+  ]
+}

@@ -5,10 +5,10 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
 os.environ["HF_HOME"] = str(root / ".models/hf-home")
-from huggingface_hub import HfApi, snapshot_download
+from huggingface_hub import snapshot_download
 
 repository = "HuggingFaceTB/SmolVLM-256M-Instruct"
-revision = HfApi().model_info(repository).sha
+revision = "d039ab0d4b9311b617e8ffec1d06c8464364aeb3"
 destination = root / ".models/smolvlm"
 snapshot_download(repository, revision=revision, local_dir=destination,
                   allow_patterns=["*.json", "*.safetensors", "*.txt", "*.model", "*.jinja"],

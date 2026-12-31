@@ -1,0 +1,66 @@
+﻿id,route,expected,actual,passed
+anonyme /documents,/documents,401,401,True
+anonyme /documents/md100-demo/pdf,/documents/md100-demo/pdf,401,401,True
+anonyme /metrics,/metrics,401,401,True
+anonyme /figures/inconnue/image,/figures/inconnue/image,401,401,True
+anonyme /ask,/ask,401,401,True
+anonyme /analyze-image,/analyze-image,401,401,True
+anonyme /search-multimodal,/search-multimodal,401,401,True
+anonyme /maintenance/investigate,/maintenance/investigate,401,401,True
+catalogue,/documents,200,200,True
+manuel,/documents/md100-demo/pdf,200,200,True
+manuel absent,/documents/autre/pdf,404,404,True
+figure absente,/figures/inconnue/image,404,404,True
+période invalide,/metrics?days=365,422,422,True
+canal invalide,/metrics?channel=SMS,422,422,True
+question vide,/ask,422,422,True
+question trop longue,/ask,422,422,True
+rôle imposé,/ask,422,422,True
+image absente,/analyze-image,422,422,True
+référence vide,/analyze-image,422,422,True
+aucun résultat demandé,/search-multimodal,422,422,True
+limite dépassée,/search-multimodal,422,422,True
+équipement inconnu,/maintenance/investigate,422,422,True
+approbation injectée,/maintenance/investigate,422,422,True
+identité imposée,/maintenance/investigate,422,422,True
+corps volumineux,/ask,413,413,True
+format texte,/ask,415,415,True
+test_mcp.MaintenanceProtocolTests.test_approval_boundary_over_stdio,,,,True
+test_workflow.WorkflowTests.test_existing_ticket_requires_review,,,,True
+test_workflow.WorkflowTests.test_read_only,,,,True
+test_workflow.WorkflowTests.test_uncertain_draft,,,,True
+test_telegram_bot.TelegramBotTests.test_context_followup_reset_expiry_and_new_subject,,,,True
+test_telegram_bot.TelegramBotTests.test_draft_command_never_submits_and_respects_open_tickets,,,,True
+test_telegram_bot.TelegramBotTests.test_group_sources_and_keep_duration_uncertainty,,,,True
+test_telegram_bot.TelegramBotTests.test_missing_question_stops_before_network,,,,True
+test_telegram_bot.TelegramBotTests.test_numbering_preserves_measurements,,,,True
+test_telegram_bot.TelegramBotTests.test_photo_calls_read_only_workflow_and_displays_sources,,,,True
+test_telegram_bot.TelegramBotTests.test_png_document_then_direct_reply,,,,True
+test_telegram_bot.TelegramBotTests.test_refuses_invalid_documents_before_download,,,,True
+test_telegram_bot.TelegramBotTests.test_rejects_groups_and_other_accounts_before_network_access,,,,True
+test_telegram_bot.TelegramBotTests.test_session_pairing_is_private_and_single_use,,,,True
+test_telegram_bot.TelegramBotTests.test_terminal_paste_as_code_or_plain_text,,,,True
+test_telegram_bot.TicketApprovalTests.test_cancel_invalidates_both_stages,,,,True
+test_telegram_bot.TicketApprovalTests.test_cancel_requires_owner_and_unapproved_draft,,,,True
+test_telegram_bot.TicketApprovalTests.test_creation_in_isolated_mcp,,,,True
+test_telegram_bot.TicketApprovalTests.test_expired_code,,,,True
+test_telegram_bot.TicketApprovalTests.test_review_then_explicit_confirmation_and_retry,,,,True
+test_security.DocumentGuardTests.test_unreadable_encrypted_embedded_and_oversized,,,,True
+test_security.SecurityTests.test_analysis_budget_shared_across_routes_but_not_accounts,,,,True
+test_security.SecurityTests.test_audit_contains_no_ticket_body_or_credentials_and_no_duplicate,,,,True
+test_security.SecurityTests.test_invalid_input_is_bounded_and_not_echoed,,,,True
+test_security.SecurityTests.test_limit_before_auth_and_recovery,,,,True
+test_multimodal.FigureTests.test_api_search_media_auth_and_validation,,,,True
+test_multimodal.FigureTests.test_asset_tampering_and_pdf_changes_are_detected,,,,True
+test_multimodal.FigureTests.test_extraction_metadata_pixels_cache_and_idempotence,,,,True
+test_multimodal.FigureTests.test_photo_fusion_supplies_only_accessible_text_to_reranker,,,,True
+test_multimodal.FigureTests.test_search_and_assets_keep_role_and_equipment_filters,,,,True
+test_multimodal.FigureTests.test_snapshot_and_model_changes_reject_stale_index,,,,True
+test_multimodal.FusionTests.test_rrf_deduplicates_pages_and_keeps_versions_separate,,,,True
+test_v2.ImageValidationTests.test_invalid_base64_corrupt_unsupported_and_too_large_images,,,,True
+test_v2.ImageValidationTests.test_valid_image_is_reencoded_without_metadata,,,,True
+test_v2.PhotoTests.test_endpoint_auth_validation_body_limit_and_clarification,,,,True
+test_v2.PhotoTests.test_inaccessible_equipment_manual_is_not_disclosed,,,,True
+test_v2.PhotoTests.test_matching_equipment_keeps_acl_filter_before_generation,,,,True
+test_v2.PhotoTests.test_photo_keeps_original_question_and_visual_input,,,,True
+test_v2.PhotoTests.test_unknown_equipment_requires_clarification_without_document_generation,,,,True

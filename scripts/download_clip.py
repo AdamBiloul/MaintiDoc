@@ -13,7 +13,10 @@ for repository, directory in [
     ("sentence-transformers/clip-ViT-B-32", "clip-image"),
     ("sentence-transformers/clip-ViT-B-32-multilingual-v1", "clip-text"),
 ]:
-    revision = api.model_info(repository).sha
+    revision = {
+        "clip-image": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+        "clip-text": "58edf8cada9e398793dca955574a48cbb7f18be2",
+    }[directory]
     files = api.list_repo_files(repository, revision=revision)
     selected = []
     for name in files:
