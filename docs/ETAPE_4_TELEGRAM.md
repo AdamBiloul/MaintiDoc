@@ -1,6 +1,6 @@
 # Étape 4 · Client Telegram
 
-Le bot de démonstration accepte une question écrite ou une image PNG ou JPEG de 5 Mo maximum, envoyée en photo ou en fichier, avec légende dans une conversation privée liée à un identifiant Telegram autorisé. FastAPI exécute le parcours LangGraph. La réponse contient les références documentaires, les interventions et les tickets ouverts. Le technicien prépare et approuve les tickets depuis la page Maintenance de Streamlit.
+Le bot de démonstration accepte une question écrite ou une image PNG ou JPEG de 5 Mo maximum, envoyée en photo ou en fichier, avec légende dans une conversation privée liée à un identifiant Telegram autorisé. FastAPI exécute le parcours LangGraph. La réponse contient les références documentaires, les interventions et les tickets ouverts. Le technicien peut préparer et approuver un ticket dans Telegram ou dans Maintenance sur Streamlit.
 
 ## Associer un téléphone pour une démo locale
 
@@ -41,9 +41,13 @@ Dans la conversation privée, envoyer `/start`, puis « Que signifie le voyant b
 
 ## Préparer un ticket depuis Telegram
 
-Envoyer `/brouillon Le voyant bleu SYNC reste allumé. Que dit le manuel ?` en message privé ou en légende de photo. Si un ticket est ouvert, le bot affiche son numéro et invite à vérifier son contenu. Sinon, il présente une proposition sans créer de ticket.
+1. En privé, envoyer `/brouillon Le voyant bleu SYNC reste allumé. Que dit le manuel ?` ou utiliser cette légende sur une photo.
+2. Si un ticket est ouvert, consulter son contenu dans Maintenance. Uniquement pour un incident différent, envoyer `/distinct CODE` avec le code fourni. Cette étape affiche un aperçu sans créer de ticket.
+3. Relire l’équipement, le titre et la description. Pour créer le ticket, envoyer `/approve CODE` avec le code du dernier aperçu. Attendre le numéro du ticket. En cas de réponse incertaine, vérifier les tickets ouverts et réessayer avec le même code pour éviter un doublon.
 
-Le brouillon reste dans la conversation. Pour poursuivre, recopier la question dans **Maintenance** sur Streamlit, cocher **Proposer un ticket après consultation des tickets ouverts** et relancer la recherche avec la photo éventuelle. Relire le nouveau résultat avant de décider de la création. Cette nouvelle consultation tient compte des changements intervenus depuis la demande Telegram.
+Avant approbation, envoyer `/cancel` seul pour abandonner la demande en attente et invalider son code, y compris avant `/distinct`. Cette commande ne ferme aucun ticket déjà créé. Si une approbation a déjà été transmise sans confirmation, vérifier les tickets dans Maintenance.
+
+Chaque code est valable dix minutes dans la conversation privée associée. Une nouvelle commande `/brouillon`, une réinitialisation de session par `/start` ou un redémarrage invalide la demande précédente. Le client local transmet la validation au service MCP avec le compte MaintiDoc associé. Le secret d’approbation MCP reste sur le Mac.
 
 ## Questions de suivi
 

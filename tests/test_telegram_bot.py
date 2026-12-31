@@ -42,7 +42,7 @@ class TelegramBotTests(unittest.IsolatedAsyncioTestCase):
         with patch("maintidoc.telegram_bot.httpx.AsyncClient", new=Mock(return_value=client)):
             await bot.investigate(update, context)
         post = client.__aenter__.return_value.post
-        post.assert_awaited_once_with(bot.url, headers={"Authorization": "Bearer fixture"}, json={
+        post.assert_awaited_once_with(bot.url, headers={"X-MaintiDoc-Client": "Telegram", "Authorization": "Bearer fixture"}, json={
             "equipment_reference": "MD-100", "question": "Voyant bleu ?", "prepare_ticket": False,
             "image_base64": "cG5n",
         })
@@ -63,7 +63,7 @@ class TelegramBotTests(unittest.IsolatedAsyncioTestCase):
             if tickets:
                 result["message"] = "Des tickets sont ouverts."
             else:
-                result["draft"] = {"title": "Vérification", "description": "Voyant bleu ?"}
+                result["draft"] = {"equipment_id": "MD-100", "title": "Vérification", "description": "Voyant bleu ?"}
             client = AsyncMock()
             post = client.__aenter__.return_value.post
             post.return_value = httpx.Response(200, request=httpx.Request("POST", bot.url), json=result)
@@ -71,7 +71,8 @@ class TelegramBotTests(unittest.IsolatedAsyncioTestCase):
                 await bot.investigate(update, None)
             post.assert_awaited_once_with(bot.url, headers=bot.headers, json={
                 "equipment_reference": "MD-100", "question": "Voyant bleu ?", "prepare_ticket": True})
-            report = message.reply_text.call_args.args[0]
+            report = "\n".join(c.args[0] for c in message.reply_text.await_args_list)
+            message.reply_text.reset_mock()
             if tickets:
                 self.assertIn("Des tickets sont ouverts.", report)
                 self.assertNotIn("Brouillon", report)
@@ -233,3 +234,98 @@ class TelegramBotTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(strip_numbering(prefix + "Et si ça dure ?"), "Et si ça dure ?")
         for text in ("30 minutes après", "5 V", "1.5 mm", "12 heures"):
             self.assertEqual(strip_numbering(text), text)
+
+
+class TicketApprovalTests(unittest.IsolatedAsyncioTestCase):
+    def setUp(self):
+        self.bot = MaintiDocBot(42, "http://localhost", "alice")
+        self.message = SimpleNamespace(reply_text=AsyncMock(), text="/approve")
+        self.update = SimpleNamespace(effective_chat=SimpleNamespace(type="private", id=42),
+                                      effective_user=SimpleNamespace(id=42), message=self.message)
+        self.draft = dict(equipment_id="MD-100", title="Contrôle", description="Voyant bleu")
+
+    async def send(self, code, command="/approve"):
+        self.message.text = f"{command} {code}"
+        await self.bot.confirm(self.update, SimpleNamespace(args=[code]))
+
+    async def test_review_then_explicit_confirmation_and_retry(self):
+        await self.bot.preview(self.message, self.draft, review=True)
+        first = self.bot.pending.code
+        with patch("maintidoc.telegram_bot.approve", return_value="secret") as grant, \
+             patch("maintidoc.telegram_bot.submit", side_effect=[TimeoutError(), {"id": 9}]) as submit:
+            await self.send(first)
+            await self.send(first, "/distinct")
+            code = self.bot.pending.code
+            self.assertNotEqual(first, code)
+            await self.send(first)
+            self.update.effective_user.id = 8
+            await self.send(code)
+            self.update.effective_user.id = 42
+            self.update.effective_chat.type = "group"
+            await self.send(code)
+            self.update.effective_chat.type = "private"
+            grant.assert_not_called()
+            await self.send(code)
+            await self.send(code)
+            await self.send(code)
+            grant.assert_called_once()
+            self.assertEqual(submit.await_count, 2)
+            self.assertEqual(submit.await_args_list[0], submit.await_args_list[1])
+            submit.assert_awaited_with("alice", self.draft, "secret")
+            self.assertIsNone(self.bot.pending)
+
+    async def test_expired_code(self):
+        await self.bot.preview(self.message, self.draft)
+        self.bot.pending.expires = 0
+        with patch("maintidoc.telegram_bot.approve") as grant:
+            await self.send(self.bot.pending.code)
+            grant.assert_not_called()
+
+    async def test_creation_in_isolated_mcp(self):
+        import hashlib
+        import json
+        import tempfile
+        from pathlib import Path
+        from maintidoc.maintenance import open_tickets
+        from maintidoc.mcp_client import session
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "config").mkdir()
+            user = dict(user_id="alice", enabled=True, roles=["technician"],
+                        token_sha256=hashlib.sha256(b"alice").hexdigest())
+            (root / "config/users.local.json").write_text(json.dumps({"users": [user]}))
+            with patch("maintidoc.telegram_bot.ROOT", root), \
+                 patch("maintidoc.mcp_client.session", lambda token: session(token, root)):
+                await self.bot.preview(self.message, self.draft)
+                code = self.bot.pending.code
+                self.assertFalse(open_tickets(root, "alice", "MD-100")["tickets"])
+                await self.send(code)
+                await self.send(code)
+                tickets = open_tickets(root, "alice", "MD-100")["tickets"]
+                self.assertEqual(len(tickets), 1)
+                self.assertEqual(tickets[0]["description"], self.draft["description"])
+
+    async def test_cancel_invalidates_both_stages(self):
+        with patch("maintidoc.telegram_bot.approve") as grant:
+            for review in (True, False):
+                await self.bot.preview(self.message, self.draft, review=review)
+                code = self.bot.pending.code
+                await self.bot.cancel(self.update, SimpleNamespace(args=[]))
+                self.assertIsNone(self.bot.pending)
+                await self.send(code, "/distinct" if review else "/approve")
+                self.assertIsNone(self.bot.pending)
+                await self.bot.cancel(self.update, SimpleNamespace(args=[]))
+                self.assertIn("Aucune demande", self.message.reply_text.call_args.args[0])
+            grant.assert_not_called()
+
+    async def test_cancel_requires_owner_and_unapproved_draft(self):
+        await self.bot.preview(self.message, self.draft)
+        original = self.bot.pending
+        self.update.effective_user.id = 7
+        await self.bot.cancel(self.update, SimpleNamespace(args=[]))
+        self.assertIs(self.bot.pending, original)
+        self.update.effective_user.id = 42
+        original.approval = "already-sent"
+        await self.bot.cancel(self.update, SimpleNamespace(args=[]))
+        self.assertIs(self.bot.pending, original)
+        self.assertIn("déjà transmise", self.message.reply_text.call_args.args[0])

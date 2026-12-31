@@ -110,6 +110,34 @@ class AccessTests(unittest.TestCase):
             (self.root / "data/raw/public.pdf").write_bytes(b"changed")
             self.assertEqual(api.get("/documents/public/pdf", headers=headers).status_code, 409)
 
+    def test_performance_metrics_are_private_and_filtered(self):
+        headers = {"Authorization": "Bearer test-token", "X-MaintiDoc-Client": "Telegram"}
+        with TestClient(create_app(self.settings, self.engine)) as api:
+            self.assertEqual(api.get("/metrics").status_code, 401)
+            self.assertEqual(api.get("/metrics?days=4", headers=headers).status_code, 422)
+            api.post("/ask", headers=headers, json={"question": " "})
+            self.assertEqual(api.get("/metrics", headers=headers).json()["groups"], [])
+            question = "Une validation est-elle nécessaire ?"
+            api.post("/ask", headers=headers, json={"question": question})
+            self.engine.generator = lambda question, hits: Draft(supported=False, claims=[])
+            api.post("/ask", headers=headers, json={"question": question})
+            stats = api.get("/metrics?days=1&channel=Telegram", headers=headers).json()
+            self.assertEqual([row["outcome"] for row in stats["recent"]], ["abstained", "sourced"])
+            self.assertEqual(sum(row["n"] for row in stats["groups"]), 2)
+            self.assertEqual(api.get("/metrics?channel=Streamlit", headers=headers).json()["recent"], [])
+            with patch("maintidoc.api.authenticate", return_value=Identity(user_id="other", roles=["technician"])):
+                self.assertEqual(api.get("/metrics", headers=headers).json()["recent"], [])
+            content = (self.root / "data/runtime/metrics.sqlite3").read_bytes()
+            for private in [question, "test-token", "test-tech"]:
+                self.assertNotIn(private.encode(), content)
+
+    def test_metrics_failure_does_not_block_answer(self):
+        with TestClient(create_app(self.settings, self.engine)) as api, patch(
+                "maintidoc.metrics.record", side_effect=PermissionError):
+            response = api.post("/ask", headers={"Authorization": "Bearer test-token"},
+                                json={"question": "Une validation est-elle nécessaire ?"})
+            self.assertEqual(response.json()["status"], "answered")
+
     def test_disabled_identity_denied(self):
         users = self.root / "config/users.local.json"
         content = json.loads(users.read_text())
@@ -125,6 +153,8 @@ class AccessTests(unittest.TestCase):
         with TestClient(create_app(self.settings, self.engine)) as api:
             response = api.post("/ask", headers={"Authorization": "Bearer test-token"}, json={"question": "Question documentaire"})
             self.assertEqual(response.status_code, 503)
+            stats = api.get("/metrics", headers={"Authorization": "Bearer test-token"}).json()
+            self.assertEqual(stats["recent"][0]["outcome"], "error")
             self.assertNotIn("SECRET_FIXTURE", response.text)
 
     def test_malformed_generation_abstains(self):

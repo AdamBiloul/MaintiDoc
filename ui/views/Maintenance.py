@@ -45,7 +45,7 @@ if requested:
             with st.spinner("Lecture du manuel et consultation du service MCP…"):
                 base = os.getenv("MAINTIDOC_API_URL", "http://127.0.0.1:8000")
                 response = httpx.post(f"{base}/maintenance/investigate", json=payload,
-                                      headers={"Authorization": f"Bearer {token}"}, timeout=600)
+                                      headers={"X-MaintiDoc-Client": "Streamlit", "Authorization": f"Bearer {token}"}, timeout=600)
                 response.raise_for_status()
                 result = response.json()
             st.session_state.investigation = result

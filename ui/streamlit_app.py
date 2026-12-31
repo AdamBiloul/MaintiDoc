@@ -8,14 +8,17 @@ import streamlit as st
 UI = Path(__file__).resolve().parent
 st.set_page_config(page_title="MaintiDoc", layout="wide", initial_sidebar_state="auto")
 search = st.Page("recherche.py", title="Documentation", icon=":material/menu_book:", default=True)
-maintenance = st.Page("pages/Maintenance.py", title="Maintenance", icon=":material/build:", url_path="Maintenance")
-current = st.navigation([search, maintenance], position="hidden")
+maintenance = st.Page("views/Maintenance.py", title="Maintenance", icon=":material/build:", url_path="Maintenance")
+performance = st.Page("views/Performances.py", title="Performances IA",
+                      icon=":material/monitoring:", url_path="Performances")
+pages = [search, maintenance, performance]
+current = st.navigation(pages, position="hidden")
 drawing = base64.b64encode((UI / "machine.svg").read_bytes()).decode()
 css = (UI / "atelier.css").read_text(encoding="utf-8").replace("MACHINE_SVG", drawing)
 st.html(f"<style>{css}</style>")
 with st.sidebar:
     st.html('<div class="brand"><i></i>MaintiDoc</div><div class="kicker">Espace technicien</div>')
-    for page in (search, maintenance):
+    for page in pages:
         if current.url_path == page.url_path:
             with st.container(key="nav_active"):
                 st.page_link(page)
@@ -44,7 +47,10 @@ with st.sidebar:
         st.session_state.access_token = token
     st.caption("Aucun équipement n’est piloté. Toute création de ticket nécessite une approbation humaine.")
 
-if current.url_path == maintenance.url_path:
+if current.url_path == performance.url_path:
+    title = "Performances IA"
+    subtitle = "Suivez les demandes de votre compte et comparez les modèles de recherche."
+elif current.url_path == maintenance.url_path:
     title = "Maintenance"
     subtitle = "Banc MD-100 · Historique simulé et tickets de démonstration"
 else:

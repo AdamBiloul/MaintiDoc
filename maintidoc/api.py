@@ -1,5 +1,9 @@
 from contextlib import asynccontextmanager
 import logging
+import sqlite3
+import time
+from typing import Literal
+
 from starlette.concurrency import run_in_threadpool
 
 import httpx
@@ -7,6 +11,7 @@ from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 
+from maintidoc import metrics
 from maintidoc.auth import authenticate
 from maintidoc.security import RateLimit
 from maintidoc.rag import RagEngine
@@ -44,7 +49,23 @@ def create_app(settings=None, engine=None, photo=None, explorer=None):
 
     @app.middleware("http")
     async def protect_response(request, call_next):
-        response = await call_next(request)
+        start = time.perf_counter()
+        status = 500
+        try:
+            response = await call_next(request)
+            status = response.status_code
+        finally:
+            if hasattr(request.state, "analysis") and (status < 400 or status >= 500 or status == 409):
+                user_id, photo = request.state.analysis
+                outcome = request.state.outcome if status < 400 else "error"
+                try:
+                    await run_in_threadpool(
+                        metrics.record, settings.root, user_id, request.headers.get("X-MaintiDoc-Client"),
+                        request.scope["route"].path, photo, outcome,
+                        round((time.perf_counter() - start) * 1000), status,
+                    )
+                except (OSError, sqlite3.Error):
+                    logger.warning("Enregistrement des mesures indisponible.")
         response.headers["Cache-Control"] = "no-store"
         response.headers["X-Content-Type-Options"] = "nosniff"
         response.headers["Referrer-Policy"] = "no-referrer"
@@ -71,6 +92,20 @@ def create_app(settings=None, engine=None, photo=None, explorer=None):
             enforce(analyses, user.user_id)
         return user
 
+    @app.get("/metrics")
+    def dashboard(days: Literal["1", "7", "30"] = "7",
+                  channel: Literal["Streamlit", "Telegram", "API"] | None = None,
+                  user=Depends(identity)):
+        try:
+            return metrics.summary(settings.root, user.user_id, int(days), channel)
+        except (OSError, sqlite3.Error):
+            raise HTTPException(503, "Mesures indisponibles.")
+
+    def classify(answer):
+        if answer["status"] == "answered" and answer["citations"]:
+            return "sourced"
+        return "abstained"
+
     @app.get("/health")
     def health():
         return {"status": "ok", "version": "2.0.0"}
@@ -93,8 +128,11 @@ def create_app(settings=None, engine=None, photo=None, explorer=None):
         if "technician" not in user.roles:
             raise HTTPException(403, "Accès technicien requis.")
         query = await bounded_json(request, MaintenanceRequest)
+        request.state.analysis = (user.user_id, bool(query.image_base64))
         try:
-            return await investigate(query, user, credentials.credentials, app.state.engine, app.state.photo)
+            result = await investigate(query, user, credentials.credentials, app.state.engine, app.state.photo)
+            request.state.outcome = classify(result["answer"])
+            return result
         except InvalidImage as error:
             raise HTTPException(400, str(error))
         except StaleFigureIndex:
@@ -122,8 +160,11 @@ def create_app(settings=None, engine=None, photo=None, explorer=None):
     })
     async def ask(request: Request, user=Depends(identity)):
         query = await bounded_json(request, Question, limit=32 * 1024)
+        request.state.analysis = (user.user_id, False)
         try:
-            return await run_in_threadpool(app.state.engine.ask, query.question, user)
+            result = await run_in_threadpool(app.state.engine.ask, query.question, user)
+            request.state.outcome = classify(result.model_dump())
+            return result
         except httpx.HTTPError:
             raise HTTPException(503, "Modèle génératif indisponible. Vérifiez Ollama et le modèle local.")
         except (RuntimeError, OSError, TimeoutError):
@@ -138,8 +179,11 @@ def create_app(settings=None, engine=None, photo=None, explorer=None):
     })
     async def analyze_image(request: Request, user=Depends(identity)):
         question = await bounded_json(request, ImageQuestion)
+        request.state.analysis = (user.user_id, True)
         try:
-            return await run_in_threadpool(app.state.photo.analyze, question, user)
+            result = await run_in_threadpool(app.state.photo.analyze, question, user)
+            request.state.outcome = classify(result.documentary_answer.model_dump())
+            return result
         except InvalidImage as error:
             raise HTTPException(400, str(error))
         except StaleFigureIndex as error:
@@ -154,8 +198,11 @@ def create_app(settings=None, engine=None, photo=None, explorer=None):
     })
     async def search_multimodal(request: Request, user=Depends(identity)):
         question = await bounded_json(request, MultimodalQuestion)
+        request.state.analysis = (user.user_id, bool(question.image_base64))
         try:
-            return await run_in_threadpool(app.state.explorer.search, question, user)
+            result = await run_in_threadpool(app.state.explorer.search, question, user)
+            request.state.outcome = "matches" if result.pages else "empty"
+            return result
         except InvalidImage as error:
             raise HTTPException(400, str(error))
         except StaleFigureIndex as error:

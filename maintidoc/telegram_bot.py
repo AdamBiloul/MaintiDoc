@@ -1,5 +1,10 @@
 """Client Telegram privé pour le banc de démonstration MD-100."""
 import argparse
+from dataclasses import dataclass
+
+from maintidoc.maintenance import approve
+from maintidoc.mcp_client import submit
+from maintidoc.settings import ROOT
 import base64
 from getpass import getpass
 from pathlib import Path
@@ -103,22 +108,28 @@ def format_result(result, question=""):
         parts.append("🎫 Aucun ticket ouvert.")
     if result.get("message"):
         parts.append(result["message"])
-    elif result.get("draft") and not result["tickets"]:
-        draft = result["draft"]
-        parts.append(f"Brouillon · aucun ticket créé\n{draft['title']}\n{draft['description']}")
-        parts.append("Pour le reprendre, copie la demande dans la page Maintenance de Streamlit, "
-                     "puis vérifie le nouveau brouillon avant approbation.")
     return "\n\n".join(parts)
+
+
+@dataclass
+class PendingTicket:
+    draft: dict
+    code: str
+    expires: float
+    review: bool
+    approval: str | None = None
 
 
 class MaintiDocBot:
     def __init__(self, user_id, api_url, api_token):
         self.user_id = user_id
+        self.credential = api_token
+        self.pending = None
         self.clear_context()
         self.pair_code = None
         self.expires = 0
         self.url = api_url.rstrip("/") + "/maintenance/investigate"
-        self.headers = {"Authorization": f"Bearer {api_token}"}
+        self.headers = {"X-MaintiDoc-Client": "Telegram", "Authorization": f"Bearer {api_token}"}
 
     def clear_context(self):
         self.topic = None
@@ -173,10 +184,11 @@ class MaintiDocBot:
             print("Compte associé pour cette session.", flush=True)
         if self.allowed(update):
             self.clear_context()
+            self.pending = None
             await update.message.reply_text(
                 "Compte associé. Pose une question sur le banc MD-100, ou envoie une photo du panneau avec ta question en légende. "
                 "Pour proposer un ticket, écris /brouillon suivi de ta question. "
-                "La création nécessite une validation sur la page Maintenance. "
+                "Relis le brouillon puis envoie /approve avec son code pour créer le ticket. "
                 "Je garde le sujet pendant 15 minutes. Utilise /reset pour changer de sujet."
             )
 
@@ -184,6 +196,77 @@ class MaintiDocBot:
         if self.allowed(update):
             self.clear_context()
             await update.message.reply_text("Contexte effacé. Quelle est ta nouvelle question ?")
+
+    async def preview(self, message, draft, review=False):
+        self.pending = None
+        if (draft.get("equipment_id") != "MD-100" or not draft.get("title")
+                or not draft.get("description") or len(draft["description"]) > 4000):
+            await message.reply_text("Brouillon incomplet ou trop long. Reformule ta demande.")
+            return
+        code = secrets.token_hex(6)
+        if review:
+            await message.reply_text(
+                "Vérifie les tickets ouverts dans Maintenance. Si cet incident est distinct, "
+                f"demande un aperçu sous 10 minutes avec /distinct {code} ou abandonne avec /cancel.")
+        else:
+            text = f"Brouillon · aucun ticket créé\nMD-100\n{draft['title']}\n{draft['description']}"
+            for i in range(0, len(text), 1900):
+                await message.reply_text(text[i:i + 1900], disable_web_page_preview=True)
+            await message.reply_text(
+                f"Pour approuver ce contenu et créer le ticket sous 10 minutes, envoie /approve {code} ou abandonne avec /cancel.")
+        self.pending = PendingTicket(draft.copy(), code, time.monotonic() + 600, review)
+
+    async def cancel(self, update, context):
+        if not self.allowed(update) or update.effective_chat.id != self.user_id:
+            return
+        message = update.message
+        if not message or getattr(message, "forward_origin", None):
+            return
+        pending = self.pending
+        if context.args:
+            await message.reply_text("Envoie /cancel seul pour abandonner la demande en attente.")
+        elif not pending or time.monotonic() >= pending.expires:
+            self.pending = None
+            await message.reply_text("Aucune demande en attente. Les tickets existants restent inchangés.")
+        elif pending.approval is not None:
+            await message.reply_text("Approbation déjà transmise. Vérifie les tickets dans Maintenance.")
+        else:
+            self.pending = None
+            await message.reply_text("Demande annulée. Le code est invalidé. Aucun ticket créé.")
+
+    async def confirm(self, update, context):
+        if not self.allowed(update) or update.effective_chat.id != self.user_id:
+            return
+        message = update.message
+        if not message or getattr(message, "forward_origin", None):
+            return
+        pending = self.pending
+        command = message.text.split()[0].split("@")[0].lower()
+        if command not in {"/approve", "/distinct"}:
+            return
+        review = command == "/distinct"
+        if not pending or time.monotonic() >= pending.expires:
+            self.pending = None
+            await message.reply_text("Aucune demande active. Vérifie les tickets puis utilise /brouillon.")
+            return
+        if pending.review != review or context.args != [pending.code]:
+            await message.reply_text("Commande ou code incorrect. Vérifie la dernière demande.")
+            return
+        if review:
+            await self.preview(message, pending.draft)
+            return
+        try:
+            # Conserver la même validation si la réponse MCP est perdue.
+            if pending.approval is None:
+                pending.approval = approve(ROOT, self.credential, **pending.draft)
+            receipt = await submit(self.credential, pending.draft, pending.approval)
+            number = receipt["id"]
+        except Exception as error:
+            logger.warning("Création non confirmée (%s)", type(error).__name__)
+            await message.reply_text("Création non confirmée. Vérifie les tickets puis réessaie avec le même code.")
+            return
+        self.pending = None
+        await message.reply_text(f"Ticket nº {number} créé pour le MD-100.")
 
     async def investigate(self, update: Update, context: ContextTypes.DEFAULT_TYPE):
         if not self.allowed(update):
@@ -195,6 +278,7 @@ class MaintiDocBot:
         command, *body = question.split(maxsplit=1) or [""]
         prepare = command.split("@", 1)[0].lower() == "/brouillon"
         if prepare:
+            self.pending = None
             question = body[0] if body else ""
         question = strip_numbering(question)
         # Une réponse explicite permet de réutiliser le fichier, sans mémoriser les photos.
@@ -248,6 +332,11 @@ class MaintiDocBot:
         # Une tranche de 1 900 caractères reste sous la limite Telegram même avec des emoji.
         for start in range(0, len(report), 1900):
             await message.reply_text(report[start:start + 1900])
+        if prepare and result["tickets"]:
+            await self.preview(message, {"equipment_id": "MD-100", "title": "Demande de vérification · MD-100",
+                                         "description": resolved}, review=True)
+        elif prepare and result.get("draft"):
+            await self.preview(message, result["draft"])
         if resolved == question:
             self.topic = question if len(question) <= 500 else None
             self.detail = None
@@ -265,6 +354,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--local", action="store_true", help="Associer un compte pour cette session de démo")
     args = parser.parse_args()
+    api_url = os.getenv("MAINTIDOC_API_URL", "http://127.0.0.1:8000").rstrip("/")
     if args.local:
         path = Path(__file__).resolve().parents[1] / "data/runtime/demo-token.txt"
         if not path.is_file() or path.is_symlink():
@@ -272,7 +362,7 @@ def main():
         api_token = path.read_text().strip()
         try:
             with httpx.Client(trust_env=False, timeout=5) as client:
-                client.get("http://127.0.0.1:8000/documents",
+                client.get(api_url + "/documents",
                            headers={"Authorization": f"Bearer {api_token}"}).raise_for_status()
         except httpx.HTTPError:
             raise SystemExit("Vérifie l’API locale et le compte de démonstration.") from None
@@ -294,11 +384,13 @@ def main():
         except (KeyError, ValueError):
             raise SystemExit("Configurez les trois variables Telegram et MaintiDoc ou utilisez --local.") from None
     logging.getLogger("httpx").setLevel(logging.WARNING)
-    bot = MaintiDocBot(user_id, "http://127.0.0.1:8000", api_token)
+    bot = MaintiDocBot(user_id, api_url, api_token)
     try:
         app = Application.builder().token(telegram_token).post_init(bot.initialize).build()
         app.add_handler(CommandHandler("start", bot.start))
         app.add_handler(pasted_start_handler(bot))
+        app.add_handler(CommandHandler("cancel", bot.cancel))
+        app.add_handler(CommandHandler(["approve", "distinct"], bot.confirm))
         app.add_handler(CommandHandler("reset", bot.reset))
         app.add_handler(CommandHandler("brouillon", bot.investigate))
         app.add_handler(MessageHandler(INPUTS, bot.investigate))

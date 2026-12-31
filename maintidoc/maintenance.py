@@ -44,7 +44,7 @@ def audit(db, event, actor, equipment, ticket_id=None):
 
 
 def approve(root, credential, equipment_id, title, description):
-    """Appelé exclusivement par le bouton de confirmation du client local."""
+    """Appelé exclusivement par les clients locaux après confirmation explicite."""
     owner = technician(root, credential, equipment_id)
     if not title.strip() or not description.strip() or len(title) > 160 or len(description) > 4000:
         raise ValueError("Titre ou description invalide.")

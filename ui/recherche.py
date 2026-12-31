@@ -8,7 +8,7 @@ import streamlit as st
 
 base = os.getenv("MAINTIDOC_API_URL", "http://127.0.0.1:8000")
 token = st.session_state.access_token
-headers = {"Authorization": f"Bearer {token}"} if token else {}
+headers = {"X-MaintiDoc-Client": "Streamlit", "Authorization": f"Bearer {token}"} if token else {}
 try:
     response = httpx.get(f"{base}/documents", headers=headers, timeout=10)
     response.raise_for_status()

@@ -12,7 +12,8 @@ Le [manuel fourni](examples/manuel_md100_activite.pdf) décrit un équipement fi
 | --- | --- |
 | Documentation | Filtrer la bibliothèque, poser une question et consulter les pages citées. |
 | Maintenance | Joindre une photo, vérifier l’historique du MD-100 et approuver un ticket. |
-| Telegram | Interroger le bot en privé et demander un brouillon avec `/brouillon`. |
+| [Performances IA](http://127.0.0.1:8510/Performances) | Suivre les volumes, la latence et les résultats du compte connecté. |
+| Telegram | Interroger le bot en privé et préparer un ticket avec `/brouillon`, puis valider son contenu avec `/approve CODE`. |
 | [API FastAPI](http://127.0.0.1:8000/docs) | Examiner les requêtes et réponses de l’API locale. |
 
 ## Architecture du prototype
@@ -39,6 +40,14 @@ flowchart LR
 Le serveur filtre les documents selon les droits de l’utilisateur. Une photo peut modifier le classement des pages. SmolVLM produit une observation indicative et la question du technicien reste intacte. Le serveur vérifie que les extraits cités figurent dans les passages récupérés. Une citation exacte peut encore être hors sujet. Le technicien peut ouvrir la page originale pour contrôler son contexte.
 
 Les modèles et les index fonctionnent en local. Les messages et photos envoyés au bot transitent par Telegram. Le prototype ne pilote aucun équipement. Consulter les [règles d’accès et de journalisation](docs/SECURITE.md).
+
+## Suivre les performances
+
+Dans **Performances IA**, sélectionner les dernières 24 heures, 7 jours ou 30 jours et le canal souhaité. Envoyer une question via Telegram ou Streamlit avec le même compte MaintiDoc. La page interroge `GET /metrics` toutes les 10 secondes. Le canal est déclaré par le client et les requêtes directes sont classées sous API.
+
+Le temps moyen couvre le traitement côté API, hors erreurs techniques. Les taux de réponses sourcées et d’abstention portent sur les questions documentaires traitées, y compris les demandes de clarification dans les abstentions. Les recherches de figures comptent dans le volume. Les requêtes invalides ou interdites sont exclues. Le taux de réponses sourcées ne mesure pas leur exactitude.
+
+Les mesures commencent au démarrage de l’API mise à jour. Le registre local `data/runtime/metrics.sqlite3` contient l’empreinte du compte, l’heure, la durée, le canal, la route, le format, le statut HTTP et le type de résultat. Les événements de plus de 30 jours sont purgés à la prochaine écriture. La comparaison Voron utilise les moyennes du test du 28 décembre enregistrées dans `ui/voron_metrics.json`.
 
 ## Évaluation du classement
 

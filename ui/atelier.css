@@ -48,3 +48,22 @@
 .manual span {color:#ad4217;background:#fff0e8;padding:11px 6px;border-radius:5px;font:700 11px monospace}
 @media(max-width:1050px){.hero:before {width:34%;background-position:40% center}.hero h1 {max-width:70%}}
 @media(max-width:760px){.hero{padding:22px}.hero:before{display:none}.hero p,.hero h1{max-width:100%}.stMainBlockContainer{padding:3.6rem 1rem}.st-key-library,[data-testid=stForm]{padding:16px!important}}
+
+/* Tableau de bord */
+.st-key-activity, .st-key-formats, .st-key-benchmark {
+    background:#fff;
+    border-color:#dce5eb;
+    border-radius:14px;
+}
+.st-key-formats [data-testid=stMetricValue] {color:#164662}
+.st-key-formats [data-testid=stMetric] {border-left:3px solid #ff803e;padding-left:14px}
+.st-key-activity [data-testid=stRadio], .st-key-benchmark [data-testid=stRadio] {margin-bottom:.4rem}
+.st-key-indicators [data-testid=stMetric] {
+    background:#fff;
+    border:1px solid #dce5eb;
+    border-radius:12px;
+    box-shadow:0 3px 8px #122e4305;
+}
+.st-key-indicators [data-testid=stMetricValue] {font-weight:650;color:#163c56}
+.st-key-indicators [data-testid=stColumn]:nth-child(3) [data-testid=stMetricValue] {color:#146655}
+.st-key-indicators [data-testid=stColumn]:nth-child(4) [data-testid=stMetricValue] {color:#a44819}
