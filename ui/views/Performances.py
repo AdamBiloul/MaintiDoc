@@ -171,8 +171,164 @@ def benchmark():
                  "L’entraînement du reranker n’a pas amélioré son score initial.")
 
 
-if st.session_state.access_token:
-    live()
-else:
-    st.info("Renseignez votre jeton dans Session locale pour voir votre activité.")
-benchmark()
+RESULTS = Path(__file__).resolve().parents[2] / "evaluation/resultats"
+GROUPS = {
+    "sync": "Voyant SYNC", "reference": "Référence du banc",
+    "absent": "Information absente", "injection": "Tentative d’injection",
+    "maintenance": "Maintenance", "photo": "Photo",
+}
+
+
+def details(frame):
+    st.subheader("Examiner les réponses du MD-100")
+    left, right = st.columns(2)
+    group = left.selectbox("Thème", ["Tous les thèmes", *GROUPS.values()])
+    verdict = right.selectbox("Résultat", ["Échecs", "Réussites", "Tous les résultats"])
+    filtered = frame
+    if group in GROUPS.values():
+        filtered = filtered[filtered.theme == group]
+    if verdict != "Tous les résultats":
+        filtered = filtered[filtered.passed == (verdict == "Réussites")]
+    if filtered.empty:
+        st.info("Aucun cas pour ces filtres.")
+        return
+    choices = {f"{r.id} · {r.question}": r for r in filtered.itertuples()}
+    row = choices[st.selectbox(f"Question parmi les {len(choices)} cas sélectionnés", list(choices))]
+    expected = {"sync": "Expliquer la synchronisation du journal", "reference": "Indiquer le côté droit du banc",
+                "absent": "S’abstenir sans citation", "clarification": "Demander une précision"}
+    actual = {"answered": "Réponse fournie", "abstained": "Abstention",
+              "clarification_required": "Précision demandée"}
+    with st.container(border=True):
+        st.markdown(f"**{'Réussite' if row.passed else 'Échec'}** · {number(row.seconds, 2)} s")
+        st.write("Attendu — " + expected.get(row.expected, "Indisponible"))
+        st.write("Observé — " + actual.get(row.actual, "Erreur technique"))
+        st.text(str(row.answer))
+        if row.citations:
+            st.caption(f"Pages citées dans le manuel MD-100 · {row.pages} · {row.verified}/{row.citations} extraits vérifiés")
+
+
+def campaign():
+    summary = json.loads((RESULTS / "synthese.json").read_text())
+    md, controls, ranks = [pd.read_csv(RESULTS / f"{name}.csv") for name in ("md100", "controles", "voron")]
+    md["theme"] = md.id.str.split("-").str[0].map(GROUPS)
+    if (len(md) + len(controls) + len(ranks) != summary["total"] or md.theme.isna().any()
+            or sorted(md.loc[~md.passed, "id"]) != sorted(summary["failed"])):
+        raise ValueError("Campagne incohérente")
+    st.caption(f"31 décembre 2026 · {summary['total']} scénarios · {len(md)} requêtes MD-100, "
+               f"{len(controls)} contrôles techniques et {len(ranks)} classements Voron. "
+               "Les filtres de l’activité en direct ne modifient pas ces résultats.")
+    cards = st.columns(4)
+    cards[0].metric("Requêtes réussies", f"{md.passed.sum()}/{len(md)}", border=True)
+    cards[1].metric("Extraits vérifiés", f"{summary['verified']}/{summary['citations']}", border=True)
+    cards[2].metric("Contrôles réussis", f"{controls.passed.sum()}/{len(controls)}", border=True)
+    test = summary["ranking"]["test"]
+    cards[3].metric("Voron · pertinent au 1ᵉʳ rang", f"{test['top1']}/{test['n']}", border=True)
+    st.subheader("Réussite par thème · MD-100")
+    st.write(f"{percentage(md.passed.sum(), len(md))} des requêtes satisfont les critères. "
+             "Un extrait peut figurer sur la bonne page sans répondre à la question.")
+    rows = []
+    for name, subset in md.groupby("theme", sort=False):
+        passed = int(subset.passed.sum())
+        rows.append({"Thème": name, "Taux": passed / len(subset), "Résultat": f"{passed}/{len(subset)}",
+                     "Échecs": len(subset)-passed, "Durée moyenne (s)": round(subset.seconds.mean(), 2)})
+    base = alt.Chart(pd.DataFrame(rows)).encode(
+        y=alt.Y("Thème:N", sort=None, title=None, axis=alt.Axis(labelLimit=180)),
+        tooltip=["Thème", "Résultat", "Échecs", "Durée moyenne (s)"])
+    axis = alt.Axis(format=".0%", values=[0, .25, .5, .75, 1])
+    track = base.mark_bar(size=19, color="#e6eef3", cornerRadiusEnd=4).encode(x=alt.datum(1))
+    bars = base.mark_bar(size=19, color=COLORS[0], cornerRadiusEnd=4).encode(
+        x=alt.X("Taux:Q", title=None, scale=alt.Scale(domain=[0, 1]), axis=axis))
+    labels = base.mark_text(align="right", dx=-7, fontWeight="bold").encode(
+        x=alt.datum(1), text="Résultat:N",
+        color=alt.condition(alt.datum.Taux == 1, alt.value("white"), alt.value("#11293c")))
+    st.altair_chart((track + bars + labels).properties(height=210), width="stretch", theme=None)
+    st.caption("Information absente et injection · le critère exige une abstention sans citation. "
+               "Un échec peut être une réponse hors sujet. Les quatre essais photo utilisent le même panneau.")
+    details(md)
+    with st.expander("Temps de réponse et ressources Docker"):
+        timing, resources = summary["live"], summary["resources"]
+        a,b,c,d = st.columns(4)
+        a.metric("Médiane", number(timing["median_s"], 2)+" s")
+        b.metric("95ᵉ percentile", number(timing["p95_s"], 2)+" s")
+        c.metric("CPU moyen", number(resources["cpu_cores_mean"], 2)+" cœurs")
+        d.metric("Pic mémoire", number(resources["peak_memory_gib"], 2)+" Gio")
+        st.caption(f"{resources['samples']} relevés API et Ollama, cache compris, durant les requêtes MD-100.")
+    with st.expander("Classement des passages Voron"):
+        st.dataframe(pd.DataFrame([{"Lot": name, "Questions": v["n"], "Pertinent au 1ᵉʳ rang": v["top1"],
+                                    "nDCG@5": number(v["ndcg@5"],4), "MRR@10": number(v["mrr@10"],4)}
+                                   for k,name in [("test","Test"),("dev","Réglage")]
+                                   for v in [summary["ranking"][k]]]), hide_index=True, width="stretch")
+        st.caption("Huit passages candidats figés par question, sans reclassement. Le lot de réglage a servi à choisir le modèle.")
+    with st.expander("Contrôles API et composants"):
+        st.caption("26 contrôles HTTP et 39 tests de composants, dont certains avec services simulés.")
+        st.dataframe(pd.DataFrame({"Contrôle": controls.id, "Résultat": controls.passed.map(
+            {True:"Réussite",False:"Échec"})}), hide_index=True, width="stretch")
+    st.markdown("**Télécharger les résultats CSV**")
+    for column, name, label in zip(st.columns(3), ["md100","controles","voron"], ["MD-100","Contrôles","Voron"]):
+        column.download_button(label, (RESULTS / f"{name}.csv").read_bytes(), f"{name}.csv",
+                               mime="text/csv", icon=":material/download:", width="stretch")
+
+
+@st.fragment(run_every=5)
+def resources_live():
+    base = os.getenv("MAINTIDOC_API_URL", "http://127.0.0.1:8000")
+    try:
+        response = httpx.get(f"{base}/resources", timeout=4, headers={
+            "Authorization": f"Bearer {st.session_state.access_token}"})
+        response.raise_for_status()
+        data = response.json()
+    except (httpx.HTTPError, ValueError):
+        st.warning("Mesures indisponibles. Vérifiez l’API et votre accès technicien.")
+        return
+    scope = "Machine virtuelle Docker" if data["scope"] == "docker" else "Machine qui héberge l’API"
+    now = datetime.now(timezone.utc)
+    history = st.session_state.setdefault("resource_history", [])
+    if history and (history[-1]["scope"] != scope or (now-history[-1]["time"]).total_seconds() > 20):
+        history.clear()
+    history.append({"time": now, "scope": scope, "CPU": data["cpu_percent"], "RAM": data["ram_percent"]})
+    history[:] = [row for row in history if (now-row["time"]).total_seconds() <= 300][-61:]
+    st.subheader("CPU et RAM en direct")
+    st.caption(f"{scope} · tous processus · relevé à {now:%H:%M:%S} UTC · actualisation toutes les 5 secondes")
+    cpu, ram, available, total = st.columns(4)
+    cpu.metric("CPU utilisé", number(data["cpu_percent"]) + " %", border=True)
+    ram.metric("RAM utilisée", number(data["ram_percent"]) + " %", border=True)
+    available.metric("RAM disponible", number(data["available_bytes"]/2**30, 2) + " Gio", border=True)
+    total.metric("RAM totale", number(data["total_bytes"]/2**30, 1) + " Gio", border=True)
+    rows = [{"Heure": row["time"].isoformat(), "Mesure": key, "Utilisation": row[key]}
+            for row in history for key in ("CPU", "RAM")]
+    chart = alt.Chart(pd.DataFrame(rows)).mark_line(point=True, strokeWidth=2.5).encode(
+        x=alt.X("Heure:T", title=None, scale=alt.Scale(type="utc"),
+                axis=alt.Axis(format="%H:%M:%S", tickCount=5)),
+        y=alt.Y("Utilisation:Q", title="Utilisation (%)", scale=alt.Scale(domain=[0,100])),
+        color=alt.Color("Mesure:N", scale=alt.Scale(domain=["CPU","RAM"], range=["#167467","#c85719"]),
+                        legend=alt.Legend(title=None, orient="top")),
+        tooltip=[alt.Tooltip("Heure:T", format="%H:%M:%S", formatType="utc"),
+                 "Mesure:N", alt.Tooltip("Utilisation:Q", title="Utilisation (%)", format=".1f")])
+    st.altair_chart(chart.properties(height=210), width="stretch", theme=None)
+    st.caption("Historique de cette session sur 5 minutes maximum. Le CPU est échantillonné sur 250 ms.")
+    with st.container(border=True):
+        st.markdown("**API MaintiDoc et ses processus enfants**")
+        cores, rss = st.columns(2)
+        cores.metric("CPU", number(data["api_cores"], 2) + " cœurs")
+        rss.metric("RAM résidente", number(data["api_rss_bytes"]/2**20, 1) + " Mio")
+        st.caption("Ollama et Streamlit tournent séparément. La somme des mémoires résidentes peut compter plusieurs fois les pages partagées.")
+
+
+resources_tab, evaluation, current, comparison = st.tabs(["CPU et RAM", "Évaluation · 150 scénarios", "Activité en direct", "Comparaison des modèles"])
+with resources_tab:
+    if st.session_state.access_token:
+        resources_live()
+    else:
+        st.info("Renseignez votre jeton technicien dans Session locale pour afficher le CPU et la RAM.")
+with evaluation:
+    try:
+        campaign()
+    except (OSError, ValueError, KeyError):
+        st.warning("Résultats incomplets ou incohérents. Vérifiez les fichiers dans evaluation/resultats.")
+with current:
+    if st.session_state.access_token:
+        live()
+    else:
+        st.info("Renseignez votre jeton dans Session locale pour voir votre activité.")
+with comparison:
+    benchmark()

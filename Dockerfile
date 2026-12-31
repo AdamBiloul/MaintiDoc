@@ -11,4 +11,5 @@ COPY --chown=demo scripts scripts
 COPY --chown=demo maintidoc maintidoc
 COPY --chown=demo prompts prompts
 COPY --chown=demo ui ui
+COPY --chown=demo evaluation/resultats/ evaluation/resultats/
 USER demo

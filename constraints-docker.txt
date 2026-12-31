@@ -21,3 +21,4 @@ sentencepiece==0.2.3
 mcp==1.30.0
 langgraph==1.2.25
 python-telegram-bot==22.8
+psutil==7.2.2

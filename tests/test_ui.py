@@ -108,3 +108,21 @@ class InterfaceTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CampaignTests(unittest.TestCase):
+    def test_campaign_filters_and_results(self):
+        with patch("httpx.get", return_value=response(200, json=[])):
+            app = AppTest.from_file(str(APP)).run(timeout=15)
+            app.switch_page("views/Performances.py").run(timeout=15)
+            self.assertFalse(app.exception)
+            self.assertEqual([m.value for m in app.metric[:4]], ["23/36", "88/88", "65/65", "22/24"])
+            self.assertEqual(len(app.selectbox[2].options), 13)
+            app.selectbox[0].select("Voyant SYNC").run()
+            self.assertTrue(any("Aucun cas" in info.value for info in app.info))
+            app.selectbox[1].select("Réussites").run()
+            self.assertEqual(len(app.selectbox[2].options), 8)
+            app.selectbox[0].select("Tous les thèmes").run()
+            app.selectbox[1].select("Tous les résultats").run()
+            self.assertEqual(len(app.selectbox[2].options), 36)
+            self.assertFalse(app.exception)

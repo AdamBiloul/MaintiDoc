@@ -39,7 +39,7 @@ with st.sidebar:
             st.caption("Démonstration locale · laisser vide pour utiliser le compte de démonstration.")
         token = entered or (local.read_text().strip() if demo else "")
         if st.session_state.get("access_token") != token:
-            for key in ("answer", "photo", "references", "answer_token", "inspection", "draft",
+            for key in ("resource_history", "answer", "photo", "references", "answer_token", "inspection", "draft",
                         "approval", "receipt", "observation", "investigation", "search_question",
                         "search_image", "search_equipment", "search_figures", "bank_question",
                         "bank_image", "prepare_ticket", "manual_filter"):
@@ -49,7 +49,7 @@ with st.sidebar:
 
 if current.url_path == performance.url_path:
     title = "Performances IA"
-    subtitle = "Suivez les demandes de votre compte et comparez les modèles de recherche."
+    subtitle = "Consultez les résultats des essais, suivez votre activité et comparez les modèles."
 elif current.url_path == maintenance.url_path:
     title = "Maintenance"
     subtitle = "Banc MD-100 · Historique simulé et tickets de démonstration"

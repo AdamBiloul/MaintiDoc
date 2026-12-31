@@ -11,7 +11,7 @@ from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 
-from maintidoc import metrics
+from maintidoc import metrics, resources
 from maintidoc.auth import authenticate
 from maintidoc.security import RateLimit
 from maintidoc.rag import RagEngine
@@ -91,6 +91,12 @@ def create_app(settings=None, engine=None, photo=None, explorer=None):
         if request.method == "POST":
             enforce(analyses, user.user_id)
         return user
+
+    @app.get("/resources")
+    def system_resources(user=Depends(identity)):
+        if "technician" not in user.roles:
+            raise HTTPException(403, "Accès technicien requis.")
+        return resources.snapshot()
 
     @app.get("/metrics")
     def dashboard(days: Literal["1", "7", "30"] = "7",

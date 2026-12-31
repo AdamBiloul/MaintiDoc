@@ -23,3 +23,8 @@
 
 config/*.local.json
 config/corpus.json
+
+!evaluation/resultats/synthese.json
+!evaluation/resultats/md100.csv
+!evaluation/resultats/voron.csv
+!evaluation/resultats/controles.csv
